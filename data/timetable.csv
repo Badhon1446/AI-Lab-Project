@@ -1,0 +1,82 @@
+train_name,train_no,direction,stop_order,station,scheduled_arr,scheduled_dep,scheduled_halt_min,min_from_origin,off_day,source_url,retrieved_on,source_quality
+Banalata Express,791,Dhaka-Rajshahi,1,Dhaka,,13:30,0,0,Friday,https://www.trainjatri.com/trains/banalata-express,2026-12-13,verified
+Banalata Express,791,Dhaka-Rajshahi,2,Biman Bandar,13:53,13:58,5,23,Friday,https://www.trainjatri.com/trains/banalata-express,2026-12-13,verified
+Banalata Express,791,Dhaka-Rajshahi,3,Rajshahi,17:45,,0,255,Friday,https://www.trainjatri.com/trains/banalata-express,2026-12-13,verified
+Banalata Express,792,Rajshahi-Dhaka,1,Rajshahi,,07:00,0,0,Friday,https://www.trainjatri.com/trains/banalata-express,2026-12-13,verified
+Banalata Express,792,Rajshahi-Dhaka,2,Dhaka,11:35,,0,275,Friday,https://www.trainjatri.com/trains/banalata-express,2026-12-13,verified
+Silkcity Express,753,Dhaka-Rajshahi,1,Dhaka,,14:30,0,0,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,753,Dhaka-Rajshahi,2,Biman Bandar,14:53,14:58,5,23,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,753,Dhaka-Rajshahi,3,Joydebpur,15:21,15:24,3,51,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,753,Dhaka-Rajshahi,4,Mirzapur,15:57,15:59,2,87,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,753,Dhaka-Rajshahi,5,Tangail,16:26,16:28,2,116,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,753,Dhaka-Rajshahi,6,Ibrahimabad,16:48,16:50,2,138,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,753,Dhaka-Rajshahi,7,SH M Monsur Ali,17:06,17:09,3,156,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,753,Dhaka-Rajshahi,8,Jamtail,17:17,17:19,2,167,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,753,Dhaka-Rajshahi,9,Ullapara,17:31,17:34,3,181,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,753,Dhaka-Rajshahi,10,Boral Bridge,18:06,18:09,3,216,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,753,Dhaka-Rajshahi,11,Chatmohar,18:23,18:28,5,233,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,753,Dhaka-Rajshahi,12,Ishwardi Bypass,18:48,18:51,3,258,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,753,Dhaka-Rajshahi,13,Abdulpur,19:06,19:09,3,276,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,753,Dhaka-Rajshahi,14,Rajshahi,20:20,,0,350,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,754,Rajshahi-Dhaka,1,Rajshahi,,07:40,0,0,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,754,Rajshahi-Dhaka,2,Abdulpur,08:20,08:22,2,40,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,754,Rajshahi-Dhaka,3,Ishwardi Bypass,08:37,08:39,2,57,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,754,Rajshahi-Dhaka,4,Chatmohar,08:58,09:01,3,78,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,754,Rajshahi-Dhaka,5,Boral Bridge,09:14,09:17,3,94,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,754,Rajshahi-Dhaka,6,Ullapara,09:36,09:39,3,116,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,754,Rajshahi-Dhaka,7,Jamtail,09:51,09:53,2,131,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,754,Rajshahi-Dhaka,8,SH M Monsur Ali,10:01,10:04,3,141,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,754,Rajshahi-Dhaka,9,Ibrahimabad,10:20,10:22,2,160,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,754,Rajshahi-Dhaka,10,Tangail,10:42,10:44,2,182,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,754,Rajshahi-Dhaka,11,Mirzapur,11:08,11:10,2,208,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,754,Rajshahi-Dhaka,12,Joydebpur,12:05,12:08,3,265,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Silkcity Express,754,Rajshahi-Dhaka,13,Dhaka,13:10,,0,330,Sunday,https://www.trainjatri.com/trains/silkcity-express,2026-12-13,verified
+Dhumketu Express,769,Dhaka-Rajshahi,1,Dhaka,,06:00,0,0,Thursday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,769,Dhaka-Rajshahi,2,Biman Bandar,06:23,06:28,5,23,Thursday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,769,Dhaka-Rajshahi,3,Joydebpur,06:51,06:53,2,51,Thursday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,769,Dhaka-Rajshahi,4,Tangail,07:47,07:49,2,107,Thursday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,769,Dhaka-Rajshahi,5,Ibrahimabad,08:09,08:11,2,129,Thursday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,769,Dhaka-Rajshahi,6,SH M Monsur Ali,08:27,08:30,3,147,Thursday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,769,Dhaka-Rajshahi,7,Jamtail,08:38,08:44,6,158,Thursday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,769,Dhaka-Rajshahi,8,Ullapara,08:56,08:59,3,176,Thursday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,769,Dhaka-Rajshahi,9,Boral Bridge,09:28,09:31,3,208,Thursday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,769,Dhaka-Rajshahi,10,Chatmohar,09:44,09:47,3,224,Thursday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,769,Dhaka-Rajshahi,11,Ishwardi Bypass,10:12,10:15,3,252,Thursday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,769,Dhaka-Rajshahi,12,Abdulpur,10:33,10:36,3,273,Thursday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,769,Dhaka-Rajshahi,13,Arani,10:47,10:49,2,287,Thursday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,769,Dhaka-Rajshahi,14,Rajshahi,11:40,,0,340,Thursday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,770,Rajshahi-Dhaka,1,Rajshahi,,23:20,0,0,Wednesday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,770,Rajshahi-Dhaka,2,Arani,23:51,,0,31,Wednesday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,770,Rajshahi-Dhaka,3,Abdulpur,00:05,00:07,2,45,Wednesday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,770,Rajshahi-Dhaka,4,Ishwardi Bypass,00:22,00:25,3,62,Wednesday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,770,Rajshahi-Dhaka,5,Chatmohar,00:45,00:48,3,85,Wednesday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,770,Rajshahi-Dhaka,6,Boral Bridge,01:05,01:08,3,105,Wednesday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,770,Rajshahi-Dhaka,7,SH M Monsur Ali,01:57,01:59,2,157,Wednesday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,770,Rajshahi-Dhaka,8,Ibrahimabad,02:16,02:18,2,176,Wednesday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,770,Rajshahi-Dhaka,9,Joydebpur,03:32,03:35,3,252,Wednesday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Dhumketu Express,770,Rajshahi-Dhaka,10,Dhaka,04:40,,0,320,Wednesday,https://www.trainjatri.com/trains/dhumketu-express,2026-12-13,verified
+Padma Express,759,Dhaka-Rajshahi,1,Dhaka,,22:45,0,0,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,759,Dhaka-Rajshahi,2,Biman Bandar,23:08,23:13,5,23,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,759,Dhaka-Rajshahi,3,Joydebpur,23:36,23:38,2,51,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,759,Dhaka-Rajshahi,4,Tangail,00:32,00:34,2,107,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,759,Dhaka-Rajshahi,5,Ibrahimabad,00:54,00:56,2,129,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,759,Dhaka-Rajshahi,6,SH M Monsur Ali,01:11,01:14,3,146,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,759,Dhaka-Rajshahi,7,Ullapara,01:30,01:33,3,165,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,759,Dhaka-Rajshahi,8,Boral Bridge,01:51,01:53,2,186,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,759,Dhaka-Rajshahi,9,Chatmohar,02:07,02:10,3,202,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,759,Dhaka-Rajshahi,10,Ishwardi Bypass,02:30,02:33,3,225,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,759,Dhaka-Rajshahi,11,Abdulpur,02:48,02:50,2,243,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,759,Dhaka-Rajshahi,12,Sardah Road,03:16,03:18,2,271,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,759,Dhaka-Rajshahi,13,Rajshahi,04:00,,0,315,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,760,Rajshahi-Dhaka,1,Rajshahi,,16:00,0,0,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,760,Rajshahi-Dhaka,2,Sardah Road,16:17,16:19,2,17,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,760,Rajshahi-Dhaka,3,Abdulpur,16:45,16:47,2,45,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,760,Rajshahi-Dhaka,4,Ishwardi Bypass,17:01,17:03,2,61,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,760,Rajshahi-Dhaka,5,Chatmohar,17:22,17:25,3,82,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,760,Rajshahi-Dhaka,6,Boral Bridge,17:38,17:40,2,98,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,760,Rajshahi-Dhaka,7,Ullapara,17:59,18:02,3,119,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,760,Rajshahi-Dhaka,8,SH M Monsur Ali,18:18,18:21,3,138,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,760,Rajshahi-Dhaka,9,Ibrahimabad,18:38,18:40,2,158,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,760,Rajshahi-Dhaka,10,Tangail,19:00,19:02,2,180,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,760,Rajshahi-Dhaka,11,Joydebpur,20:14,20:18,4,254,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified
+Padma Express,760,Rajshahi-Dhaka,12,Dhaka,21:15,,0,315,Tuesday,https://www.trainjatri.com/trains/padma-express,2026-12-13,verified

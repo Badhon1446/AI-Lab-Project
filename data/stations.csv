@@ -1,16 +1,17 @@
-station,order,km_from_dhaka,signals_to_next,avg_halt_min
-Dhaka,1,0,4,0
-Dhaka Airport,2,18,5,3
-Joydebpur,3,34,6,3
-Tangail,4,96,5,3
-Bangabandhu Bridge East,5,118,4,2
-Shaheed M. Mansur Ali,6,134,4,2
-Jamtail,7,146,5,2
-Ullapara,8,162,4,2
-Boral Bridge,9,178,4,2
-Chatmohar,10,194,5,2
-Ishwardi Bypass,11,214,4,3
-Abdulpur,12,224,3,3
-Arani,13,236,3,2
-Sardah Road,14,246,3,2
-Rajshahi,15,256,0,0
+station,order,km_from_dhaka,km_quality,signals_to_next,is_single_line_section,is_recovery_zone,is_fog_region,lat,lon,weather_hub
+Dhaka,1,0,exact,4,0,0,0,23.7305,90.4263,Dhaka
+Biman Bandar,2,18,approx,5,0,0,0,23.8522,90.4083,Dhaka
+Joydebpur,3,34,approx,6,1,0,0,23.9981,90.4201,Dhaka
+Mirzapur,4,65,approx,5,1,0,0,24.1029,90.0984,Tangail
+Tangail,5,96,approx,4,1,0,0,24.2739,89.9376,Tangail
+Ibrahimabad,6,118,approx,2,0,0,0,24.3896,89.8198,Tangail
+SH M Monsur Ali,7,134,approx,4,1,0,1,24.3973,89.6901,Sirajganj
+Jamtail,8,146,approx,5,1,0,1,24.3333,89.6667,Sirajganj
+Ullapara,9,162,approx,2,1,1,1,24.2901,89.5701,Sirajganj
+Boral Bridge,10,178,approx,2,1,1,1,24.2150,89.3808,Ishwardi
+Chatmohar,11,194,approx,2,1,1,1,24.2296,89.2911,Ishwardi
+Ishwardi Bypass,12,214,approx,4,1,1,1,24.1568,89.0559,Ishwardi
+Abdulpur,13,224,approx,3,1,0,1,24.2600,88.9719,Ishwardi
+Arani,14,236,approx,3,1,0,1,24.2898,88.8826,Rajshahi
+Sardah Road,15,246,approx,3,1,0,1,24.3361,88.7521,Rajshahi
+Rajshahi,16,256,approx,0,0,0,1,24.3747,88.6048,Rajshahi

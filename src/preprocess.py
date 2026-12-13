@@ -1,7 +1,7 @@
-"""Shared data cleaning, route computation, and feature engineering pipeline.
+"""Shared data loading, timetable/weather feature engineering, and validation pipeline.
 
-Provides `route_features` and `preprocess_data` so training and prediction
-compute the exact same features with identical column ordering and dtypes.
+Provides deterministic feature computation for (train_name, direction, service_date, station)
+so training, evaluation, and inference share identical columns, ordering, and dtypes.
 """
 
 from __future__ import annotations
@@ -14,305 +14,382 @@ import pandas as pd
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_STATIONS_PATH = PROJECT_ROOT / "data" / "stations.csv"
+DEFAULT_TIMETABLE_PATH = PROJECT_ROOT / "data" / "timetable.csv"
+DEFAULT_HOLIDAYS_PATH = PROJECT_ROOT / "data" / "holidays.csv"
+DEFAULT_WEATHER_PATH = PROJECT_ROOT / "data" / "weather_hourly.csv"
 
-CATEGORICAL_COLUMNS: tuple[str, ...] = ("train_name", "direction")
+VALID_TRAINS: tuple[str, ...] = (
+    "Banalata Express",
+    "Silkcity Express",
+    "Dhumketu Express",
+    "Padma Express",
+)
+DIRECTION_FORWARD = "Dhaka-Rajshahi"
+DIRECTION_REVERSE = "Rajshahi-Dhaka"
+VALID_DIRECTIONS: tuple[str, ...] = (DIRECTION_FORWARD, DIRECTION_REVERSE)
+
+CATEGORICAL_COLUMNS: tuple[str, ...] = ("train_name", "direction", "station")
 
 FEATURE_COLUMNS: tuple[str, ...] = (
     "train_name",
     "direction",
-    "distance_km",
-    "stations_crossed",
-    "signals_count",
+    "station",
+    "stop_order",
+    "km_from_origin",
+    "scheduled_min_from_origin",
+    "scheduled_halt_min",
+    "cumulative_signals",
+    "scheduled_arr_hour",
+    "is_night",
     "month",
     "day_of_week",
-    "hour",
-    "is_weekend",
+    "is_high_demand_day",
+    "is_holiday",
+    "days_to_nearest_eid",
+    "is_fog_region",
+    "km_in_recovery_zone_so_far",
+    "crossing_pressure",
+    "weather_fog_proxy",
+    "weather_temp_c",
+    "weather_humidity",
+    "weather_wind_kmh",
+    "weather_precip_mm",
 )
 
-DIRECTION_FORWARD = "Dhaka-Rajshahi"
-DIRECTION_REVERSE = "Rajshahi-Dhaka"
+# High passenger pressure days in Bangladesh intercity corridor: Thu(3), Fri(4), Sat(5).
+HIGH_DEMAND_DAYS: tuple[int, ...] = (3, 4, 5)
+
+# Fog hours (night and early morning: 21:00-08:59).
+FOG_NIGHT_START_HOUR = 21
+FOG_MORNING_END_HOUR = 9
 
 MIN_VALID_DELAY_MINUTES = 0.0
 MAX_VALID_DELAY_MINUTES = 600.0
 
+FOG_OVERRIDE_MAP: dict[str, float] = {
+    "none": 0.0,
+    "light": 0.35,
+    "dense": 0.85,
+}
+
+_WEEKDAY_TO_INT: dict[str, int] = {
+    "monday": 0,
+    "tuesday": 1,
+    "wednesday": 2,
+    "thursday": 3,
+    "friday": 4,
+    "saturday": 5,
+    "sunday": 6,
+}
+
 _INVALID_TEXT_TOKENS = {"", "nan", "none", "null", "na", "n/a", "unknown", "-"}
+
+
+def _resolve_path(path: Path | str | None, default_path: Path) -> Path:
+    resolved = Path(path) if path is not None else default_path
+    if not resolved.is_absolute():
+        resolved = PROJECT_ROOT / resolved
+    if not resolved.exists():
+        raise FileNotFoundError(f"Required data file not found: '{resolved}'")
+    return resolved
 
 
 def load_stations_df(stations_path: Path | str | None = None) -> pd.DataFrame:
     """Load the ordered Dhaka-Rajshahi stations reference CSV."""
-    path = Path(stations_path) if stations_path is not None else DEFAULT_STATIONS_PATH
-    if not path.is_absolute():
-        path = PROJECT_ROOT / path
-    if not path.exists():
-        raise FileNotFoundError(f"Stations file not found: '{path}'")
-
+    path = _resolve_path(stations_path, DEFAULT_STATIONS_PATH)
     df = pd.read_csv(path)
-    required = {"station", "order", "km_from_dhaka", "signals_to_next", "avg_halt_min"}
+    required = {
+        "station",
+        "order",
+        "km_from_dhaka",
+        "km_quality",
+        "signals_to_next",
+        "is_single_line_section",
+        "is_recovery_zone",
+        "is_fog_region",
+        "lat",
+        "lon",
+        "weather_hub",
+    }
     missing = required - set(df.columns)
     if missing:
         raise ValueError(f"stations.csv is missing required columns: {sorted(missing)}")
 
-    df = df.copy()
-    df["station"] = df["station"].astype("string").str.strip().str.replace(r"\s+", " ", regex=True)
-    df = df.sort_values("order").reset_index(drop=True)
-    return df
-
-
-def _normalize_station_name(name: object) -> str:
-    """Normalize a single station string for clean matching."""
-    if name is None or pd.isna(name):
-        return ""
-    text = " ".join(str(name).strip().split())
-    return "" if text.lower() in _INVALID_TEXT_TOKENS else text
-
-
-def route_features(
-    from_station: str,
-    to_station: str,
-    stations_df: pd.DataFrame,
-) -> dict[str, object]:
-    """Compute route metrics between `from_station` and `to_station` using `stations_df`.
-
-    Returns:
-        Dictionary with keys: `direction`, `distance_km`, `stations_crossed`, `signals_count`.
-    """
-    if stations_df is None or stations_df.empty:
-        raise ValueError("stations_df must be a non-empty DataFrame.")
-
-    from_norm = _normalize_station_name(from_station)
-    to_norm = _normalize_station_name(to_station)
-    if not from_norm or not to_norm:
-        raise ValueError("Both 'from_station' and 'to_station' must be non-empty.")
-
-    lookup = {
-        str(row["station"]).strip().lower(): row
-        for _, row in stations_df.iterrows()
-    }
-
-    from_key = from_norm.lower()
-    to_key = to_norm.lower()
-    if from_key not in lookup:
-        raise ValueError(f"Unknown from_station: '{from_station}'")
-    if to_key not in lookup:
-        raise ValueError(f"Unknown to_station: '{to_station}'")
-    if from_key == to_key:
-        raise ValueError("'from_station' and 'to_station' cannot be the same station.")
-
-    from_row = lookup[from_key]
-    to_row = lookup[to_key]
-
-    from_order = int(from_row["order"])
-    to_order = int(to_row["order"])
-    from_km = float(from_row["km_from_dhaka"])
-    to_km = float(to_row["km_from_dhaka"])
-
-    direction = DIRECTION_FORWARD if from_order < to_order else DIRECTION_REVERSE
-    distance_km = round(abs(to_km - from_km), 2)
-    stations_crossed = abs(to_order - from_order) - 1
-
-    low_order = min(from_order, to_order)
-    high_order = max(from_order, to_order)
-    segment_mask = (stations_df["order"] >= low_order) & (stations_df["order"] < high_order)
-    signals_count = int(stations_df.loc[segment_mask, "signals_to_next"].sum())
-
-    return {
-        "direction": direction,
-        "distance_km": distance_km,
-        "stations_crossed": stations_crossed,
-        "signals_count": signals_count,
-    }
-
-
-def _clean_text_series(series: pd.Series) -> pd.Series:
-    """Trim whitespace, normalize title case, and convert placeholder tokens to NA."""
-    cleaned = series.astype("string").str.strip()
-    cleaned = cleaned.str.replace(r"\s+", " ", regex=True)
-    is_invalid = cleaned.isna() | cleaned.str.lower().isin(_INVALID_TEXT_TOKENS)
-    cleaned = cleaned.mask(is_invalid, pd.NA)
-    return cleaned.str.title()
-
-
-def _parse_scheduled_hour_minute(series: pd.Series) -> tuple[pd.Series, pd.Series]:
-    """Parse time strings, datetime.time, or timestamps into (hour, minute) float series."""
-    def _extract_hm(val: object) -> tuple[float, float]:
-        if pd.isna(val):
-            return (np.nan, np.nan)
-        if isinstance(val, (dt.time, dt.datetime, pd.Timestamp)):
-            return (float(val.hour), float(val.minute))
-        text = str(val).strip()
-        if not text or text.lower() in _INVALID_TEXT_TOKENS:
-            return (np.nan, np.nan)
-        for fmt in ("%H:%M", "%H:%M:%S", "%I:%M %p", "%I:%M:%S %p"):
-            try:
-                parsed = dt.datetime.strptime(text, fmt)
-                return (float(parsed.hour), float(parsed.minute))
-            except ValueError:
-                continue
-        parsed_ts = pd.to_datetime(text, errors="coerce")
-        if pd.isna(parsed_ts):
-            return (np.nan, np.nan)
-        return (float(parsed_ts.hour), float(parsed_ts.minute))
-
-    extracted = series.map(_extract_hm)
-    hours = pd.Series([item[0] for item in extracted], index=series.index, dtype="float64")
-    minutes = pd.Series([item[1] for item in extracted], index=series.index, dtype="float64")
-    return hours, minutes
-
-
-def _attach_route_features(
-    df: pd.DataFrame,
-    stations_df: pd.DataFrame,
-    is_training: bool,
-) -> pd.DataFrame:
-    """Compute or validate route features from `from_station` and `to_station`."""
     out = df.copy()
-    route_cols = ("direction", "distance_km", "stations_crossed", "signals_count")
-
-    has_endpoints = {"from_station", "to_station"}.issubset(out.columns)
-    has_all_route_cols = all(col in out.columns for col in route_cols)
-
-    if not has_endpoints and not has_all_route_cols:
-        raise ValueError(
-            "Input must contain 'from_station' and 'to_station' (or precomputed route columns)."
-        )
-
-    if has_endpoints:
-        out["from_station"] = _clean_text_series(out["from_station"])
-        out["to_station"] = _clean_text_series(out["to_station"])
-
-        if not has_all_route_cols:
-            computed_rows: list[dict[str, object]] = []
-            for idx, row in out.iterrows():
-                try:
-                    rf = route_features(
-                        from_station=str(row["from_station"]) if pd.notna(row["from_station"]) else "",
-                        to_station=str(row["to_station"]) if pd.notna(row["to_station"]) else "",
-                        stations_df=stations_df,
-                    )
-                except ValueError as exc:
-                    if not is_training:
-                        raise ValueError(f"Invalid route at row {idx}: {exc}") from exc
-                    rf = {
-                        "direction": pd.NA,
-                        "distance_km": np.nan,
-                        "stations_crossed": np.nan,
-                        "signals_count": np.nan,
-                    }
-                computed_rows.append(rf)
-
-            rf_df = pd.DataFrame(computed_rows, index=out.index)
-            for col in route_cols:
-                out[col] = rf_df[col]
-        else:
-            # Ensure endpoints aren't identical when precomputed route columns are supplied.
-            same_mask = out["from_station"].notna() & (
-                out["from_station"].str.lower() == out["to_station"].str.lower()
-            )
-            if same_mask.any():
-                if not is_training:
-                    raise ValueError("'from_station' and 'to_station' cannot be the same station.")
-                out.loc[same_mask, "distance_km"] = np.nan
-
-    out["direction"] = _clean_text_series(out["direction"])
-    out["distance_km"] = pd.to_numeric(out["distance_km"], errors="coerce")
-    out["stations_crossed"] = pd.to_numeric(out["stations_crossed"], errors="coerce")
-    out["signals_count"] = pd.to_numeric(out["signals_count"], errors="coerce")
+    out["station"] = out["station"].astype(str).str.strip().str.replace(r"\s+", " ", regex=True)
+    out["weather_hub"] = out["weather_hub"].astype(str).str.strip()
+    out = out.sort_values("order").reset_index(drop=True)
     return out
 
 
-def _clean_and_validate(
-    df: pd.DataFrame,
+def load_timetable_df(timetable_path: Path | str | None = None) -> pd.DataFrame:
+    """Load the verified TrainJatri timetable CSV."""
+    path = _resolve_path(timetable_path, DEFAULT_TIMETABLE_PATH)
+    df = pd.read_csv(path, dtype={"train_no": str})
+    required = {
+        "train_name",
+        "train_no",
+        "direction",
+        "stop_order",
+        "station",
+        "scheduled_arr",
+        "scheduled_dep",
+        "scheduled_halt_min",
+        "min_from_origin",
+        "off_day",
+        "source_url",
+        "retrieved_on",
+        "source_quality",
+    }
+    missing = required - set(df.columns)
+    if missing:
+        raise ValueError(f"timetable.csv is missing required columns: {sorted(missing)}")
+
+    out = df.copy()
+    for col in ("train_name", "direction", "station", "off_day"):
+        out[col] = out[col].astype(str).str.strip()
+    out["scheduled_arr"] = out["scheduled_arr"].fillna("").astype(str).str.strip()
+    out["scheduled_dep"] = out["scheduled_dep"].fillna("").astype(str).str.strip()
+    out = out.sort_values(["train_name", "direction", "stop_order"]).reset_index(drop=True)
+    return out
+
+
+def load_holidays_df(holidays_path: Path | str | None = None) -> pd.DataFrame:
+    """Load the 2025-2026 Bangladesh public & Eid holidays CSV."""
+    path = _resolve_path(holidays_path, DEFAULT_HOLIDAYS_PATH)
+    df = pd.read_csv(path)
+    required = {"date", "holiday_name", "holiday_type", "is_eid_day"}
+    missing = required - set(df.columns)
+    if missing:
+        raise ValueError(f"holidays.csv is missing required columns: {sorted(missing)}")
+    out = df.copy()
+    out["date"] = pd.to_datetime(out["date"]).dt.normalize()
+    out["is_eid_day"] = pd.to_numeric(out["is_eid_day"], errors="coerce").fillna(0).astype(int)
+    return out
+
+
+def load_weather_df(weather_path: Path | str | None = None) -> pd.DataFrame:
+    """Load cached Open-Meteo hourly weather CSV (or empty fallback if unavailable)."""
+    path = Path(weather_path) if weather_path is not None else DEFAULT_WEATHER_PATH
+    if not path.is_absolute():
+        path = PROJECT_ROOT / path
+    if not path.exists():
+        return pd.DataFrame()
+    df = pd.read_csv(path)
+    df["hub"] = df["hub"].astype(str).str.strip()
+    df["time_dt"] = pd.to_datetime(df["time"])
+    df["month"] = df["time_dt"].dt.month
+    df["hour"] = df["time_dt"].dt.hour
+    return df
+
+
+def _hhmm_to_minutes(hhmm: str) -> int:
+    h, m = map(int, hhmm.split(":"))
+    return h * 60 + m
+
+
+def build_stop_metadata(
     stations_df: pd.DataFrame,
-    is_training: bool,
-    target_col: str,
-    min_delay: float,
-    max_delay: float,
+    timetable_df: pd.DataFrame,
 ) -> pd.DataFrame:
-    """Clean raw columns, remove duplicates, and filter/validate invalid values."""
-    cleaned = df.copy()
+    """Precompute static route, signal, recovery-zone, and schedule attributes per stop."""
+    st_lookup = {
+        str(r["station"]): r.to_dict() for _, r in stations_df.iterrows()
+    }
+    rec_rows = stations_df[stations_df["is_recovery_zone"] == 1]
+    rec_min_km = float(rec_rows["km_from_dhaka"].min())
+    rec_max_km = float(rec_rows["km_from_dhaka"].max())
 
-    if "train_name" not in cleaned.columns:
-        raise ValueError("Missing required column: 'train_name'")
-    cleaned["train_name"] = _clean_text_series(cleaned["train_name"])
-    numeric_train = cleaned["train_name"].notna() & cleaned["train_name"].str.fullmatch(r"\d+(\.\d+)?")
-    cleaned["train_name"] = cleaned["train_name"].mask(numeric_train, pd.NA)
+    records: list[dict[str, object]] = []
+    for (train_name, direction), grp in timetable_df.groupby(["train_name", "direction"], sort=False):
+        grp_sorted = grp.sort_values("stop_order").reset_index(drop=True)
+        origin_station = str(grp_sorted.iloc[0]["station"])
+        origin_dep_str = str(grp_sorted.iloc[0]["scheduled_dep"])
+        origin_km = float(st_lookup[origin_station]["km_from_dhaka"])
+        origin_order = int(st_lookup[origin_station]["order"])
+        off_day = str(grp_sorted.iloc[0]["off_day"])
+        off_day_num = _WEEKDAY_TO_INT[off_day.lower()]
 
-    cleaned = _attach_route_features(cleaned, stations_df=stations_df, is_training=is_training)
+        for idx, row in grp_sorted.iterrows():
+            station = str(row["station"])
+            stop_order = int(row["stop_order"])
+            if stop_order == 1:
+                continue
 
-    if "date" in cleaned.columns:
-        parsed_dates = pd.to_datetime(cleaned["date"], format="mixed", errors="coerce")
-        cleaned["_parsed_date"] = parsed_dates
-        cleaned["day_of_week"] = parsed_dates.dt.day_of_week.astype("float64")
-        cleaned["month"] = parsed_dates.dt.month.astype("float64")
-    elif {"day_of_week", "month"}.issubset(cleaned.columns):
-        cleaned["day_of_week"] = pd.to_numeric(cleaned["day_of_week"], errors="coerce")
-        cleaned["month"] = pd.to_numeric(cleaned["month"], errors="coerce")
-    else:
-        raise ValueError("Input must contain 'date' or both 'day_of_week' and 'month'.")
+            st_info = st_lookup[station]
+            st_km = float(st_info["km_from_dhaka"])
+            st_order = int(st_info["order"])
 
-    if "scheduled_time" in cleaned.columns:
-        hours, minutes = _parse_scheduled_hour_minute(cleaned["scheduled_time"])
-        cleaned["hour"] = hours
-        cleaned["_minute"] = minutes
-    elif "hour" in cleaned.columns:
-        cleaned["hour"] = pd.to_numeric(cleaned["hour"], errors="coerce")
-        cleaned["_minute"] = 0.0
-    else:
-        raise ValueError("Input must contain 'scheduled_time' or 'hour'.")
+            low_order = min(origin_order, st_order)
+            high_order = max(origin_order, st_order)
+            seg_mask = (stations_df["order"] >= low_order) & (stations_df["order"] < high_order)
+            cumulative_signals = int(stations_df.loc[seg_mask, "signals_to_next"].sum())
 
-    valid_directions = {DIRECTION_FORWARD, DIRECTION_REVERSE}
-    valid_mask = (
-        cleaned["train_name"].notna()
-        & cleaned["direction"].isin(valid_directions)
-        & (cleaned["distance_km"] > 0)
-        & (cleaned["stations_crossed"] >= 0)
-        & (cleaned["signals_count"] >= 0)
-        & cleaned["day_of_week"].between(0, 6)
-        & cleaned["month"].between(1, 12)
-        & cleaned["hour"].between(0, 23)
+            low_km = min(origin_km, st_km)
+            high_km = max(origin_km, st_km)
+            km_in_rec = round(max(0.0, min(high_km, rec_max_km) - max(low_km, rec_min_km)), 2)
+
+            prev_station = str(grp_sorted.iloc[idx - 1]["station"])
+            prev_order = int(st_lookup[prev_station]["order"])
+            step_low = min(prev_order, st_order)
+            step_high = max(prev_order, st_order)
+            step_mask = (stations_df["order"] >= step_low) & (stations_df["order"] < step_high)
+            incoming_single_line = int((stations_df.loc[step_mask, "is_single_line_section"] == 1).any())
+
+            records.append(
+                {
+                    "train_name": train_name,
+                    "direction": direction,
+                    "station": station,
+                    "stop_order": stop_order,
+                    "station_order": st_order,
+                    "origin_dep_str": origin_dep_str,
+                    "scheduled_arr": str(row["scheduled_arr"]),
+                    "scheduled_halt_min": int(row["scheduled_halt_min"]),
+                    "scheduled_min_from_origin": int(row["min_from_origin"]),
+                    "km_from_origin": round(abs(st_km - origin_km), 2),
+                    "cumulative_signals": cumulative_signals,
+                    "is_fog_region": int(st_info["is_fog_region"]),
+                    "km_in_recovery_zone_so_far": km_in_rec,
+                    "weather_hub": str(st_info["weather_hub"]),
+                    "off_day": off_day,
+                    "off_day_num": off_day_num,
+                    "incoming_single_line": incoming_single_line,
+                }
+            )
+
+    return pd.DataFrame(records)
+
+
+def build_crossing_pressure_lookup(
+    stations_df: pd.DataFrame,
+    timetable_df: pd.DataFrame,
+) -> dict[tuple[str, str, str, int], int]:
+    """Compute crossing_pressure[(train, direction, station, service_weekday)] from timetable.
+
+    For each single-line arrival stop, counts how many scheduled opposite-direction
+    intercity runs pass that station within +/-60 minutes on that calendar date.
+    """
+    km_map = {str(r["station"]): float(r["km_from_dhaka"]) for _, r in stations_df.iterrows()}
+    all_km = stations_df.set_index("station")["km_from_dhaka"].to_dict()
+
+    # Interpolate each run's passing minute-of-week offset relative to its service_date 00:00
+    run_schedules: list[dict[str, object]] = []
+    for (train_name, direction), grp in timetable_df.groupby(["train_name", "direction"], sort=False):
+        g = grp.sort_values("stop_order").reset_index(drop=True)
+        origin_dep_min = _hhmm_to_minutes(str(g.iloc[0]["scheduled_dep"]))
+        off_day_num = _WEEKDAY_TO_INT[str(g.iloc[0]["off_day"]).lower()]
+
+        stop_kms: list[float] = []
+        stop_times: list[float] = []
+        for _, r in g.iterrows():
+            st = str(r["station"])
+            m_off = float(r["min_from_origin"])
+            halt = float(r["scheduled_halt_min"])
+            stop_kms.append(km_map[st])
+            # Midpoint of stop (departure for origin, arr+halt/2 for intermediates, arr for end)
+            stop_times.append(origin_dep_min + m_off + (0.0 if int(r["stop_order"]) == 1 else halt / 2.0))
+
+        # Linear interpolation by km_from_dhaka (monotone increasing or decreasing)
+        order_idx = np.argsort(stop_kms)
+        sorted_kms = np.asarray(stop_kms)[order_idx]
+        sorted_times = np.asarray(stop_times)[order_idx]
+        pass_time_by_station = {
+            st: float(np.interp(km_val, sorted_kms, sorted_times))
+            for st, km_val in all_km.items()
+        }
+        run_schedules.append(
+            {
+                "train_name": train_name,
+                "direction": direction,
+                "off_day_num": off_day_num,
+                "origin_dep_min": origin_dep_min,
+                "pass_time_by_station": pass_time_by_station,
+            }
+        )
+
+    stop_meta = build_stop_metadata(stations_df, timetable_df)
+    lookup: dict[tuple[str, str, str, int], int] = {}
+
+    for _, row in stop_meta.iterrows():
+        t_name = str(row["train_name"])
+        direction = str(row["direction"])
+        station = str(row["station"])
+        single_line = int(row["incoming_single_line"])
+        origin_dep_min = _hhmm_to_minutes(str(row["origin_dep_str"]))
+        arr_abs_min = float(origin_dep_min + int(row["scheduled_min_from_origin"]))
+
+        for weekday in range(7):
+            if single_line == 0:
+                lookup[(t_name, direction, station, weekday)] = 0
+                continue
+
+            count = 0
+            for opp in run_schedules:
+                if opp["direction"] == direction:
+                    continue
+                opp_off = int(opp["off_day_num"])
+                opp_pass_rel = float(opp["pass_time_by_station"][station])
+                # Check opposite runs originating on day -1, 0, +1 relative to service_date
+                matched_opp = False
+                for day_shift in (-1, 0, 1):
+                    opp_weekday = (weekday + day_shift) % 7
+                    if opp_weekday == opp_off:
+                        continue
+                    opp_abs_min = opp_pass_rel + day_shift * 1440.0
+                    if abs(opp_abs_min - arr_abs_min) <= 60.0:
+                        matched_opp = True
+                        break
+                if matched_opp:
+                    count += 1
+
+            lookup[(t_name, direction, station, weekday)] = count
+
+    return lookup
+
+
+def _normalize_text(val: object) -> str:
+    if val is None or pd.isna(val):
+        return ""
+    text = " ".join(str(val).strip().split())
+    return "" if text.lower() in _INVALID_TEXT_TOKENS else text
+
+
+def _build_weather_tables(
+    weather_df: pd.DataFrame,
+) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
+    """Prepare exact hourly weather lookup and seasonal climatology fallbacks."""
+    weather_cols = [
+        "weather_fog_proxy",
+        "weather_temp_c",
+        "weather_humidity",
+        "weather_wind_kmh",
+        "weather_precip_mm",
+    ]
+    if weather_df.empty:
+        empty = pd.DataFrame(columns=["weather_hub", "weather_hour_dt", *weather_cols])
+        return empty, pd.DataFrame(), pd.DataFrame()
+
+    w = weather_df.rename(
+        columns={
+            "hub": "weather_hub",
+            "time_dt": "weather_hour_dt",
+            "fog_proxy": "weather_fog_proxy",
+            "temperature_2m": "weather_temp_c",
+            "relative_humidity_2m": "weather_humidity",
+            "wind_speed_10m": "weather_wind_kmh",
+            "precipitation": "weather_precip_mm",
+        }
     )
-
-    if "_parsed_date" in cleaned.columns:
-        valid_mask = valid_mask & cleaned["_parsed_date"].notna()
-
-    if is_training:
-        if target_col not in cleaned.columns:
-            raise ValueError(f"Missing target column '{target_col}' during training.")
-        cleaned[target_col] = pd.to_numeric(cleaned[target_col], errors="coerce")
-        valid_mask = valid_mask & cleaned[target_col].between(min_delay, max_delay)
-
-        cleaned = cleaned.loc[valid_mask].copy()
-        cleaned = cleaned.drop_duplicates()
-
-        dedup_subset = [
-            col
-            for col in ("_parsed_date", "train_name", "from_station", "to_station", "hour", "_minute")
-            if col in cleaned.columns
-        ]
-        if dedup_subset:
-            cleaned = cleaned.drop_duplicates(subset=dedup_subset, keep="first")
-    else:
-        if not valid_mask.all():
-            invalid_rows = cleaned.index[~valid_mask].tolist()
-            raise ValueError(f"Invalid or missing input values at row(s): {invalid_rows}")
-
-    return cleaned
-
-
-def _engineer_features(df: pd.DataFrame) -> pd.DataFrame:
-    """Finalize feature dtypes and calendar flags."""
-    featured = df.copy()
-
-    featured["distance_km"] = featured["distance_km"].astype("float64")
-    featured["stations_crossed"] = featured["stations_crossed"].astype("int64")
-    featured["signals_count"] = featured["signals_count"].astype("int64")
-    featured["month"] = featured["month"].astype("int64")
-    featured["day_of_week"] = featured["day_of_week"].astype("int64")
-    featured["hour"] = featured["hour"].astype("int64")
-
-    # In Bangladesh, the standard weekend is Friday (4) and Saturday (5).
-    featured["is_weekend"] = featured["day_of_week"].isin([4, 5]).astype("int64")
-    return featured
+    exact = w[["weather_hub", "weather_hour_dt", *weather_cols]].drop_duplicates(
+        subset=["weather_hub", "weather_hour_dt"]
+    )
+    clim_hub_mh = (
+        w.groupby(["weather_hub", "month", "hour"], as_index=False)[weather_cols]
+        .mean()
+    )
+    clim_mh = w.groupby(["month", "hour"], as_index=False)[weather_cols].mean()
+    return exact, clim_hub_mh, clim_mh
 
 
 def preprocess_data(
@@ -320,76 +397,260 @@ def preprocess_data(
     categories: dict[str, list[str]] | None = None,
     is_training: bool = True,
     stations_df: pd.DataFrame | None = None,
-    target_col: str = "delay_minutes",
-    min_delay: float = MIN_VALID_DELAY_MINUTES,
-    max_delay: float = MAX_VALID_DELAY_MINUTES,
+    timetable_df: pd.DataFrame | None = None,
+    holidays_df: pd.DataFrame | None = None,
+    weather_df: pd.DataFrame | None = None,
+    target_col: str = "arrival_delay_min",
+    fog_override: str | None = None,
 ) -> tuple[pd.DataFrame, pd.Series | None, dict[str, list[str]]]:
-    """Preprocess raw train delay data identically for training and prediction.
+    """Preprocess train arrival records identically for training and prediction.
 
     Args:
-        df: Raw input DataFrame containing `train_name`, `from_station` and
-            `to_station` (or precomputed route columns), `date`, `scheduled_time`
-            (or `hour`), and `target_col` when `is_training=True`.
-        categories: Optional saved mapping `{"train_name": [...], "direction": [...]}`
-            fitted during training. Must be provided during prediction.
-        is_training: When True, drops invalid rows/duplicates and returns `y`.
-            When False, validates inputs strictly and returns `y=None`.
-        stations_df: Optional stations reference DataFrame (loaded from
-            `data/stations.csv` if omitted).
-        target_col: Target column name for delay in minutes.
-        min_delay: Minimum allowed delay (inclusive) during training.
-        max_delay: Maximum allowed delay (inclusive) during training.
+        df: Input DataFrame containing `train_name`, `direction`, `service_date`
+            (or `date`), and `station`, plus `target_col` when `is_training=True`.
+        categories: Saved category mapping for categorical columns when `is_training=False`.
+        is_training: When True, filters invalid/off-day rows and returns `y`.
+            When False, validates strictly and returns `y=None`.
+        stations_df: Optional preloaded stations DataFrame.
+        timetable_df: Optional preloaded timetable DataFrame.
+        holidays_df: Optional preloaded holidays DataFrame.
+        weather_df: Optional preloaded hourly weather DataFrame.
+        target_col: Name of target column (`arrival_delay_min`).
+        fog_override: Optional UI fog level for future dates: `'none'`, `'light'`,
+            `'dense'`, or `None` / `'auto'`.
 
     Returns:
-        Tuple `(X, y, fitted_categories)` with exact columns `FEATURE_COLUMNS`.
+        `(X, y, fitted_categories)` with exact columns `FEATURE_COLUMNS`.
     """
     if df is None or not isinstance(df, pd.DataFrame):
         raise TypeError("Input 'df' must be a pandas DataFrame.")
     if df.empty:
         raise ValueError("Input DataFrame is empty.")
 
-    resolved_stations = stations_df if stations_df is not None else load_stations_df()
+    st_df = stations_df if stations_df is not None else load_stations_df()
+    tt_df = timetable_df if timetable_df is not None else load_timetable_df()
+    hol_df = holidays_df if holidays_df is not None else load_holidays_df()
+    w_df = weather_df if weather_df is not None else load_weather_df()
 
-    cleaned = _clean_and_validate(
-        df=df,
-        stations_df=resolved_stations,
-        is_training=is_training,
-        target_col=target_col,
-        min_delay=min_delay,
-        max_delay=max_delay,
+    work = df.copy()
+    if "service_date" not in work.columns and "date" in work.columns:
+        work["service_date"] = work["date"]
+
+    required_input = {"train_name", "direction", "service_date", "station"}
+    missing = required_input - set(work.columns)
+    if missing:
+        raise ValueError(f"Input is missing required columns: {sorted(missing)}")
+
+    for col in ("train_name", "direction", "station"):
+        work[col] = work[col].map(_normalize_text)
+
+    work["_service_dt"] = pd.to_datetime(work["service_date"], format="mixed", errors="coerce").dt.normalize()
+
+    stop_meta = build_stop_metadata(st_df, tt_df)
+    pressure_lookup = build_crossing_pressure_lookup(st_df, tt_df)
+
+    # Canonical station/train casing lookup from timetable
+    valid_keys = {
+        (str(r["train_name"]).lower(), str(r["direction"]).lower(), str(r["station"]).lower()): (
+            str(r["train_name"]),
+            str(r["direction"]),
+            str(r["station"]),
+        )
+        for _, r in stop_meta.iterrows()
+    }
+
+    canon_trains: list[str] = []
+    canon_dirs: list[str] = []
+    canon_stations: list[str] = []
+    key_valid: list[bool] = []
+    for _, r in work.iterrows():
+        k = (str(r["train_name"]).lower(), str(r["direction"]).lower(), str(r["station"]).lower())
+        if k in valid_keys:
+            ct, cd, cs = valid_keys[k]
+            canon_trains.append(ct)
+            canon_dirs.append(cd)
+            canon_stations.append(cs)
+            key_valid.append(True)
+        else:
+            canon_trains.append(str(r["train_name"]))
+            canon_dirs.append(str(r["direction"]))
+            canon_stations.append(str(r["station"]))
+            key_valid.append(False)
+
+    work["train_name"] = canon_trains
+    work["direction"] = canon_dirs
+    work["station"] = canon_stations
+    work["_key_valid"] = key_valid
+
+    merged = work.merge(
+        stop_meta,
+        on=["train_name", "direction", "station"],
+        how="left",
+        suffixes=("_raw", ""),
+    )
+    # Restore index alignment
+    merged.index = work.index
+
+    day_of_week = merged["_service_dt"].dt.day_of_week
+    is_not_off_day = merged["_service_dt"].notna() & merged["off_day_num"].notna() & (
+        day_of_week != merged["off_day_num"]
+    )
+    valid_mask = (
+        merged["_key_valid"]
+        & merged["train_name"].isin(VALID_TRAINS)
+        & merged["direction"].isin(VALID_DIRECTIONS)
+        & is_not_off_day
     )
 
-    if cleaned.empty:
-        raise ValueError("No valid rows remain after cleaning and validation.")
+    if is_training:
+        if target_col not in merged.columns:
+            raise ValueError(f"Missing target column '{target_col}' during training.")
+        merged[target_col] = pd.to_numeric(merged[target_col], errors="coerce")
+        valid_mask = valid_mask & merged[target_col].between(
+            MIN_VALID_DELAY_MINUTES, MAX_VALID_DELAY_MINUTES
+        )
+        merged = merged.loc[valid_mask].copy()
+        merged = merged.drop_duplicates(
+            subset=["train_name", "direction", "_service_dt", "station"],
+            keep="first",
+        )
+    else:
+        if not valid_mask.all():
+            bad = merged.index[~valid_mask].tolist()
+            raise ValueError(
+                f"Invalid train/direction/station or scheduled off-day at row(s): {bad}"
+            )
 
-    featured = _engineer_features(cleaned)
+    if merged.empty:
+        raise ValueError("No valid rows remain after cleaning and timetable validation.")
+
+    # Real clock arrival datetime at the station (handles midnight wrap for Padma/Dhumketu)
+    dep_parts = merged["origin_dep_str"].str.split(":", expand=True).astype(int)
+    origin_offset_min = dep_parts[0] * 60 + dep_parts[1]
+    sched_arr_dt = (
+        merged["_service_dt"]
+        + pd.to_timedelta(origin_offset_min + merged["scheduled_min_from_origin"], unit="m")
+    )
+    merged["scheduled_arr_hour"] = sched_arr_dt.dt.hour.astype("int64")
+    merged["is_night"] = (
+        (merged["scheduled_arr_hour"] >= FOG_NIGHT_START_HOUR)
+        | (merged["scheduled_arr_hour"] < FOG_MORNING_END_HOUR)
+    ).astype("int64")
+    merged["month"] = sched_arr_dt.dt.month.astype("int64")
+    merged["day_of_week"] = merged["_service_dt"].dt.day_of_week.astype("int64")
+    merged["is_high_demand_day"] = merged["day_of_week"].isin(HIGH_DEMAND_DAYS).astype("int64")
+
+    holiday_dates = set(hol_df["date"].dt.normalize().tolist())
+    eid_dates = hol_df.loc[hol_df["is_eid_day"] == 1, "date"].dt.normalize().to_numpy()
+    merged["is_holiday"] = merged["_service_dt"].isin(holiday_dates).astype("int64")
+
+    if len(eid_dates) > 0:
+        svc_np = merged["_service_dt"].to_numpy()[:, None]
+        diff_days = np.abs((svc_np - eid_dates[None, :]).astype("timedelta64[D]").astype(int))
+        merged["days_to_nearest_eid"] = diff_days.min(axis=1).astype("int64")
+    else:
+        merged["days_to_nearest_eid"] = 365
+
+    merged["crossing_pressure"] = [
+        pressure_lookup[(str(r["train_name"]), str(r["direction"]), str(r["station"]), int(r["day_of_week"]))]
+        for _, r in merged.iterrows()
+    ]
+    merged["crossing_pressure"] = merged["crossing_pressure"].astype("int64")
+
+    # Weather attachment: exact cached Open-Meteo hour first, else seasonal (hub, month, hour) climatology
+    merged["weather_hour_dt"] = sched_arr_dt.dt.floor("h")
+    exact_w, clim_hub_mh, clim_mh = _build_weather_tables(w_df)
+    weather_cols = [
+        "weather_fog_proxy",
+        "weather_temp_c",
+        "weather_humidity",
+        "weather_wind_kmh",
+        "weather_precip_mm",
+    ]
+
+    if not exact_w.empty:
+        merged = merged.merge(exact_w, on=["weather_hub", "weather_hour_dt"], how="left")
+        missing_w = merged["weather_fog_proxy"].isna()
+        if missing_w.any():
+            clim_fill = merged.loc[missing_w, ["weather_hub", "month"]].copy()
+            clim_fill["hour"] = merged.loc[missing_w, "scheduled_arr_hour"].to_numpy()
+            clim_fill = clim_fill.merge(clim_hub_mh, on=["weather_hub", "month", "hour"], how="left")
+            for col in weather_cols:
+                vals = merged.loc[missing_w, col].to_numpy(dtype=float)
+                fill_vals = clim_fill[col].to_numpy(dtype=float)
+                merged.loc[missing_w, col] = np.where(np.isnan(vals), fill_vals, vals)
+
+        still_missing = merged["weather_fog_proxy"].isna()
+        if still_missing.any():
+            clim2 = pd.DataFrame(
+                {
+                    "month": merged.loc[still_missing, "month"].to_numpy(),
+                    "hour": merged.loc[still_missing, "scheduled_arr_hour"].to_numpy(),
+                }
+            ).merge(clim_mh, on=["month", "hour"], how="left")
+            for col in weather_cols:
+                merged.loc[still_missing, col] = clim2[col].to_numpy(dtype=float)
+    else:
+        # Fallback if weather_hourly.csv is missing
+        fog_month_default = merged["month"].map({11: 0.08, 12: 0.25, 1: 0.25, 2: 0.10}).fillna(0.0)
+        night_mult = np.where(merged["is_night"] == 1, 1.0, 0.05)
+        merged["weather_fog_proxy"] = fog_month_default * night_mult
+        merged["weather_temp_c"] = 25.0
+        merged["weather_humidity"] = 75.0
+        merged["weather_wind_kmh"] = 6.0
+        merged["weather_precip_mm"] = 0.0
+
+    if fog_override is not None and fog_override.lower() in FOG_OVERRIDE_MAP:
+        merged["weather_fog_proxy"] = FOG_OVERRIDE_MAP[fog_override.lower()]
+
+    # Enforce numeric dtypes
+    for int_col in (
+        "stop_order",
+        "scheduled_min_from_origin",
+        "scheduled_halt_min",
+        "cumulative_signals",
+        "scheduled_arr_hour",
+        "is_night",
+        "month",
+        "day_of_week",
+        "is_high_demand_day",
+        "is_holiday",
+        "days_to_nearest_eid",
+        "is_fog_region",
+        "crossing_pressure",
+    ):
+        merged[int_col] = merged[int_col].astype("int64")
+
+    for float_col in (
+        "km_from_origin",
+        "km_in_recovery_zone_so_far",
+        "weather_fog_proxy",
+        "weather_temp_c",
+        "weather_humidity",
+        "weather_wind_kmh",
+        "weather_precip_mm",
+    ):
+        merged[float_col] = merged[float_col].astype("float64")
 
     if categories is None:
         if not is_training:
             raise ValueError(
-                "Saved 'categories' must be passed when is_training=False "
-                "to avoid category/feature mismatch."
+                "Saved 'categories' must be passed when is_training=False to prevent feature mismatch."
             )
         fitted_categories: dict[str, list[str]] = {
-            col: sorted(featured[col].dropna().astype(str).unique().tolist())
+            col: sorted(merged[col].dropna().astype(str).unique().tolist())
             for col in CATEGORICAL_COLUMNS
         }
     else:
-        fitted_categories = {
-            col: list(categories[col]) for col in CATEGORICAL_COLUMNS
-        }
+        fitted_categories = {col: list(categories[col]) for col in CATEGORICAL_COLUMNS}
 
     for col in CATEGORICAL_COLUMNS:
         known_cats = fitted_categories[col]
         cat_dtype = pd.CategoricalDtype(categories=known_cats, ordered=False)
-        series_str = featured[col].astype("string")
-        series_known = series_str.where(series_str.isin(known_cats), pd.NA)
-        featured[col] = series_known.astype(cat_dtype)
+        s_str = merged[col].astype("string")
+        s_known = s_str.where(s_str.isin(known_cats), pd.NA)
+        merged[col] = s_known.astype(cat_dtype)
 
-    X = featured.loc[:, list(FEATURE_COLUMNS)].reset_index(drop=True)
-
-    y: pd.Series | None = None
-    if is_training:
-        y = cleaned[target_col].astype("float64").reset_index(drop=True)
-
+    X = merged.loc[:, list(FEATURE_COLUMNS)].reset_index(drop=True)
+    y = merged[target_col].astype("float64").reset_index(drop=True) if is_training else None
     return X, y, fitted_categories
