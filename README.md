@@ -1,107 +1,100 @@
-# ঢাকা–রাজশাহী ট্রেন ডিলে প্রেডিকশন (Train Delay Prediction)
+# ঢাকা–রাজশাহী ট্রেন Arrival Delay Prediction
 
-ঢাকা–রাজশাহী রেল রুটের ট্রেনগুলোর সম্ভাব্য বিলম্ব (মিনিটে) পূর্বানুমান করার জন্য তৈরি একটি মেশিন লার্নিং প্রজেক্ট (University AI Course Lab Project)।
+University AI Course Lab Project। ব্যবহারকারী **ট্রেন, দিক, তারিখ ও station** দিলে মডেল ওই station-এ ট্রেনের **arrival delay (মিনিট)** predict করে, সাথে নির্ধারিত ও সম্ভাব্য arrival সময় দেখায়।
 
-## প্রজেক্টের বর্ণনা
+> **Timetable আসল (TrainJatri, third-party), কিন্তু delay সম্পূর্ণ simulated।** এটা Bangladesh Railway-র আসল delay data নয়।
 
-এই প্রজেক্টে স্টেশনভিত্তিক রুট বৈশিষ্ট্য, সিঙ্গেল-ট্র্যাক recovery zone, শীতকালীন কুয়াশা, সপ্তাহের দিনের যাত্রীচাপ এবং সময়সূচিভিত্তিক ফিচার ব্যবহার করে কোনো নির্দিষ্ট ট্রেন ও রুটে কত মিনিট ডিলে হতে পারে তা প্রেডিক্ট করা হয়।
+## নতুন problem design
 
-### ফোল্ডার ও ফাইল স্ট্রাকচার
+- পুরনো "from station → to station" ধারণা বাদ। ট্রেনের delay origin থেকে জমে, যাত্রী কোথায় উঠল তাতে বদলায় না।
+- ৪টা ট্রেন (Banalata, Silkcity, Dhumketu, Padma), দুই দিক, `service_date` ২০২৫-০৪-০১ থেকে ২০২৬-১১-৩০।
+- `service_date` = ট্রেন origin থেকে যেদিন ছাড়ে। Off day, day-of-week, ছুটি/Eid এ দিয়ে; রাত/fog/ঘণ্টা প্রতিটা station-এর **আসল ঘড়ির সময়** দিয়ে (মধ্যরাত পেরোলে পরের দিন)।
+- Off day-তে কোনো run নেই; origin-এ কোনো row নেই; target `arrival_delay_min ≥ 0`।
+- Input: আসল timetable + আসল ছুটি + আসল ঐতিহাসিক আবহাওয়া (Open-Meteo)। Target: simulated delay।
+- ভবিষ্যৎ তারিখের আবহাওয়া অজানা, তাই মৌসুমি ডিফল্ট ব্যবহার হয়; app-এ ব্যবহারকারী fog স্তর (নেই/হালকা/ঘন) নিজে বাছতে পারেন।
+
+## Folder structure
 
 ```text
 AI-Lab-Project/
 ├── data/
-│   ├── stations.csv                     # ঢাকা–রাজশাহী রুটের স্টেশন, দূরত্ব, সিগন্যাল ও হল্ট তথ্য
-│   └── train_delay.csv                  # সিমুলেটেড সিন্থেটিক ডেটাসেট (৪,৫০০ সারি)
-├── models/
-│   ├── delay_model.pkl                  # সেরা ট্রেইন করা ML মডেল
-│   ├── categories.pkl                   # ট্রেন ও দিকের সংরক্ষিত ক্যাটাগরি তালিকা
-│   └── feature_importance.png           # সেরা মডেলের Feature Importance গ্রাফ
-├── reports/
-│   ├── delay_profile_dhaka_rajshahi.png # ঢাকা-উৎপত্তি যাত্রার স্টেশনভিত্তিক ডিলে প্রোফাইল
-│   ├── monthly_mean_delay.png           # মাসভিত্তিক গড় ডিলে (শীতকালীন কুয়াশার প্রভাব)
-│   └── day_of_week_mean_delay.png       # সপ্তাহের দিনভিত্তিক গড় ডিলে
+│   ├── timetable.csv        # আসল timetable (TrainJatri)
+│   ├── stations.csv         # ১৬টা station: km, signal (assumption), recovery/fog flag
+│   ├── holidays.csv         # ২০২৫–২০২৬ ছুটি ও Eid
+│   ├── weather_hourly.csv   # Open-Meteo আবহাওয়া (cache)
+│   └── train_delay.csv      # Simulated dataset (৩৮,১০৬ row, ৪,১৭৬ run)
+├── docs/
+│   ├── data_dictionary.md           # প্রতিটা column: real না simulated
+│   └── assumptions_and_sources.md   # সব source ও assumption
+├── models/                  # delay_model.pkl, categories.pkl, feature_importance.png
+├── reports/                 # validation ও residual graph
 ├── src/
-│   ├── generate_data.py                 # ডোমেইন-নলেজ ভিত্তিক station-by-station সিমুলেশন
-│   ├── validate_data.py                 # ডোমেইন নিয়ম যাচাই ও ডায়াগনস্টিক প্লট তৈরি
-│   ├── preprocess.py                    # শেয়ার্ড ডেটা ক্লিনিং ও রুট/রিকাভারি/কুয়াশা ফিচার তৈরি
-│   ├── train.py                         # ৮০/২০ স্প্লিট, Baseline ও ৩টি ML মডেল ট্রেনিং ও মূল্যায়ন
-│   └── predict.py                       # সেভ করা মডেল দিয়ে প্রেডিকশন (`predict_delay`)
-├── app.py                               # বাংলায় Streamlit ওয়েব UI
-├── check_model.py                       # সেভ করা মডেলের ধরন ও প্যারামিটার দেখার স্ক্রিপ্ট
-├── requirements.txt                     # প্রয়োজনীয় Python প্যাকেজ তালিকা
-└── README.md
+│   ├── fetch_weather.py     # Open-Meteo থেকে আবহাওয়া নামানো ও fog proxy
+│   ├── generate_data.py     # Timetable-ভিত্তিক delay simulation (CONFIG block)
+│   ├── validate_data.py     # ডেটা validation + calibration check + graph
+│   ├── preprocess.py        # শেয়ার্ড feature engineering (train ও predict একই)
+│   ├── train.py             # GroupKFold CV + holdout + মডেল তুলনা
+│   └── predict.py           # predict_arrival_delay(...)
+├── app.py                   # বাংলা Streamlit UI
+├── check_model.py
+└── requirements.txt
 ```
 
-### সিমুলেশন রুলস ও ডোমেইন অনুমানসমূহ (Assumptions)
+## চালানোর ধাপ
 
-বাংলাদেশ রেলওয়ের বাস্তব অপারেশনাল ডেটা উন্মুক্ত না থাকায় `src/generate_data.py`-এর কনফিগ ব্লকে নিচের **অনুমানগুলো (assumptions)** টিউনেবল কনস্ট্যান্ট হিসেবে ব্যবহার করে প্রতিটি যাত্রা **station-by-station** সিমুলেট করা হয়েছে:
-
-1. **Normal sections (স্বাভাবিক অংশে বিলম্ব বৃদ্ধি):** দূরত্ব (`km`), প্রতিটি সেগমেন্টের `signals_to_next`, মধ্যবর্তী স্টেশনের `avg_halt_min` এবং ক্রসিং অপেক্ষার সাথে `running_delay` ধীরে ধীরে বাড়ে।
-2. **Recovery zone (`Ullapara` ↔ `Ishwardi Bypass`, orders 8–11):** অনুমান করা হয়েছে এই সিঙ্গেল-ট্র্যাক অংশে ট্রেন দ্রুত চলে এবং সিগন্যাল ও স্টেশন হল্ট তুলনামূলক কম (তাই `data/stations.csv`-এ এই সেগমেন্টগুলোর `signals_to_next` ও `avg_halt_min` প্রায় অর্ধেক করা হয়েছে)। পূর্বে বিলম্ব নিয়ে প্রবেশ করলে উভয় দিকেই ট্রেন প্রায় `50–60%` সময় রিকভার করতে পারে (সর্বোচ্চ ~`25` মিনিট পর্যন্ত সীমাবদ্ধ), আর শূন্য/সামান্য বিলম্ব থাকলে প্রায় কোনো রিকভারি হয় না; `running_delay` কখনো `0`-এর নিচে যায় না।
-3. **Winter fog (শীতকালীন কুয়াশা):** নভেম্বর (হালকা, weight `0.5`) এবং ডিসেম্বর–জানুয়ারিতে (তীব্র, weight `1.0`) কুয়াশার কারণে অতিরিক্ত বিলম্ব হয়। রাত ও ভোর (`21:00–09:00`) সময়ে কুয়াশা সবচেয়ে বেশি এবং দুপুরে কম। ভৌগোলিকভাবে যমুনার পশ্চিম অংশ (`Bangabandhu Bridge East -> Rajshahi`) সবচেয়ে বেশি এবং `Dhaka–Tangail` অংশ তুলনামূলক হালকাভাবে প্রভাবিত হয়; এছাড়া কুয়াশাচ্ছন্ন সময়ে recovery zone-এর রিকভারি ক্ষমতা কমে (`x 0.65–0.83`)।
-4. **Day-of-week passenger load:** বৃহস্পতিবার, শুক্রবার ও শনিবার উচ্চ যাত্রীচাপ থাকলেও (`is_high_demand_day = 1`) বিলম্ব সামান্য কম (`~8%` কম গুনিতক), আর রবিবার–বুধবার তুলনামূলক সামান্য বেশি (`~7%` বেশি গুনিতক) ধরা হয়েছে।
-5. **Peak hours ও train offsets:** সকাল (`07:00–10:59`) ও সন্ধ্যা (`16:00–21:59`) রাশ আওয়ারে অতিরিক্ত চাপ, ট্রেনভেদে সামান্য গতি-পার্থক্য এবং স্টোকাস্টিক নয়েজ যুক্ত করা হয়েছে।
-6. **Right-skewed tails (বিরল ইনসিডেন্ট):** প্রায় `2.5%` যাত্রায় সিগন্যাল/ইঞ্জিন ত্রুটি বা লেভেল-ক্রসিং ঘটনার জন্য `30–120` মিনিট অতিরিক্ত বিলম্ব যোগ হয়; সব ক্ষেত্রেই বিলম্ব `[0, 600]` মিনিটের মধ্যে সীমাবদ্ধ থাকে।
-
-### পাইপলাইন ও মডেলসমূহ
-
-- **শেয়ার্ড প্রিপ্রসেসিং (`src/preprocess.py`):** `route_features()` ও `preprocess_data()` ট্রেনিং ও প্রেডিকশন উভয় ক্ষেত্রেই একই কলাম, অর্ডার ও ডেটা টাইপ নিশ্চিত করে। এতে `km_in_recovery_zone`, `stations_in_recovery_zone`, `crosses_recovery_zone`, `km_before_recovery`, `km_in_fog_region`, `is_high_demand_day`, `fog_season_weight`, `is_night`, এবং `is_peak_hour` ফিচার যুক্ত আছে।
-- **তুলনা করা মডেল (`src/train.py`):**
-  1. `Baseline (Train Mean)` — ট্রেনভিত্তিক গড় ডিলে
-  2. `LinearRegression`
-  3. `RandomForest` (`RandomForestRegressor`)
-  4. `XGBoost` (`XGBRegressor`, `enable_categorical=True`)
-- **মূল্যায়ন মেট্রিক্স:** `MAE`, `RMSE` এবং `R²`।
-
----
-
-## কীভাবে চালাতে হয়
-
-### ১. Virtual Environment সক্রিয় করা
-
-```powershell
-.\venv\Scripts\Activate.ps1
+```bash
+pip install -r requirements.txt
+python src/generate_data.py     # (ঐচ্ছিক) dataset আবার তৈরি, seed=42
+python src/validate_data.py     # calibration ও domain check; ব্যর্থ হলে non-zero exit
+python src/train.py             # মডেল train ও মূল্যায়ন
+streamlit run app.py            # ওয়েব অ্যাপ
 ```
 
-*(নতুন পরিবেশে প্যাকেজ ইনস্টল করতে চাইলে `.\venv\Scripts\python.exe -m pip install -r requirements.txt` চালান।)*
+Python থেকে প্রেডিকশন:
 
-### ২. সিমুলেটেড ডেটা তৈরি ও ডোমেইন যাচাই
-
-```powershell
-.\venv\Scripts\python.exe src\generate_data.py
-.\venv\Scripts\python.exe src\validate_data.py
+```python
+from src.predict import predict_arrival_delay
+predict_arrival_delay("Silkcity Express", "Dhaka-Rajshahi", "2026-01-15", "Rajshahi", fog_override="dense")
 ```
 
-`validate_data.py` সব ডোমেইন-রুল পরীক্ষা করে কনসোলে `PASS/FAIL` রিপোর্ট প্রিন্ট করে (কোনো চেক ব্যর্থ হলে non-zero exit code দেয়) এবং `reports/` ফোল্ডারে তিনটি প্লট সংরক্ষণ করে।
+`fog_override`: `None` (স্বয়ংক্রিয়), `"none"`, `"light"`, `"dense"`।
 
-### ৩. মডেল ট্রেনিং ও মূল্যায়ন
+> **সতর্কতা:** `models/delay_model.pkl` নির্দিষ্ট scikit-learn version-এ তৈরি। অন্য মেশিনে load না হলে `python src/train.py` আবার চালান।
 
-```powershell
-.\venv\Scripts\python.exe src\train.py
-```
+## মূল্যায়ন পদ্ধতি
 
-এটি `data/train_delay.csv` লোড করে ৮০/২০ train-test split-এ সব মডেল মূল্যায়ন করবে, কনসোলে মেট্রিক্স টেবিল ও Top-10 feature importance প্রিন্ট করবে এবং `models/` ফোল্ডারে `delay_model.pkl`, `categories.pkl` ও `feature_importance.png` সেভ করবে।
+- Dev set: `service_date < 2026-10-01`; **5-fold GroupKFold** (ISO সপ্তাহ অনুযায়ী group, তাই একই সপ্তাহ train ও test-এ ভাগ হয় না)।
+- আলাদা **holdout**: ২০২৬-১০-০১ থেকে ২০২৬-১১-৩০, tuning-এ ব্যবহার হয়নি।
+- Baseline: (ক) সবসময় ০ মিনিট, (খ) train+station-ভিত্তিক গড়। মডেল: LinearRegression, RandomForest, XGBoost।
+- Metric: MAE, RMSE, R²; সাথে BR-এর ৩০ মিনিটের "late" সংজ্ঞায় precision/recall।
 
-### ৪. Python থেকে প্রেডিকশন টেস্ট ও মডেল পরিদর্শন
+### ফলাফল (RMSE ও R², `python src/train.py`)
 
-```powershell
-.\venv\Scripts\python.exe -c "from src.predict import predict_delay; print(predict_delay('Silkcity Express', 'Dhaka', 'Rajshahi', '2026-01-15', '22:30'))"
-.\venv\Scripts\python.exe check_model.py
-```
+| Model | CV RMSE | CV R² | Holdout RMSE | Holdout R² |
+|---|---|---|---|---|
+| Baseline (Always 0) | 13.997 | -0.875 | 13.029 | -0.843 |
+| Baseline (Train+Station Mean) | 9.493 | 0.138 | 9.208 | 0.080 |
+| LinearRegression | 8.144 | 0.365 | 8.720 | 0.175 |
+| **RandomForest (নির্বাচিত)** | **7.220** | **0.501** | **8.564** | **0.204** |
+| XGBoost | 7.230 | 0.500 | 8.985 | 0.124 |
 
-### ৫. Streamlit ওয়েব অ্যাপ চালানো
+MAE (CV): Baseline-0 ৯.৫৬ → Train+Station Mean ৫.৩৭ → RandomForest ৩.৮৬। Holdout MAE: ৮.৮১ → ৪.৯১ → ৪.২১।
 
-```powershell
-.\venv\Scripts\streamlit.exe run app.py
-```
-
-ব্রাউজারে অ্যাপ খুলে গেলে ট্রেন, স্টেশন, তারিখ ও নির্ধারিত সময় নির্বাচন করে **"পূর্বাভাস দেখুন"** বাটনে ক্লিক করলে বাংলায় সম্ভাব্য ডিলের পূর্বাভাস দেখা যাবে।
-
----
+**ব্যাখ্যা:**
+- মডেল baseline-এর চেয়ে ভালো, কিন্তু holdout-এ R² (০.২০) CV-এর (০.৫০) চেয়ে অনেক কম। Holdout (অক্টোবর–নভেম্বর) মূলত স্বাভাবিক মাস, কুয়াশা কম, তাই delay-র বৈচিত্র্য কম এবং ৩০ মিনিটের বেশি late-এর সংখ্যাও কম; এ কারণে holdout-এ late-recall মাত্র ~০.১০।
+- RandomForest ও XGBoost CV-তে প্রায় সমান; RandomForest সামান্য এগিয়ে।
+- কুয়াশার মৌসুমে (Nov–Jan) R² ০.৬৬, স্বাভাবিক মাসে ০.২৩ — কুয়াশার নিয়মটা মডেল ভালো ধরেছে।
+- Feature importance-এর শীর্ষে `weather_fog_proxy`, `weather_temp_c`, `scheduled_arr_hour`, `km_from_origin`, `days_to_nearest_eid`। Recovery zone-এর feature শীর্ষ ১৫-এ নেই — অর্থাৎ মডেল এই নিয়মটা তুলনামূলক দুর্বলভাবে ধরছে।
 
 ## Limitations (সীমাবদ্ধতা)
 
-- **Synthetic / সিমুলেটেড ডেটা:** এই প্রজেক্টের ডেটাসেট (`data/train_delay.csv`) **সম্পূর্ণ SYNTHETIC (ডোমেইন-নলেজ অনুমানের ভিত্তিতে কৃত্রিমভাবে সিমুলেটেড)** — বাংলাদেশ রেলওয়ের প্রকৃত ঐতিহাসিক বা রিয়েল-টাইম অপারেশনাল ডেটা নয়। ফলে মডেলের প্রেডিকশন কেবল সিমুলেটেড প্যাটার্ন ও অনুমানগুলোর ওপর ভিত্তি করে কাজ করে।
-- **অপ্রত্যাশিত বাস্তব ঘটনার অনিশ্চয়তা:** সিগন্যালিং বা ইঞ্জিন ত্রুটি, ক্রসিং বিলম্ব, রেললাইন রক্ষণাবেক্ষণ বা তাৎক্ষণিক আবহাওয়ার আকস্মিক পরিবর্তন মডেল আগে থেকে নিশ্চিতভাবে জানতে পারে না।
-- **একাডেমিক ব্যবহারের জন্য সীমাবদ্ধ:** এটি মূলত University AI Course Lab Project হিসেবে শেখা ও ডেমোনস্ট্রেশনের উদ্দেশ্যে নির্মিত; প্রকৃত যাত্রার সময়সূচি বা সিদ্ধান্ত গ্রহণের জন্য ব্যবহারযোগ্য নয়।
+- **Timetable আসল (third-party source), কিন্তু delay সম্পূর্ণ simulated।** এটা বাংলাদেশ রেলওয়ের আসল delay data নয়।
+- **Model আসলে simulation-এর নিয়ম শিখছে।** তাই R² আসল delay-র প্রমাণ নয়; আসল ট্রেনের delay predict করার সক্ষমতা এখানে যাচাই হয়নি।
+- Timetable ২০২৫-০৪ থেকে ২০২৬-১১ অপরিবর্তিত ধরা হয়েছে; TrainJatri অফিসিয়াল নয়, BR e-ticket-এর সাথে মিলিয়ে দেখা উচিত।
+- Station-এর km প্রায় সবই `approx`; signal সংখ্যা, single-line ও recovery zone অনুমান।
+- `crossing_pressure` শুধু এই ৪টা ট্রেন থেকে হিসাব; লোকাল, মালবাহী ও অন্য intercity ট্রেন নেই।
+- ২০২৬-১১-৩০-এর পরের তারিখে ছুটি/Eid-এর তথ্য নেই এবং আবহাওয়া মৌসুমি ডিফল্ট; ফলাফল extrapolation।
+- দিনের প্রভাব (×০.৯২ / ×১.০৭) field observation-ভিত্তিক অনুমান।
+- একাডেমিক demo; প্রকৃত যাত্রার সিদ্ধান্তের জন্য ব্যবহারযোগ্য নয়।
+
+বিস্তারিত: [`docs/data_dictionary.md`](docs/data_dictionary.md), [`docs/assumptions_and_sources.md`](docs/assumptions_and_sources.md)।

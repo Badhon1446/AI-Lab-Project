@@ -1,9 +1,12 @@
-"""Streamlit web application for Dhaka-Rajshahi route-based train delay prediction."""
+"""Streamlit web app (Bangla): arrival delay prediction at a station of a Dhaka-Rajshahi train.
+
+Flow: train -> direction -> date -> station (only stops of that train) -> optional fog level.
+Timetable is real (TrainJatri); delay is simulated.
+"""
 
 from __future__ import annotations
 
 import datetime as dt
-import importlib
 from pathlib import Path
 import sys
 
@@ -13,137 +16,157 @@ PROJECT_ROOT = Path(__file__).resolve().parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-import src.preprocess
-import src.predict
-
-importlib.reload(src.preprocess)
-importlib.reload(src.predict)
-from src.predict import get_available_options, predict_delay
-
-
-st.set_page_config(
-    page_title="ট্রেন ডিলে প্রেডিকশন (ঢাকা–রাজশাহী)",
-    page_icon="🚆",
-    layout="centered",
+from src.predict import (  # noqa: E402
+    BR_LATE_THRESHOLD_MINUTES,
+    get_available_options,
+    get_stops_for_train_direction,
+    is_train_off_day,
+    predict_arrival_delay,
 )
 
+TRAIN_DATA_START = dt.date(2025, 4, 1)
+TRAIN_DATA_END = dt.date(2026, 11, 30)
+
+DAY_BN = {
+    "Saturday": "শনিবার",
+    "Sunday": "রবিবার",
+    "Monday": "সোমবার",
+    "Tuesday": "মঙ্গলবার",
+    "Wednesday": "বুধবার",
+    "Thursday": "বৃহস্পতিবার",
+    "Friday": "শুক্রবার",
+}
+DIRECTION_BN = {
+    "Dhaka-Rajshahi": "ঢাকা → রাজশাহী",
+    "Rajshahi-Dhaka": "রাজশাহী → ঢাকা",
+}
+FOG_CHOICES = {
+    "স্বয়ংক্রিয় (তারিখ অনুযায়ী আবহাওয়া / মৌসুমি ডিফল্ট)": None,
+    "কুয়াশা নেই": "none",
+    "হালকা কুয়াশা": "light",
+    "ঘন কুয়াশা": "dense",
+}
+WEATHER_SOURCE_BN = {
+    "historical_open_meteo": "আসল ঐতিহাসিক আবহাওয়া (Open-Meteo)",
+    "seasonal_climatology": "মৌসুমি ডিফল্ট (ওই তারিখের আবহাওয়া অজানা)",
+    "manual_override": "ব্যবহারকারীর বেছে নেওয়া কুয়াশা স্তর",
+}
+
+
+@st.cache_data(show_spinner=False)
+def cached_stops(train: str, direction: str) -> tuple[list[str], str]:
+    return get_stops_for_train_direction(train, direction)
+
+
+def format_delay_bn(minutes: float) -> str:
+    if minutes < 60:
+        return f"{minutes:.1f} মিনিট"
+    h, m = divmod(int(round(minutes)), 60)
+    return f"{minutes:.1f} মিনিট (প্রায় {h} ঘণ্টা {m} মিনিট)"
+
+
+st.set_page_config(page_title="ট্রেন ডিলে প্রেডিকশন (ঢাকা–রাজশাহী)", page_icon="🚆", layout="centered")
 st.title("🚆 ঢাকা–রাজশাহী ট্রেন ডিলে প্রেডিকশন")
 st.caption(
-    "ট্রেন, শুরুর স্টেশন, গন্তব্য স্টেশন, তারিখ ও নির্ধারিত সময় নির্বাচন করে "
-    "রুটের তথ্যসহ সম্ভাব্য দেরির পূর্বাভাস দেখুন।"
-)
-st.caption(
-    "সতর্কতা: এই মডেল ও ডেটাসেট সম্পূর্ণ কৃত্রিম/সিমুলেটেড (SYNTHETIC) — "
-    "এটি বাংলাদেশ রেলওয়ের প্রকৃত ঐতিহাসিক অপারেশনাল রেকর্ড নয়।"
+    "ট্রেন, দিক, তারিখ ও station বেছে নিন। ওই station-এ ট্রেনটি কত মিনিট দেরিতে "
+    "পৌঁছাতে পারে তার পূর্বাভাস দেখুন।"
 )
 
-train_options, station_options, is_model_ready = get_available_options()
+trains, directions, model_ready = get_available_options()
+if not model_ready:
+    st.warning("ট্রেইন করা মডেল পাওয়া যায়নি। আগে `python src/train.py` চালান।")
 
-if not is_model_ready:
+# Widgets are outside a form on purpose so the station list updates with train/direction.
+c1, c2 = st.columns(2)
+with c1:
+    train = st.selectbox("ট্রেনের নাম", options=trains)
+with c2:
+    direction = st.selectbox(
+        "দিক", options=directions, format_func=lambda d: DIRECTION_BN.get(d, d)
+    )
+
+c3, c4 = st.columns(2)
+with c3:
+    # service_date = the date the train leaves its ORIGIN station.
+    service_date = st.date_input(
+        "যাত্রার তারিখ (origin station থেকে ছাড়ার তারিখ)", value=dt.date.today()
+    )
+
+stops, off_day_en = cached_stops(train, direction)
+with c4:
+    station = st.selectbox("Station (যেখানে পৌঁছানোর সময় দেখতে চান)", options=stops)
+
+fog_label = st.radio(
+    "কুয়াশার স্তর (ঐচ্ছিক)",
+    options=list(FOG_CHOICES.keys()),
+    horizontal=False,
+    help="ভবিষ্যৎ তারিখের আবহাওয়া জানা নেই, তাই চাইলে নিজে কুয়াশার স্তর বেছে নিতে পারেন।",
+)
+fog_override = FOG_CHOICES[fog_label]
+
+is_off, off_day_name = is_train_off_day(train, direction, service_date)
+if is_off:
     st.warning(
-        "এখনো ট্রেইন করা মডেল (`models/delay_model.pkl` ও `models/categories.pkl`) পাওয়া যায়নি। "
-        "পূর্বাভাস পেতে আগে `src/train.py` চালিয়ে মডেল সেভ করুন।"
+        f"⚠️ {train} এই দিকে প্রতি **{DAY_BN.get(off_day_name, off_day_name)}** বন্ধ থাকে। "
+        "নির্বাচিত তারিখে ট্রেনটি চলে না, তাই পূর্বাভাস দেওয়া হবে না।"
     )
 
-default_to_index = max(0, len(station_options) - 1)
-
-with st.form("delay_prediction_form"):
-    selected_train = st.selectbox("ট্রেনের নাম", options=train_options)
-
-    col1, col2 = st.columns(2)
-    with col1:
-        from_station = st.selectbox(
-            "যাত্রা শুরুর স্টেশন (From)",
-            options=station_options,
-            index=0,
-        )
-        selected_date = st.date_input("যাত্রার তারিখ", value=dt.date.today())
-    with col2:
-        to_station = st.selectbox(
-            "গন্তব্য স্টেশন (To)",
-            options=station_options,
-            index=default_to_index,
-        )
-        selected_time = st.time_input("নির্ধারিত সময়", value=dt.time(7, 30))
-
-    submitted = st.form_submit_button(
-        "পূর্বাভাস দেখুন",
-        type="primary",
-        width="stretch",
+if service_date < TRAIN_DATA_START or service_date > TRAIN_DATA_END:
+    st.info(
+        f"মডেল {TRAIN_DATA_START} থেকে {TRAIN_DATA_END} সময়ের ডেটায় শেখানো হয়েছে। "
+        "এর বাইরের তারিখে ফলাফল অনুমান-নির্ভর (extrapolation)।"
     )
 
-
-def format_duration_bn(minutes: float) -> str:
-    """Format delay minutes into a clear Bengali duration string."""
-    rounded = round(minutes, 1)
-    if rounded < 60:
-        return f"{rounded:.1f} মিনিট"
-    hours = int(rounded // 60)
-    rem_minutes = rounded - (hours * 60)
-    return f"{rounded:.1f} মিনিট (প্রায় {hours} ঘণ্টা {rem_minutes:.0f} মিনিট)"
-
-
-def format_direction_bn(direction: str) -> str:
-    """Format route direction label in Bengali."""
-    if direction == "Dhaka-Rajshahi":
-        return "ঢাকা → রাজশাহী দিক"
-    return "রাজশাহী → ঢাকা দিক"
-
-
-if submitted:
-    if from_station == to_station:
-        st.warning(
-            "যাত্রা শুরুর স্টেশন এবং গন্তব্য স্টেশন একই হতে পারে না। "
-            "অনুগ্রহ করে ভিন্ন দুটি স্টেশন নির্বাচন করুন।"
+if st.button("পূর্বাভাস দেখুন", type="primary", disabled=(is_off or not model_ready), width="stretch"):
+    try:
+        res = predict_arrival_delay(
+            train_name=train,
+            direction=direction,
+            service_date=service_date,
+            station=station,
+            fog_override=fog_override,
         )
-    elif not is_model_ready:
-        st.error("মডেল ফাইল না থাকায় পূর্বাভাস দেওয়া সম্ভব হচ্ছে না। অনুগ্রহ করে আগে `src/train.py` চালান।")
+    except Exception as exc:  # noqa: BLE001
+        st.error(f"পূর্বাভাস তৈরিতে সমস্যা হয়েছে: {exc}")
     else:
-        date_str = selected_date.strftime("%Y-%m-%d")
-        time_str = selected_time.strftime("%H:%M")
-        try:
-            result = predict_delay(
-                train_name=selected_train,
-                from_station=from_station,
-                to_station=to_station,
-                date_str=date_str,
-                time_str=time_str,
+        delay = float(res["predicted_delay_min"])
+        st.subheader(f"📍 {res['station']} — {DIRECTION_BN.get(direction, direction)}")
+
+        m1, m2, m3 = st.columns(3)
+        m1.metric("নির্ধারিত arrival", res["scheduled_arr_time"])
+        m2.metric("সম্ভাব্য delay", f"{delay:.1f} মি.")
+        m3.metric("সম্ভাব্য পৌঁছানো", res["estimated_arr_time"])
+
+        text = f"সম্ভাব্য delay: **{format_delay_bn(delay)}**"
+        if res["is_br_late"]:
+            st.error(
+                f"{text} — বাংলাদেশ রেলওয়ের ({BR_LATE_THRESHOLD_MINUTES:.0f} মিনিটের) নিয়মে "
+                "**late** ধরা হবে।"
+            )
+        elif delay >= 10:
+            st.warning(f"{text} — late নয়, তবে মাঝারি বিলম্বের সম্ভাবনা আছে।")
+        else:
+            st.success(f"{text} — তুলনামূলক কম বিলম্বের সম্ভাবনা।")
+
+        if res["scheduled_arr_dt"][:10] != res["service_date"]:
+            st.caption(
+                f"এই station-এ ট্রেন মধ্যরাতের পর পৌঁছায় (তারিখ: {res['scheduled_arr_dt'][:10]})।"
             )
 
-            predicted_minutes = float(result["predicted_delay_min"])
-            distance_km = float(result["distance_km"])
-            stations_crossed = int(result["stations_crossed"])
-            signals_count = int(result["signals_count"])
-            direction_bn = format_direction_bn(str(result["direction"]))
-            duration_text = format_duration_bn(predicted_minutes)
-
-            st.subheader("📊 রুটের তথ্য ও পূর্বাভাসের ফলাফল")
-
-            m1, m2, m3, m4 = st.columns(4)
-            m1.metric("দূরত্ব", f"{distance_km:g} কিমি")
-            m2.metric("মাঝের স্টেশন", f"{stations_crossed} টি")
-            m3.metric("সিগন্যাল সংখ্যা", f"{signals_count} টি")
-            m4.metric("আনুমানিক দেরি", f"{predicted_minutes:.1f} মি.")
-
-            if predicted_minutes < 10:
-                st.success(f"চূড়ান্ত আনুমানিক দেরি: **{duration_text}** — তুলনামূলক কম বিলম্বের সম্ভাবনা।")
-            elif predicted_minutes < 30:
-                st.info(f"চূড়ান্ত আনুমানিক দেরি: **{duration_text}** — মাঝারি বিলম্ব হতে পারে।")
-            else:
-                st.warning(f"চূড়ান্ত আনুমানিক দেরি: **{duration_text}** — উল্লেখযোগ্য বিলম্বের সম্ভাবনা রয়েছে।")
-
+        with st.expander("বিস্তারিত তথ্য"):
             st.markdown(
-                f"- **ট্রেন:** {result['train_name']}\n"
-                f"- **রুট:** {result['from_station']} → {result['to_station']} ({direction_bn})\n"
-                f"- **দূরত্ব:** {distance_km:g} কিমি\n"
-                f"- **মাঝের স্টেশন:** {stations_crossed} টি\n"
-                f"- **সিগন্যাল সংখ্যা:** {signals_count} টি\n"
-                f"- **তারিখ ও সময়:** {date_str}, {time_str}"
+                f"- **ট্রেন:** {res['train_name']}\n"
+                f"- **Origin থেকে দূরত্ব:** {res['km_from_origin']:g} কিমি (আনুমানিক)\n"
+                f"- **Origin থেকে এ পর্যন্ত signal:** {res['cumulative_signals']} টি (অনুমান)\n"
+                f"- **Crossing pressure:** {res['crossing_pressure']}\n"
+                f"- **Recovery zone-এ এ পর্যন্ত কিমি:** {res['km_in_recovery_zone_so_far']:g}\n"
+                f"- **Fog proxy:** {res['weather_fog_proxy']}\n"
+                f"- **আবহাওয়ার উৎস:** {WEATHER_SOURCE_BN.get(res['weather_source'], res['weather_source'])}"
             )
-        except Exception as exc:
-            st.error(f"পূর্বাভাস তৈরিতে সমস্যা হয়েছে: {exc}")
 
-feature_plot_path = PROJECT_ROOT / "models" / "feature_importance.png"
-if feature_plot_path.exists():
-    with st.expander("মডেলের Feature Importance গ্রাফ দেখুন"):
-        st.image(str(feature_plot_path), width="stretch")
+st.caption("Timetable আসল (TrainJatri, third-party), delay simulated — বাংলাদেশ রেলওয়ের আসল delay data নয়।")
+
+plot = PROJECT_ROOT / "models" / "feature_importance.png"
+if plot.exists():
+    with st.expander("মডেলের Feature Importance গ্রাফ"):
+        st.image(str(plot), width="stretch")
