@@ -1,0 +1,16 @@
+station,order,km_from_dhaka,signals_to_next,avg_halt_min
+Dhaka,1,0,4,0
+Dhaka Airport,2,18,5,3
+Joydebpur,3,34,6,3
+Tangail,4,96,5,3
+Bangabandhu Bridge East,5,118,4,2
+Shaheed M. Mansur Ali,6,134,4,2
+Jamtail,7,146,5,2
+Ullapara,8,162,4,2
+Boral Bridge,9,178,4,2
+Chatmohar,10,194,5,2
+Ishwardi Bypass,11,214,4,3
+Abdulpur,12,224,3,3
+Arani,13,236,3,2
+Sardah Road,14,246,3,2
+Rajshahi,15,256,0,0

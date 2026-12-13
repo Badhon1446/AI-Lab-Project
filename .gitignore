@@ -1,0 +1,46 @@
+
+# =========================
+# Python Cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+.venv/
+env/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# IDE Settings
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS Generated Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Log and Temporary Files
+# =========================
+*.log
+*.tmp
+temp/
+tmp/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example

@@ -1,0 +1,1501 @@
+train_name,from_station,to_station,direction,distance_km,stations_crossed,signals_count,date,scheduled_time,delay_minutes
+Banalata Express,Chatmohar,Ishwardi Bypass,Dhaka-Rajshahi,20.0,0,5,2025-06-08,21:00,7.2
+Dhumketu Express,Ishwardi Bypass,Abdulpur,Dhaka-Rajshahi,10.0,0,4,2025-10-14,14:10,17.1
+Banalata Express,Arani,Abdulpur,Rajshahi-Dhaka,12.0,0,3,2025-05-27,20:30,9.7
+Padma Express,Arani,Dhaka,Rajshahi-Dhaka,236.0,11,53,2025-10-30,10:40,80.2
+Banalata Express,Sardah Road,Jamtail,Rajshahi-Dhaka,100.0,6,28,2025-09-05,19:45,44.6
+Banalata Express,Ullapara,Joydebpur,Rajshahi-Dhaka,128.0,4,24,2025-09-07,22:40,36.6
+Madhumati Express,Dhaka Airport,Shaheed M. Mansur Ali,Dhaka-Rajshahi,116.0,3,20,2025-10-18,08:20,30.8
+Banalata Express,Ullapara,Ishwardi Bypass,Dhaka-Rajshahi,52.0,2,13,2025-06-09,08:45,27.8
+Dhumketu Express,Abdulpur,Jamtail,Rajshahi-Dhaka,78.0,4,22,2025-11-04,12:50,35.7
+Silkcity Express,Abdulpur,Joydebpur,Rajshahi-Dhaka,190.0,8,41,2025-01-03,20:45,96.2
+Padma Express,Jamtail,Ullapara,Dhaka-Rajshahi,16.0,0,5,2025-01-14,07:10,35.1
+Banalata Express,Dhaka Airport,Abdulpur,Dhaka-Rajshahi,206.0,9,46,2025-08-20,15:30,67.8
+Dhumketu Express,Shaheed M. Mansur Ali,Dhaka,Rajshahi-Dhaka,134.0,4,24,2025-12-25,09:15,67.8
+Padma Express,Abdulpur,Bangabandhu Bridge East,Rajshahi-Dhaka,106.0,6,30,2025-04-18,13:40,49.4
+Madhumati Express,Jamtail,Chatmohar,Dhaka-Rajshahi,48.0,2,13,2025-06-02,20:15,20.4
+Banalata Express,Ishwardi Bypass,Rajshahi,Dhaka-Rajshahi,42.0,3,13,2025-06-18,18:10,27.9
+Padma Express,Ullapara,Chatmohar,Dhaka-Rajshahi,32.0,1,8,2025-03-02,12:10,7.9
+Silkcity Express,Dhaka Airport,Sardah Road,Dhaka-Rajshahi,228.0,11,52,2025-02-13,11:50,72.3
+Padma Express,Tangail,Abdulpur,Dhaka-Rajshahi,128.0,7,35,2025-04-07,19:15,54.7
+Dhumketu Express,Rajshahi,Dhaka Airport,Rajshahi-Dhaka,238.0,12,55,2025-11-26,07:20,86.9
+Madhumati Express,Rajshahi,Boral Bridge,Rajshahi-Dhaka,78.0,5,22,2025-06-19,21:00,42.3
+Dhumketu Express,Chatmohar,Bangabandhu Bridge East,Rajshahi-Dhaka,76.0,4,21,2025-08-02,06:40,33.7
+Dhumketu Express,Joydebpur,Dhaka,Rajshahi-Dhaka,34.0,1,9,2025-03-10,11:40,13.7
+Banalata Express,Joydebpur,Abdulpur,Dhaka-Rajshahi,190.0,8,41,2025-12-04,23:30,89.9
+Banalata Express,Jamtail,Sardah Road,Dhaka-Rajshahi,100.0,6,28,2025-06-20,19:00,53.6
+Banalata Express,Rajshahi,Jamtail,Rajshahi-Dhaka,110.0,7,31,2025-07-28,15:20,41.4
+Padma Express,Arani,Ullapara,Rajshahi-Dhaka,74.0,4,20,2025-04-14,05:15,37.9
+Madhumati Express,Boral Bridge,Bangabandhu Bridge East,Rajshahi-Dhaka,60.0,3,17,2025-02-09,17:40,28.6
+Dhumketu Express,Ishwardi Bypass,Rajshahi,Dhaka-Rajshahi,42.0,3,13,2025-04-28,07:30,30.5
+Madhumati Express,Dhaka Airport,Boral Bridge,Dhaka-Rajshahi,160.0,6,33,2025-05-16,10:45,47.9
+Silkcity Express,Chatmohar,Sardah Road,Dhaka-Rajshahi,52.0,3,15,2025-08-15,14:50,26.9
+Silkcity Express,Dhaka,Ullapara,Dhaka-Rajshahi,162.0,6,33,2025-06-08,23:50,52.2
+Madhumati Express,Arani,Tangail,Rajshahi-Dhaka,140.0,8,38,2025-02-12,14:20,59.6
+Silkcity Express,Shaheed M. Mansur Ali,Rajshahi,Dhaka-Rajshahi,122.0,8,35,2025-02-04,18:40,52.3
+Madhumati Express,Dhaka,Tangail,Dhaka-Rajshahi,96.0,2,15,2025-01-25,20:50,50.6
+Banalata Express,Tangail,Bangabandhu Bridge East,Dhaka-Rajshahi,22.0,0,5,2025-10-11,11:50,10.1
+Madhumati Express,Joydebpur,Dhaka,Rajshahi-Dhaka,34.0,1,9,2025-04-12,07:00,15.8
+Dhumketu Express,Arani,Ishwardi Bypass,Rajshahi-Dhaka,22.0,1,7,2025-08-01,12:10,25.2
+Banalata Express,Arani,Ishwardi Bypass,Rajshahi-Dhaka,22.0,1,7,2025-06-08,07:30,17.6
+Madhumati Express,Dhaka Airport,Ullapara,Dhaka-Rajshahi,144.0,5,29,2025-08-30,10:50,46.4
+Padma Express,Dhaka,Boral Bridge,Dhaka-Rajshahi,178.0,7,37,2025-02-24,17:45,55.8
+Banalata Express,Rajshahi,Dhaka,Rajshahi-Dhaka,256.0,13,59,2025-08-06,08:50,95.7
+Dhumketu Express,Arani,Ishwardi Bypass,Rajshahi-Dhaka,22.0,1,7,2025-08-31,07:15,17.1
+Madhumati Express,Bangabandhu Bridge East,Ullapara,Dhaka-Rajshahi,44.0,2,13,2025-08-10,22:45,24.8
+Banalata Express,Sardah Road,Shaheed M. Mansur Ali,Rajshahi-Dhaka,112.0,7,32,2025-02-11,17:50,65.4
+Madhumati Express,Tangail,Rajshahi,Dhaka-Rajshahi,160.0,10,44,2025-09-30,20:45,61.4
+Padma Express,Shaheed M. Mansur Ali,Boral Bridge,Dhaka-Rajshahi,44.0,2,13,2025-03-12,20:15,23.1
+Silkcity Express,Joydebpur,Boral Bridge,Dhaka-Rajshahi,144.0,5,28,2025-04-14,15:10,39.0
+Dhumketu Express,Joydebpur,Dhaka,Rajshahi-Dhaka,34.0,1,9,2025-10-31,06:20,18.6
+Padma Express,Abdulpur,Bangabandhu Bridge East,Rajshahi-Dhaka,106.0,6,30,2025-07-04,18:50,46.8
+Padma Express,Sardah Road,Joydebpur,Rajshahi-Dhaka,212.0,10,47,2025-03-25,09:40,70.0
+Padma Express,Dhaka,Shaheed M. Mansur Ali,Dhaka-Rajshahi,134.0,4,24,2025-07-11,21:00,42.4
+Padma Express,Ishwardi Bypass,Arani,Dhaka-Rajshahi,22.0,1,7,2025-11-02,21:45,23.3
+Madhumati Express,Boral Bridge,Abdulpur,Dhaka-Rajshahi,46.0,2,13,2025-08-23,16:45,21.0
+Silkcity Express,Ullapara,Rajshahi,Dhaka-Rajshahi,94.0,6,26,2025-11-01,13:45,38.8
+Silkcity Express,Joydebpur,Dhaka,Rajshahi-Dhaka,34.0,1,9,2025-06-24,08:20,12.1
+Padma Express,Abdulpur,Shaheed M. Mansur Ali,Rajshahi-Dhaka,90.0,5,26,2025-06-08,12:10,38.0
+Dhumketu Express,Chatmohar,Sardah Road,Dhaka-Rajshahi,52.0,3,15,2025-06-25,19:15,37.5
+Padma Express,Chatmohar,Tangail,Rajshahi-Dhaka,98.0,5,26,2025-07-21,15:45,38.0
+Dhumketu Express,Dhaka,Tangail,Dhaka-Rajshahi,96.0,2,15,2025-09-11,14:45,28.9
+Dhumketu Express,Dhaka Airport,Chatmohar,Dhaka-Rajshahi,176.0,7,37,2025-07-31,06:30,52.9
+Madhumati Express,Arani,Joydebpur,Rajshahi-Dhaka,202.0,9,44,2025-08-05,13:45,59.6
+Banalata Express,Tangail,Ishwardi Bypass,Dhaka-Rajshahi,118.0,6,31,2025-01-19,06:30,72.3
+Dhumketu Express,Jamtail,Rajshahi,Dhaka-Rajshahi,110.0,7,31,2025-07-10,18:45,67.2
+Silkcity Express,Boral Bridge,Joydebpur,Rajshahi-Dhaka,144.0,5,28,2025-11-05,07:45,44.5
+Banalata Express,Ishwardi Bypass,Jamtail,Rajshahi-Dhaka,68.0,3,18,2025-10-10,08:40,28.6
+Madhumati Express,Chatmohar,Ishwardi Bypass,Dhaka-Rajshahi,20.0,0,5,2025-10-18,11:30,7.0
+Silkcity Express,Dhaka Airport,Rajshahi,Dhaka-Rajshahi,238.0,12,55,2025-06-09,19:20,78.7
+Madhumati Express,Sardah Road,Shaheed M. Mansur Ali,Rajshahi-Dhaka,112.0,7,32,2025-08-12,14:10,49.3
+Silkcity Express,Rajshahi,Abdulpur,Rajshahi-Dhaka,32.0,2,9,2025-02-13,10:45,29.3
+Padma Express,Boral Bridge,Dhaka,Rajshahi-Dhaka,178.0,7,37,2025-07-18,05:00,52.6
+Padma Express,Jamtail,Sardah Road,Dhaka-Rajshahi,100.0,6,28,2025-06-11,05:15,38.8
+Padma Express,Dhaka Airport,Shaheed M. Mansur Ali,Dhaka-Rajshahi,116.0,3,20,2025-01-17,21:40,51.9
+Silkcity Express,Boral Bridge,Dhaka Airport,Rajshahi-Dhaka,160.0,6,33,2025-11-24,21:00,49.6
+Madhumati Express,Arani,Ishwardi Bypass,Rajshahi-Dhaka,22.0,1,7,2025-01-06,22:15,20.8
+Dhumketu Express,Abdulpur,Chatmohar,Rajshahi-Dhaka,30.0,1,9,2025-10-20,23:10,21.5
+Dhumketu Express,Abdulpur,Rajshahi,Dhaka-Rajshahi,32.0,2,9,2025-02-13,19:45,30.9
+Dhumketu Express,Dhaka Airport,Rajshahi,Dhaka-Rajshahi,238.0,12,55,2025-07-04,15:40,88.6
+Padma Express,Joydebpur,Arani,Dhaka-Rajshahi,202.0,9,44,2025-01-20,08:00,100.7
+Silkcity Express,Dhaka,Ullapara,Dhaka-Rajshahi,162.0,6,33,2025-08-13,05:00,60.3
+Padma Express,Shaheed M. Mansur Ali,Joydebpur,Rajshahi-Dhaka,100.0,2,15,2025-10-09,08:20,35.0
+Madhumati Express,Tangail,Chatmohar,Dhaka-Rajshahi,98.0,5,26,2025-07-28,13:10,48.5
+Padma Express,Boral Bridge,Rajshahi,Dhaka-Rajshahi,78.0,5,22,2025-04-04,17:20,34.0
+Madhumati Express,Chatmohar,Jamtail,Rajshahi-Dhaka,48.0,2,13,2025-06-23,07:00,21.3
+Banalata Express,Chatmohar,Bangabandhu Bridge East,Rajshahi-Dhaka,76.0,4,21,2025-10-14,16:20,35.4
+Dhumketu Express,Abdulpur,Tangail,Rajshahi-Dhaka,128.0,7,35,2025-08-03,16:15,55.4
+Padma Express,Joydebpur,Jamtail,Dhaka-Rajshahi,112.0,3,19,2025-02-04,15:15,32.1
+Padma Express,Boral Bridge,Chatmohar,Dhaka-Rajshahi,16.0,0,4,2025-04-26,09:45,7.7
+Padma Express,Ullapara,Boral Bridge,Dhaka-Rajshahi,16.0,0,4,2025-12-18,14:45,42.4
+Dhumketu Express,Ullapara,Ishwardi Bypass,Dhaka-Rajshahi,52.0,2,13,2025-10-19,09:15,34.6
+Madhumati Express,Arani,Abdulpur,Rajshahi-Dhaka,12.0,0,3,2025-01-29,10:30,24.7
+Silkcity Express,Dhaka,Arani,Dhaka-Rajshahi,236.0,11,53,2025-10-29,18:45,81.4
+Silkcity Express,Ishwardi Bypass,Boral Bridge,Rajshahi-Dhaka,36.0,1,9,2025-07-05,11:30,13.8
+Madhumati Express,Joydebpur,Ishwardi Bypass,Dhaka-Rajshahi,180.0,7,37,2025-05-22,22:40,51.2
+Dhumketu Express,Rajshahi,Ullapara,Rajshahi-Dhaka,94.0,6,26,2025-09-17,08:20,51.8
+Madhumati Express,Chatmohar,Joydebpur,Rajshahi-Dhaka,160.0,6,32,2025-06-13,21:20,49.3
+Banalata Express,Ullapara,Jamtail,Rajshahi-Dhaka,16.0,0,5,2025-12-02,07:15,24.1
+Banalata Express,Bangabandhu Bridge East,Joydebpur,Rajshahi-Dhaka,84.0,1,11,2025-06-28,23:30,19.0
+Silkcity Express,Tangail,Arani,Dhaka-Rajshahi,140.0,8,38,2025-11-08,17:30,66.4
+Dhumketu Express,Boral Bridge,Dhaka,Rajshahi-Dhaka,178.0,7,37,2025-05-14,19:30,63.9
+Silkcity Express,Jamtail,Ullapara,Dhaka-Rajshahi,16.0,0,5,2025-09-09,21:15,26.0
+Padma Express,Arani,Dhaka Airport,Rajshahi-Dhaka,218.0,10,49,2025-05-05,16:20,70.2
+Banalata Express,Shaheed M. Mansur Ali,Rajshahi,Dhaka-Rajshahi,122.0,8,35,2025-08-18,16:20,57.9
+Banalata Express,Tangail,Dhaka,Rajshahi-Dhaka,96.0,2,15,2025-12-05,18:20,54.0
+Padma Express,Tangail,Joydebpur,Rajshahi-Dhaka,62.0,0,6,2025-07-11,17:40,19.4
+Madhumati Express,Sardah Road,Abdulpur,Rajshahi-Dhaka,22.0,1,6,2025-11-26,14:40,28.6
+Padma Express,Dhaka Airport,Arani,Dhaka-Rajshahi,218.0,10,49,2025-07-05,18:45,75.0
+Padma Express,Rajshahi,Shaheed M. Mansur Ali,Rajshahi-Dhaka,122.0,8,35,2025-12-26,07:15,89.8
+Banalata Express,Bangabandhu Bridge East,Dhaka Airport,Rajshahi-Dhaka,100.0,2,16,2025-07-05,19:50,40.2
+Padma Express,Rajshahi,Bangabandhu Bridge East,Rajshahi-Dhaka,138.0,9,39,2025-05-31,06:45,50.5
+Padma Express,Abdulpur,Tangail,Rajshahi-Dhaka,128.0,7,35,2025-06-12,20:10,60.1
+Banalata Express,Shaheed M. Mansur Ali,Dhaka Airport,Rajshahi-Dhaka,116.0,3,20,2025-09-04,19:40,37.2
+Dhumketu Express,Ishwardi Bypass,Shaheed M. Mansur Ali,Rajshahi-Dhaka,80.0,4,22,2025-05-20,05:50,33.7
+Silkcity Express,Jamtail,Dhaka,Rajshahi-Dhaka,146.0,5,28,2025-07-07,09:40,41.4
+Dhumketu Express,Arani,Chatmohar,Rajshahi-Dhaka,42.0,2,12,2025-04-03,09:20,34.2
+Madhumati Express,Arani,Bangabandhu Bridge East,Rajshahi-Dhaka,118.0,7,33,2025-08-04,13:20,45.5
+Madhumati Express,Ishwardi Bypass,Joydebpur,Rajshahi-Dhaka,180.0,7,37,2025-09-04,11:20,61.8
+Dhumketu Express,Boral Bridge,Bangabandhu Bridge East,Rajshahi-Dhaka,60.0,3,17,2025-05-29,15:10,30.9
+Banalata Express,Shaheed M. Mansur Ali,Ullapara,Dhaka-Rajshahi,28.0,1,9,2025-03-22,14:15,9.5
+Banalata Express,Bangabandhu Bridge East,Tangail,Rajshahi-Dhaka,22.0,0,5,2025-01-07,10:20,40.4
+Madhumati Express,Sardah Road,Rajshahi,Dhaka-Rajshahi,10.0,0,3,2025-07-03,15:50,4.4
+Silkcity Express,Ullapara,Bangabandhu Bridge East,Rajshahi-Dhaka,44.0,2,13,2025-11-28,10:30,28.7
+Dhumketu Express,Dhaka,Chatmohar,Dhaka-Rajshahi,194.0,8,41,2025-11-08,09:15,72.3
+Silkcity Express,Boral Bridge,Dhaka,Rajshahi-Dhaka,178.0,7,37,2025-10-17,16:45,56.4
+Madhumati Express,Sardah Road,Boral Bridge,Rajshahi-Dhaka,68.0,4,19,2025-04-04,20:40,45.5
+Madhumati Express,Boral Bridge,Joydebpur,Rajshahi-Dhaka,144.0,5,28,2025-02-07,13:40,55.5
+Madhumati Express,Joydebpur,Jamtail,Dhaka-Rajshahi,112.0,3,19,2025-12-09,23:40,40.8
+Banalata Express,Jamtail,Sardah Road,Dhaka-Rajshahi,100.0,6,28,2025-07-08,20:15,39.2
+Dhumketu Express,Abdulpur,Shaheed M. Mansur Ali,Rajshahi-Dhaka,90.0,5,26,2025-11-24,18:20,43.7
+Silkcity Express,Jamtail,Tangail,Rajshahi-Dhaka,50.0,2,13,2025-01-01,10:00,36.4
+Silkcity Express,Dhaka,Jamtail,Dhaka-Rajshahi,146.0,5,28,2025-05-30,13:30,40.1
+Dhumketu Express,Tangail,Bangabandhu Bridge East,Dhaka-Rajshahi,22.0,0,5,2025-03-30,22:20,17.7
+Dhumketu Express,Bangabandhu Bridge East,Tangail,Rajshahi-Dhaka,22.0,0,5,2025-06-26,05:20,14.7
+Padma Express,Dhaka,Boral Bridge,Dhaka-Rajshahi,178.0,7,37,2025-02-20,05:50,51.1
+Madhumati Express,Joydebpur,Dhaka,Rajshahi-Dhaka,34.0,1,9,2025-09-15,16:20,22.4
+Silkcity Express,Arani,Chatmohar,Rajshahi-Dhaka,42.0,2,12,2025-01-02,10:45,37.3
+Madhumati Express,Bangabandhu Bridge East,Abdulpur,Dhaka-Rajshahi,106.0,6,30,2025-04-01,22:30,46.5
+Padma Express,Dhaka Airport,Shaheed M. Mansur Ali,Dhaka-Rajshahi,116.0,3,20,2025-10-24,07:15,44.8
+Silkcity Express,Ullapara,Tangail,Rajshahi-Dhaka,66.0,3,18,2025-08-21,11:45,17.8
+Banalata Express,Shaheed M. Mansur Ali,Dhaka,Rajshahi-Dhaka,134.0,4,24,2025-03-02,17:40,53.6
+Madhumati Express,Bangabandhu Bridge East,Dhaka Airport,Rajshahi-Dhaka,100.0,2,16,2025-02-23,16:10,24.4
+Banalata Express,Dhaka,Joydebpur,Dhaka-Rajshahi,34.0,1,9,2025-07-05,07:50,15.2
+Padma Express,Sardah Road,Boral Bridge,Rajshahi-Dhaka,68.0,4,19,2025-05-22,07:30,36.8
+Madhumati Express,Chatmohar,Joydebpur,Rajshahi-Dhaka,160.0,6,32,2025-04-10,18:00,56.0
+Silkcity Express,Chatmohar,Rajshahi,Dhaka-Rajshahi,62.0,4,18,2025-03-11,05:00,26.4
+Padma Express,Abdulpur,Tangail,Rajshahi-Dhaka,128.0,7,35,2025-08-11,08:30,57.4
+Padma Express,Ishwardi Bypass,Abdulpur,Dhaka-Rajshahi,10.0,0,4,2025-04-08,19:40,17.3
+Madhumati Express,Dhaka,Sardah Road,Dhaka-Rajshahi,246.0,12,56,2025-10-18,11:30,83.8
+Dhumketu Express,Chatmohar,Arani,Dhaka-Rajshahi,42.0,2,12,2025-02-28,17:20,31.7
+Banalata Express,Chatmohar,Joydebpur,Rajshahi-Dhaka,160.0,6,32,2025-11-10,23:50,39.9
+Madhumati Express,Ishwardi Bypass,Chatmohar,Rajshahi-Dhaka,20.0,0,5,2025-08-24,12:20,9.2
+Padma Express,Ullapara,Abdulpur,Dhaka-Rajshahi,62.0,3,17,2025-07-28,13:00,30.1
+Madhumati Express,Ullapara,Abdulpur,Dhaka-Rajshahi,62.0,3,17,2025-01-02,08:20,65.9
+Dhumketu Express,Abdulpur,Ishwardi Bypass,Rajshahi-Dhaka,10.0,0,4,2025-11-20,16:20,27.0
+Padma Express,Shaheed M. Mansur Ali,Boral Bridge,Dhaka-Rajshahi,44.0,2,13,2025-01-04,16:30,45.2
+Madhumati Express,Shaheed M. Mansur Ali,Rajshahi,Dhaka-Rajshahi,122.0,8,35,2025-02-17,11:10,41.8
+Banalata Express,Ishwardi Bypass,Sardah Road,Dhaka-Rajshahi,32.0,2,10,2025-03-14,06:20,19.3
+Dhumketu Express,Jamtail,Tangail,Rajshahi-Dhaka,50.0,2,13,2025-03-09,14:30,30.5
+Banalata Express,Rajshahi,Dhaka,Rajshahi-Dhaka,256.0,13,59,2025-02-02,23:10,76.7
+Dhumketu Express,Rajshahi,Tangail,Rajshahi-Dhaka,160.0,10,44,2025-04-18,10:45,80.8
+Banalata Express,Sardah Road,Chatmohar,Rajshahi-Dhaka,52.0,3,15,2025-05-10,23:30,23.1
+Banalata Express,Boral Bridge,Tangail,Rajshahi-Dhaka,82.0,4,22,2025-02-05,20:45,38.0
+Padma Express,Dhaka Airport,Joydebpur,Dhaka-Rajshahi,16.0,0,5,2025-06-15,08:00,9.6
+Madhumati Express,Ishwardi Bypass,Bangabandhu Bridge East,Rajshahi-Dhaka,96.0,5,26,2025-05-16,20:20,44.6
+Banalata Express,Joydebpur,Chatmohar,Dhaka-Rajshahi,160.0,6,32,2025-05-30,07:10,48.5
+Madhumati Express,Joydebpur,Arani,Dhaka-Rajshahi,202.0,9,44,2025-03-07,17:20,62.7
+Madhumati Express,Chatmohar,Joydebpur,Rajshahi-Dhaka,160.0,6,32,2025-07-29,21:40,54.2
+Silkcity Express,Tangail,Bangabandhu Bridge East,Dhaka-Rajshahi,22.0,0,5,2025-02-28,05:50,16.4
+Silkcity Express,Bangabandhu Bridge East,Ullapara,Dhaka-Rajshahi,44.0,2,13,2025-06-14,15:20,20.4
+Padma Express,Dhaka Airport,Shaheed M. Mansur Ali,Dhaka-Rajshahi,116.0,3,20,2025-12-14,06:20,52.5
+Madhumati Express,Rajshahi,Joydebpur,Rajshahi-Dhaka,222.0,11,50,2025-11-16,05:20,82.3
+Banalata Express,Chatmohar,Arani,Dhaka-Rajshahi,42.0,2,12,2025-06-19,23:20,17.5
+Madhumati Express,Sardah Road,Joydebpur,Rajshahi-Dhaka,212.0,10,47,2025-10-26,19:15,71.9
+Padma Express,Chatmohar,Shaheed M. Mansur Ali,Rajshahi-Dhaka,60.0,3,17,2025-01-19,22:15,66.5
+Dhumketu Express,Arani,Abdulpur,Rajshahi-Dhaka,12.0,0,3,2025-03-18,22:30,16.0
+Padma Express,Rajshahi,Ullapara,Rajshahi-Dhaka,94.0,6,26,2025-04-13,21:00,42.1
+Padma Express,Joydebpur,Abdulpur,Dhaka-Rajshahi,190.0,8,41,2025-07-01,12:10,54.1
+Madhumati Express,Jamtail,Ishwardi Bypass,Dhaka-Rajshahi,68.0,3,18,2025-08-29,17:30,32.2
+Banalata Express,Chatmohar,Rajshahi,Dhaka-Rajshahi,62.0,4,18,2025-08-02,05:50,38.0
+Padma Express,Chatmohar,Ishwardi Bypass,Dhaka-Rajshahi,20.0,0,5,2025-04-21,11:50,11.9
+Silkcity Express,Shaheed M. Mansur Ali,Sardah Road,Dhaka-Rajshahi,112.0,7,32,2025-02-24,18:30,61.1
+Padma Express,Chatmohar,Joydebpur,Rajshahi-Dhaka,160.0,6,32,2025-05-05,18:20,48.2
+Madhumati Express,Dhaka Airport,Bangabandhu Bridge East,Dhaka-Rajshahi,100.0,2,16,2025-02-17,17:40,23.1
+Dhumketu Express,Joydebpur,Abdulpur,Dhaka-Rajshahi,190.0,8,41,2025-10-12,22:45,59.4
+Banalata Express,Sardah Road,Dhaka Airport,Rajshahi-Dhaka,228.0,11,52,2025-10-07,07:15,78.6
+Silkcity Express,Ishwardi Bypass,Tangail,Rajshahi-Dhaka,118.0,6,31,2025-07-17,15:40,37.1
+Dhumketu Express,Tangail,Bangabandhu Bridge East,Dhaka-Rajshahi,22.0,0,5,2025-01-24,11:40,48.5
+Madhumati Express,Ullapara,Jamtail,Rajshahi-Dhaka,16.0,0,5,2025-11-16,23:30,15.4
+Madhumati Express,Bangabandhu Bridge East,Abdulpur,Dhaka-Rajshahi,106.0,6,30,2025-11-09,15:40,40.1
+Padma Express,Tangail,Abdulpur,Dhaka-Rajshahi,128.0,7,35,2025-11-30,23:50,52.0
+Banalata Express,Ishwardi Bypass,Rajshahi,Dhaka-Rajshahi,42.0,3,13,2025-03-27,19:00,29.3
+Padma Express,Boral Bridge,Chatmohar,Dhaka-Rajshahi,16.0,0,4,2025-04-16,10:15,16.6
+Silkcity Express,Tangail,Chatmohar,Dhaka-Rajshahi,98.0,5,26,2025-04-17,21:30,35.6
+Banalata Express,Abdulpur,Jamtail,Rajshahi-Dhaka,78.0,4,22,2025-11-03,09:10,35.0
+Banalata Express,Shaheed M. Mansur Ali,Jamtail,Dhaka-Rajshahi,12.0,0,4,2025-04-15,08:50,17.1
+Banalata Express,Sardah Road,Arani,Rajshahi-Dhaka,10.0,0,3,2025-12-24,17:00,44.8
+Padma Express,Arani,Tangail,Rajshahi-Dhaka,140.0,8,38,2025-06-15,07:40,54.1
+Madhumati Express,Boral Bridge,Ullapara,Rajshahi-Dhaka,16.0,0,4,2025-07-02,10:40,10.6
+Banalata Express,Sardah Road,Dhaka,Rajshahi-Dhaka,246.0,12,56,2025-02-08,06:40,83.3
+Dhumketu Express,Jamtail,Bangabandhu Bridge East,Rajshahi-Dhaka,28.0,1,8,2025-06-05,08:00,18.7
+Silkcity Express,Abdulpur,Ishwardi Bypass,Rajshahi-Dhaka,10.0,0,4,2025-11-27,20:50,17.3
+Padma Express,Arani,Ishwardi Bypass,Rajshahi-Dhaka,22.0,1,7,2025-06-29,09:50,13.5
+Madhumati Express,Bangabandhu Bridge East,Dhaka Airport,Rajshahi-Dhaka,100.0,2,16,2025-04-23,15:15,20.9
+Banalata Express,Dhaka Airport,Jamtail,Dhaka-Rajshahi,128.0,4,24,2025-10-10,06:00,40.6
+Silkcity Express,Dhaka,Joydebpur,Dhaka-Rajshahi,34.0,1,9,2025-01-24,21:15,57.0
+Madhumati Express,Shaheed M. Mansur Ali,Rajshahi,Dhaka-Rajshahi,122.0,8,35,2025-09-27,16:15,52.7
+Padma Express,Rajshahi,Ishwardi Bypass,Rajshahi-Dhaka,42.0,3,13,2025-04-23,11:20,18.4
+Silkcity Express,Sardah Road,Dhaka Airport,Rajshahi-Dhaka,228.0,11,52,2025-02-01,11:10,73.9
+Banalata Express,Shaheed M. Mansur Ali,Ishwardi Bypass,Dhaka-Rajshahi,80.0,4,22,2025-11-08,07:50,39.4
+Dhumketu Express,Joydebpur,Sardah Road,Dhaka-Rajshahi,212.0,10,47,2025-12-23,23:45,86.5
+Madhumati Express,Bangabandhu Bridge East,Tangail,Rajshahi-Dhaka,22.0,0,5,2025-01-03,15:40,71.4
+Padma Express,Ullapara,Dhaka,Rajshahi-Dhaka,162.0,6,33,2025-08-08,12:20,42.0
+Silkcity Express,Ishwardi Bypass,Dhaka Airport,Rajshahi-Dhaka,196.0,8,42,2025-05-08,15:10,59.2
+Silkcity Express,Bangabandhu Bridge East,Joydebpur,Rajshahi-Dhaka,84.0,1,11,2025-07-25,17:40,19.8
+Banalata Express,Joydebpur,Boral Bridge,Dhaka-Rajshahi,144.0,5,28,2025-10-10,17:45,49.0
+Banalata Express,Abdulpur,Ullapara,Rajshahi-Dhaka,62.0,3,17,2025-12-08,14:00,46.3
+Silkcity Express,Dhaka,Chatmohar,Dhaka-Rajshahi,194.0,8,41,2025-11-22,06:20,60.4
+Silkcity Express,Dhaka Airport,Joydebpur,Dhaka-Rajshahi,16.0,0,5,2025-11-11,08:15,10.0
+Padma Express,Rajshahi,Shaheed M. Mansur Ali,Rajshahi-Dhaka,122.0,8,35,2025-12-06,16:20,103.4
+Silkcity Express,Dhaka Airport,Ishwardi Bypass,Dhaka-Rajshahi,196.0,8,42,2025-02-12,13:30,59.1
+Madhumati Express,Ishwardi Bypass,Dhaka Airport,Rajshahi-Dhaka,196.0,8,42,2025-09-10,14:10,58.1
+Madhumati Express,Bangabandhu Bridge East,Dhaka,Rajshahi-Dhaka,118.0,3,20,2025-12-13,06:30,43.0
+Silkcity Express,Ullapara,Jamtail,Rajshahi-Dhaka,16.0,0,5,2025-04-16,23:50,9.2
+Silkcity Express,Jamtail,Dhaka Airport,Rajshahi-Dhaka,128.0,4,24,2025-04-28,09:10,40.8
+Banalata Express,Rajshahi,Boral Bridge,Rajshahi-Dhaka,78.0,5,22,2025-09-01,12:20,37.0
+Padma Express,Abdulpur,Sardah Road,Dhaka-Rajshahi,22.0,1,6,2025-05-23,19:15,23.2
+Silkcity Express,Jamtail,Bangabandhu Bridge East,Rajshahi-Dhaka,28.0,1,8,2025-05-08,15:15,14.1
+Silkcity Express,Dhaka Airport,Ullapara,Dhaka-Rajshahi,144.0,5,29,2025-03-02,14:40,41.8
+Dhumketu Express,Ullapara,Abdulpur,Dhaka-Rajshahi,62.0,3,17,2025-07-14,09:30,42.5
+Madhumati Express,Dhaka Airport,Ishwardi Bypass,Dhaka-Rajshahi,196.0,8,42,2025-01-20,17:50,99.8
+Madhumati Express,Chatmohar,Dhaka,Rajshahi-Dhaka,194.0,8,41,2025-12-08,17:50,86.6
+Padma Express,Ullapara,Tangail,Rajshahi-Dhaka,66.0,3,18,2025-06-20,13:00,19.5
+Madhumati Express,Rajshahi,Arani,Rajshahi-Dhaka,20.0,1,6,2025-11-07,15:00,9.9
+Silkcity Express,Ullapara,Joydebpur,Rajshahi-Dhaka,128.0,4,24,2025-07-15,09:50,62.2
+Madhumati Express,Joydebpur,Sardah Road,Dhaka-Rajshahi,212.0,10,47,2025-12-18,21:30,108.3
+Silkcity Express,Tangail,Boral Bridge,Dhaka-Rajshahi,82.0,4,22,2025-12-25,18:30,55.7
+Banalata Express,Dhaka Airport,Sardah Road,Dhaka-Rajshahi,228.0,11,52,2025-03-22,20:00,83.6
+Silkcity Express,Dhaka,Rajshahi,Dhaka-Rajshahi,256.0,13,59,2025-07-09,14:20,84.6
+Dhumketu Express,Dhaka Airport,Chatmohar,Dhaka-Rajshahi,176.0,7,37,2025-10-16,16:10,61.4
+Banalata Express,Tangail,Sardah Road,Dhaka-Rajshahi,150.0,9,41,2025-02-20,15:10,53.9
+Padma Express,Joydebpur,Sardah Road,Dhaka-Rajshahi,212.0,10,47,2025-03-23,20:20,70.5
+Madhumati Express,Sardah Road,Rajshahi,Dhaka-Rajshahi,10.0,0,3,2025-08-20,11:20,6.2
+Silkcity Express,Ullapara,Shaheed M. Mansur Ali,Rajshahi-Dhaka,28.0,1,9,2025-06-24,23:40,17.3
+Banalata Express,Sardah Road,Ullapara,Rajshahi-Dhaka,84.0,5,23,2025-01-17,10:50,71.1
+Banalata Express,Rajshahi,Abdulpur,Rajshahi-Dhaka,32.0,2,9,2025-09-21,15:00,21.8
+Madhumati Express,Abdulpur,Jamtail,Rajshahi-Dhaka,78.0,4,22,2025-01-24,08:50,49.8
+Banalata Express,Joydebpur,Sardah Road,Dhaka-Rajshahi,212.0,10,47,2025-09-03,21:10,81.0
+Dhumketu Express,Arani,Boral Bridge,Rajshahi-Dhaka,58.0,3,16,2025-12-11,16:10,69.2
+Madhumati Express,Arani,Tangail,Rajshahi-Dhaka,140.0,8,38,2025-06-09,18:45,58.8
+Padma Express,Shaheed M. Mansur Ali,Tangail,Rajshahi-Dhaka,38.0,1,9,2025-05-23,07:00,18.3
+Dhumketu Express,Jamtail,Joydebpur,Rajshahi-Dhaka,112.0,3,19,2025-11-01,16:00,32.5
+Banalata Express,Tangail,Rajshahi,Dhaka-Rajshahi,160.0,10,44,2025-03-21,12:30,68.2
+Banalata Express,Boral Bridge,Tangail,Rajshahi-Dhaka,82.0,4,22,2025-05-10,07:50,35.8
+Banalata Express,Sardah Road,Shaheed M. Mansur Ali,Rajshahi-Dhaka,112.0,7,32,2025-07-16,17:40,48.5
+Madhumati Express,Boral Bridge,Chatmohar,Dhaka-Rajshahi,16.0,0,4,2025-08-17,23:10,11.4
+Silkcity Express,Shaheed M. Mansur Ali,Jamtail,Dhaka-Rajshahi,12.0,0,4,2025-12-12,21:20,52.0
+Dhumketu Express,Bangabandhu Bridge East,Joydebpur,Rajshahi-Dhaka,84.0,1,11,2025-03-05,17:10,27.4
+Padma Express,Arani,Joydebpur,Rajshahi-Dhaka,202.0,9,44,2025-12-08,19:10,89.7
+Banalata Express,Rajshahi,Ullapara,Rajshahi-Dhaka,94.0,6,26,2025-04-12,23:00,37.2
+Padma Express,Sardah Road,Dhaka Airport,Rajshahi-Dhaka,228.0,11,52,2025-08-05,09:10,89.0
+Padma Express,Dhaka,Sardah Road,Dhaka-Rajshahi,246.0,12,56,2025-06-30,22:15,77.0
+Padma Express,Ishwardi Bypass,Chatmohar,Rajshahi-Dhaka,20.0,0,5,2025-10-13,22:20,15.2
+Dhumketu Express,Bangabandhu Bridge East,Boral Bridge,Dhaka-Rajshahi,60.0,3,17,2025-06-08,17:45,36.6
+Dhumketu Express,Boral Bridge,Jamtail,Rajshahi-Dhaka,32.0,1,9,2025-10-24,12:30,21.5
+Padma Express,Tangail,Boral Bridge,Dhaka-Rajshahi,82.0,4,22,2025-05-08,07:20,31.3
+Banalata Express,Tangail,Sardah Road,Dhaka-Rajshahi,150.0,9,41,2025-04-10,15:00,60.5
+Silkcity Express,Shaheed M. Mansur Ali,Joydebpur,Rajshahi-Dhaka,100.0,2,15,2025-04-30,15:10,32.2
+Madhumati Express,Abdulpur,Joydebpur,Rajshahi-Dhaka,190.0,8,41,2025-05-11,19:20,61.2
+Silkcity Express,Shaheed M. Mansur Ali,Bangabandhu Bridge East,Rajshahi-Dhaka,16.0,0,4,2025-09-16,15:45,2.5
+Dhumketu Express,Tangail,Abdulpur,Dhaka-Rajshahi,128.0,7,35,2025-10-01,07:45,66.1
+Silkcity Express,Shaheed M. Mansur Ali,Tangail,Rajshahi-Dhaka,38.0,1,9,2025-03-08,08:10,11.5
+Padma Express,Abdulpur,Arani,Dhaka-Rajshahi,12.0,0,3,2025-04-25,08:15,10.6
+Dhumketu Express,Arani,Bangabandhu Bridge East,Rajshahi-Dhaka,118.0,7,33,2025-11-25,09:30,60.7
+Dhumketu Express,Chatmohar,Boral Bridge,Rajshahi-Dhaka,16.0,0,4,2025-11-13,16:50,38.0
+Madhumati Express,Arani,Ullapara,Rajshahi-Dhaka,74.0,4,20,2025-05-11,13:45,20.5
+Banalata Express,Ullapara,Jamtail,Rajshahi-Dhaka,16.0,0,5,2025-05-29,13:30,11.3
+Madhumati Express,Ishwardi Bypass,Dhaka Airport,Rajshahi-Dhaka,196.0,8,42,2025-03-13,20:00,69.6
+Madhumati Express,Dhaka Airport,Jamtail,Dhaka-Rajshahi,128.0,4,24,2025-04-08,20:30,42.1
+Madhumati Express,Chatmohar,Ullapara,Rajshahi-Dhaka,32.0,1,8,2025-03-20,08:10,13.5
+Banalata Express,Jamtail,Ishwardi Bypass,Dhaka-Rajshahi,68.0,3,18,2025-11-01,05:40,24.9
+Silkcity Express,Rajshahi,Abdulpur,Rajshahi-Dhaka,32.0,2,9,2025-12-03,22:45,52.3
+Banalata Express,Bangabandhu Bridge East,Sardah Road,Dhaka-Rajshahi,128.0,8,36,2025-12-19,15:15,72.7
+Dhumketu Express,Ishwardi Bypass,Chatmohar,Rajshahi-Dhaka,20.0,0,5,2025-07-31,12:40,12.7
+Madhumati Express,Rajshahi,Boral Bridge,Rajshahi-Dhaka,78.0,5,22,2025-12-29,21:00,61.4
+Dhumketu Express,Joydebpur,Dhaka Airport,Rajshahi-Dhaka,16.0,0,5,2025-05-04,19:10,15.2
+Silkcity Express,Jamtail,Ullapara,Dhaka-Rajshahi,16.0,0,5,2025-06-24,19:45,12.5
+Banalata Express,Joydebpur,Sardah Road,Dhaka-Rajshahi,212.0,10,47,2025-08-27,12:10,64.3
+Madhumati Express,Dhaka Airport,Abdulpur,Dhaka-Rajshahi,206.0,9,46,2025-02-05,12:20,61.4
+Padma Express,Tangail,Jamtail,Dhaka-Rajshahi,50.0,2,13,2025-03-12,20:10,37.0
+Madhumati Express,Bangabandhu Bridge East,Boral Bridge,Dhaka-Rajshahi,60.0,3,17,2025-04-03,10:10,34.1
+Madhumati Express,Tangail,Jamtail,Dhaka-Rajshahi,50.0,2,13,2025-08-19,12:15,16.4
+Banalata Express,Abdulpur,Jamtail,Rajshahi-Dhaka,78.0,4,22,2025-03-18,12:50,26.3
+Banalata Express,Ullapara,Tangail,Rajshahi-Dhaka,66.0,3,18,2025-11-10,21:30,31.7
+Silkcity Express,Dhaka Airport,Boral Bridge,Dhaka-Rajshahi,160.0,6,33,2025-10-13,08:50,60.1
+Banalata Express,Arani,Joydebpur,Rajshahi-Dhaka,202.0,9,44,2025-12-26,19:00,93.8
+Madhumati Express,Tangail,Sardah Road,Dhaka-Rajshahi,150.0,9,41,2025-07-03,17:30,64.0
+Madhumati Express,Abdulpur,Rajshahi,Dhaka-Rajshahi,32.0,2,9,2025-10-19,09:45,23.6
+Dhumketu Express,Joydebpur,Abdulpur,Dhaka-Rajshahi,190.0,8,41,2025-10-18,13:50,64.3
+Banalata Express,Shaheed M. Mansur Ali,Sardah Road,Dhaka-Rajshahi,112.0,7,32,2025-05-10,17:40,59.6
+Padma Express,Boral Bridge,Jamtail,Rajshahi-Dhaka,32.0,1,9,2025-11-16,06:15,33.2
+Dhumketu Express,Sardah Road,Ullapara,Rajshahi-Dhaka,84.0,5,23,2025-10-12,10:10,46.3
+Dhumketu Express,Bangabandhu Bridge East,Chatmohar,Dhaka-Rajshahi,76.0,4,21,2025-10-30,23:00,35.7
+Silkcity Express,Chatmohar,Ullapara,Rajshahi-Dhaka,32.0,1,8,2025-06-23,06:20,15.8
+Silkcity Express,Shaheed M. Mansur Ali,Abdulpur,Dhaka-Rajshahi,90.0,5,26,2025-12-11,21:00,55.0
+Silkcity Express,Ishwardi Bypass,Abdulpur,Dhaka-Rajshahi,10.0,0,4,2025-04-19,09:30,34.8
+Padma Express,Tangail,Abdulpur,Dhaka-Rajshahi,128.0,7,35,2025-01-10,11:50,75.8
+Madhumati Express,Dhaka Airport,Ullapara,Dhaka-Rajshahi,144.0,5,29,2025-02-14,13:00,37.9
+Dhumketu Express,Arani,Abdulpur,Rajshahi-Dhaka,12.0,0,3,2025-05-08,23:30,8.0
+Banalata Express,Arani,Ishwardi Bypass,Rajshahi-Dhaka,22.0,1,7,2025-10-29,11:45,13.5
+Banalata Express,Dhaka Airport,Joydebpur,Dhaka-Rajshahi,16.0,0,5,2025-01-27,06:50,16.9
+Dhumketu Express,Boral Bridge,Dhaka Airport,Rajshahi-Dhaka,160.0,6,33,2025-01-14,16:20,83.2
+Madhumati Express,Shaheed M. Mansur Ali,Jamtail,Dhaka-Rajshahi,12.0,0,4,2025-05-07,08:20,7.9
+Dhumketu Express,Jamtail,Tangail,Rajshahi-Dhaka,50.0,2,13,2025-10-03,09:45,30.0
+Madhumati Express,Chatmohar,Arani,Dhaka-Rajshahi,42.0,2,12,2025-01-29,21:45,40.3
+Dhumketu Express,Dhaka Airport,Arani,Dhaka-Rajshahi,218.0,10,49,2025-12-26,15:10,108.5
+Silkcity Express,Joydebpur,Chatmohar,Dhaka-Rajshahi,160.0,6,32,2025-02-19,11:40,58.5
+Dhumketu Express,Abdulpur,Dhaka Airport,Rajshahi-Dhaka,206.0,9,46,2025-01-19,12:20,98.8
+Banalata Express,Ishwardi Bypass,Tangail,Rajshahi-Dhaka,118.0,6,31,2025-10-30,13:30,40.2
+Padma Express,Jamtail,Dhaka Airport,Rajshahi-Dhaka,128.0,4,24,2025-09-21,22:50,33.4
+Padma Express,Abdulpur,Sardah Road,Dhaka-Rajshahi,22.0,1,6,2025-01-27,12:30,49.0
+Padma Express,Jamtail,Rajshahi,Dhaka-Rajshahi,110.0,7,31,2025-07-07,13:30,39.9
+Banalata Express,Boral Bridge,Dhaka,Rajshahi-Dhaka,178.0,7,37,2025-06-07,11:45,51.4
+Silkcity Express,Rajshahi,Ullapara,Rajshahi-Dhaka,94.0,6,26,2025-02-08,22:50,40.8
+Banalata Express,Chatmohar,Shaheed M. Mansur Ali,Rajshahi-Dhaka,60.0,3,17,2025-05-31,10:45,29.1
+Madhumati Express,Ullapara,Joydebpur,Rajshahi-Dhaka,128.0,4,24,2025-06-29,21:15,40.2
+Madhumati Express,Bangabandhu Bridge East,Tangail,Rajshahi-Dhaka,22.0,0,5,2025-04-06,17:30,18.4
+Dhumketu Express,Arani,Jamtail,Rajshahi-Dhaka,90.0,5,25,2025-04-28,08:20,54.3
+Padma Express,Jamtail,Sardah Road,Dhaka-Rajshahi,100.0,6,28,2025-12-26,13:50,73.5
+Banalata Express,Bangabandhu Bridge East,Chatmohar,Dhaka-Rajshahi,76.0,4,21,2025-01-30,15:10,56.5
+Padma Express,Shaheed M. Mansur Ali,Abdulpur,Dhaka-Rajshahi,90.0,5,26,2025-05-01,15:10,29.5
+Madhumati Express,Dhaka,Jamtail,Dhaka-Rajshahi,146.0,5,28,2025-02-08,19:50,44.1
+Padma Express,Joydebpur,Dhaka Airport,Rajshahi-Dhaka,16.0,0,5,2025-08-28,21:15,11.9
+Madhumati Express,Arani,Boral Bridge,Rajshahi-Dhaka,58.0,3,16,2025-01-09,21:00,53.1
+Banalata Express,Dhaka Airport,Shaheed M. Mansur Ali,Dhaka-Rajshahi,116.0,3,20,2025-10-21,16:50,30.9
+Padma Express,Arani,Shaheed M. Mansur Ali,Rajshahi-Dhaka,102.0,6,29,2025-09-06,07:50,57.9
+Silkcity Express,Joydebpur,Boral Bridge,Dhaka-Rajshahi,144.0,5,28,2025-12-14,21:20,72.9
+Dhumketu Express,Abdulpur,Tangail,Rajshahi-Dhaka,128.0,7,35,2025-02-08,11:20,46.0
+Dhumketu Express,Chatmohar,Ullapara,Rajshahi-Dhaka,32.0,1,8,2025-08-11,17:45,53.1
+Banalata Express,Arani,Dhaka Airport,Rajshahi-Dhaka,218.0,10,49,2025-08-15,16:40,68.9
+Silkcity Express,Jamtail,Boral Bridge,Dhaka-Rajshahi,32.0,1,9,2025-06-01,06:10,15.2
+Padma Express,Joydebpur,Chatmohar,Dhaka-Rajshahi,160.0,6,32,2025-07-14,05:15,66.7
+Madhumati Express,Arani,Abdulpur,Rajshahi-Dhaka,12.0,0,3,2025-12-21,08:50,54.7
+Banalata Express,Abdulpur,Dhaka,Rajshahi-Dhaka,224.0,10,50,2025-12-09,16:20,83.4
+Padma Express,Chatmohar,Dhaka Airport,Rajshahi-Dhaka,176.0,7,37,2025-09-24,08:45,56.4
+Padma Express,Bangabandhu Bridge East,Sardah Road,Dhaka-Rajshahi,128.0,8,36,2025-02-17,18:00,49.6
+Silkcity Express,Ishwardi Bypass,Jamtail,Rajshahi-Dhaka,68.0,3,18,2025-12-11,14:40,59.7
+Banalata Express,Rajshahi,Abdulpur,Rajshahi-Dhaka,32.0,2,9,2025-08-04,16:20,14.2
+Madhumati Express,Chatmohar,Rajshahi,Dhaka-Rajshahi,62.0,4,18,2025-02-24,13:00,26.4
+Silkcity Express,Jamtail,Dhaka,Rajshahi-Dhaka,146.0,5,28,2025-10-03,19:10,43.3
+Silkcity Express,Ullapara,Ishwardi Bypass,Dhaka-Rajshahi,52.0,2,13,2025-11-04,05:20,22.7
+Banalata Express,Dhaka Airport,Shaheed M. Mansur Ali,Dhaka-Rajshahi,116.0,3,20,2025-09-09,14:15,25.0
+Banalata Express,Dhaka Airport,Dhaka,Rajshahi-Dhaka,18.0,0,4,2025-04-15,13:10,9.0
+Padma Express,Bangabandhu Bridge East,Ullapara,Dhaka-Rajshahi,44.0,2,13,2025-06-05,05:40,20.2
+Dhumketu Express,Dhaka Airport,Ishwardi Bypass,Dhaka-Rajshahi,196.0,8,42,2025-01-06,13:10,88.1
+Banalata Express,Shaheed M. Mansur Ali,Arani,Dhaka-Rajshahi,102.0,6,29,2025-03-16,16:10,45.3
+Banalata Express,Abdulpur,Jamtail,Rajshahi-Dhaka,78.0,4,22,2025-02-06,06:45,36.3
+Madhumati Express,Boral Bridge,Tangail,Rajshahi-Dhaka,82.0,4,22,2025-11-26,10:45,38.9
+Dhumketu Express,Sardah Road,Rajshahi,Dhaka-Rajshahi,10.0,0,3,2025-01-16,11:20,22.7
+Banalata Express,Joydebpur,Sardah Road,Dhaka-Rajshahi,212.0,10,47,2025-01-29,13:00,93.7
+Madhumati Express,Ullapara,Bangabandhu Bridge East,Rajshahi-Dhaka,44.0,2,13,2025-02-17,08:00,23.7
+Dhumketu Express,Dhaka,Ullapara,Dhaka-Rajshahi,162.0,6,33,2025-07-19,13:00,51.8
+Madhumati Express,Sardah Road,Tangail,Rajshahi-Dhaka,150.0,9,41,2025-07-04,18:45,66.1
+Padma Express,Arani,Abdulpur,Rajshahi-Dhaka,12.0,0,3,2025-05-01,15:50,8.3
+Madhumati Express,Dhaka,Joydebpur,Dhaka-Rajshahi,34.0,1,9,2025-05-24,15:10,15.2
+Padma Express,Shaheed M. Mansur Ali,Chatmohar,Dhaka-Rajshahi,60.0,3,17,2025-07-04,11:20,21.2
+Silkcity Express,Shaheed M. Mansur Ali,Chatmohar,Dhaka-Rajshahi,60.0,3,17,2025-11-08,06:30,22.4
+Padma Express,Abdulpur,Bangabandhu Bridge East,Rajshahi-Dhaka,106.0,6,30,2025-07-26,14:30,40.7
+Banalata Express,Bangabandhu Bridge East,Arani,Dhaka-Rajshahi,118.0,7,33,2025-12-08,09:30,77.9
+Padma Express,Ullapara,Bangabandhu Bridge East,Rajshahi-Dhaka,44.0,2,13,2025-02-10,14:45,21.2
+Padma Express,Dhaka,Bangabandhu Bridge East,Dhaka-Rajshahi,118.0,3,20,2025-12-05,16:15,40.1
+Silkcity Express,Arani,Tangail,Rajshahi-Dhaka,140.0,8,38,2025-05-09,10:15,57.2
+Banalata Express,Shaheed M. Mansur Ali,Sardah Road,Dhaka-Rajshahi,112.0,7,32,2025-04-30,11:00,38.9
+Silkcity Express,Ishwardi Bypass,Boral Bridge,Rajshahi-Dhaka,36.0,1,9,2025-05-09,22:00,15.5
+Padma Express,Abdulpur,Dhaka,Rajshahi-Dhaka,224.0,10,50,2025-10-07,18:45,85.6
+Banalata Express,Ishwardi Bypass,Rajshahi,Dhaka-Rajshahi,42.0,3,13,2025-10-06,10:00,27.1
+Madhumati Express,Abdulpur,Jamtail,Rajshahi-Dhaka,78.0,4,22,2025-02-04,10:40,32.4
+Dhumketu Express,Abdulpur,Arani,Dhaka-Rajshahi,12.0,0,3,2025-07-09,21:15,17.4
+Banalata Express,Abdulpur,Dhaka,Rajshahi-Dhaka,224.0,10,50,2025-06-13,13:15,69.7
+Banalata Express,Joydebpur,Arani,Dhaka-Rajshahi,202.0,9,44,2025-11-11,21:50,68.5
+Padma Express,Jamtail,Dhaka,Rajshahi-Dhaka,146.0,5,28,2025-04-04,12:30,44.0
+Dhumketu Express,Boral Bridge,Ullapara,Rajshahi-Dhaka,16.0,0,4,2025-06-26,20:50,16.9
+Silkcity Express,Jamtail,Rajshahi,Dhaka-Rajshahi,110.0,7,31,2025-11-02,08:10,48.6
+Silkcity Express,Abdulpur,Bangabandhu Bridge East,Rajshahi-Dhaka,106.0,6,30,2025-04-26,10:10,46.3
+Madhumati Express,Ishwardi Bypass,Shaheed M. Mansur Ali,Rajshahi-Dhaka,80.0,4,22,2025-01-22,11:30,47.8
+Silkcity Express,Tangail,Dhaka Airport,Rajshahi-Dhaka,78.0,1,11,2025-05-19,07:20,28.9
+Madhumati Express,Bangabandhu Bridge East,Tangail,Rajshahi-Dhaka,22.0,0,5,2025-08-03,11:40,13.2
+Dhumketu Express,Dhaka Airport,Ishwardi Bypass,Dhaka-Rajshahi,196.0,8,42,2025-10-06,13:15,63.2
+Madhumati Express,Arani,Dhaka Airport,Rajshahi-Dhaka,218.0,10,49,2025-02-11,16:50,72.0
+Silkcity Express,Ishwardi Bypass,Bangabandhu Bridge East,Rajshahi-Dhaka,96.0,5,26,2025-09-27,12:15,38.5
+Banalata Express,Jamtail,Ishwardi Bypass,Dhaka-Rajshahi,68.0,3,18,2025-01-25,16:00,50.6
+Padma Express,Dhaka Airport,Abdulpur,Dhaka-Rajshahi,206.0,9,46,2025-11-21,19:20,64.9
+Madhumati Express,Sardah Road,Shaheed M. Mansur Ali,Rajshahi-Dhaka,112.0,7,32,2025-07-16,13:15,40.7
+Padma Express,Chatmohar,Tangail,Rajshahi-Dhaka,98.0,5,26,2025-03-10,08:40,40.8
+Silkcity Express,Tangail,Shaheed M. Mansur Ali,Dhaka-Rajshahi,38.0,1,9,2025-07-14,23:45,13.2
+Silkcity Express,Sardah Road,Bangabandhu Bridge East,Rajshahi-Dhaka,128.0,8,36,2025-02-14,22:50,46.6
+Dhumketu Express,Sardah Road,Ishwardi Bypass,Rajshahi-Dhaka,32.0,2,10,2025-12-27,20:20,51.4
+Dhumketu Express,Ishwardi Bypass,Dhaka,Rajshahi-Dhaka,214.0,9,46,2025-01-30,18:45,107.1
+Madhumati Express,Boral Bridge,Arani,Dhaka-Rajshahi,58.0,3,16,2025-11-14,05:00,45.8
+Banalata Express,Arani,Abdulpur,Rajshahi-Dhaka,12.0,0,3,2025-06-28,12:00,8.3
+Banalata Express,Bangabandhu Bridge East,Tangail,Rajshahi-Dhaka,22.0,0,5,2025-02-04,14:50,11.1
+Silkcity Express,Bangabandhu Bridge East,Joydebpur,Rajshahi-Dhaka,84.0,1,11,2025-03-02,18:30,25.8
+Dhumketu Express,Dhaka,Chatmohar,Dhaka-Rajshahi,194.0,8,41,2025-09-23,16:00,68.5
+Madhumati Express,Sardah Road,Bangabandhu Bridge East,Rajshahi-Dhaka,128.0,8,36,2025-03-18,13:10,46.9
+Padma Express,Abdulpur,Ullapara,Rajshahi-Dhaka,62.0,3,17,2025-06-07,10:30,36.3
+Madhumati Express,Shaheed M. Mansur Ali,Dhaka Airport,Rajshahi-Dhaka,116.0,3,20,2025-01-02,08:45,51.0
+Silkcity Express,Abdulpur,Ullapara,Rajshahi-Dhaka,62.0,3,17,2025-12-02,21:00,51.1
+Silkcity Express,Tangail,Shaheed M. Mansur Ali,Dhaka-Rajshahi,38.0,1,9,2025-05-01,08:00,12.5
+Banalata Express,Boral Bridge,Abdulpur,Dhaka-Rajshahi,46.0,2,13,2025-05-18,10:45,22.7
+Banalata Express,Chatmohar,Tangail,Rajshahi-Dhaka,98.0,5,26,2025-10-31,12:30,35.2
+Padma Express,Chatmohar,Dhaka Airport,Rajshahi-Dhaka,176.0,7,37,2025-09-23,23:15,62.2
+Madhumati Express,Arani,Ishwardi Bypass,Rajshahi-Dhaka,22.0,1,7,2025-01-28,06:15,38.0
+Banalata Express,Jamtail,Boral Bridge,Dhaka-Rajshahi,32.0,1,9,2025-06-05,10:45,20.2
+Madhumati Express,Jamtail,Sardah Road,Dhaka-Rajshahi,100.0,6,28,2025-07-28,20:50,42.5
+Banalata Express,Dhaka Airport,Chatmohar,Dhaka-Rajshahi,176.0,7,37,2025-09-08,19:15,65.5
+Silkcity Express,Tangail,Ullapara,Dhaka-Rajshahi,66.0,3,18,2025-06-06,11:40,17.7
+Silkcity Express,Dhaka,Joydebpur,Dhaka-Rajshahi,34.0,1,9,2025-11-15,09:30,18.3
+Madhumati Express,Dhaka Airport,Abdulpur,Dhaka-Rajshahi,206.0,9,46,2025-06-09,07:30,66.4
+Banalata Express,Rajshahi,Joydebpur,Rajshahi-Dhaka,222.0,11,50,2025-01-17,11:40,96.0
+Madhumati Express,Boral Bridge,Shaheed M. Mansur Ali,Rajshahi-Dhaka,44.0,2,13,2025-04-22,16:10,21.0
+Madhumati Express,Dhaka Airport,Ullapara,Dhaka-Rajshahi,144.0,5,29,2025-07-22,16:30,44.6
+Padma Express,Arani,Shaheed M. Mansur Ali,Rajshahi-Dhaka,102.0,6,29,2025-03-16,09:30,46.8
+Padma Express,Ullapara,Sardah Road,Dhaka-Rajshahi,84.0,5,23,2025-09-06,22:50,35.9
+Madhumati Express,Shaheed M. Mansur Ali,Jamtail,Dhaka-Rajshahi,12.0,0,4,2025-05-23,09:50,11.0
+Padma Express,Dhaka Airport,Ishwardi Bypass,Dhaka-Rajshahi,196.0,8,42,2025-03-14,19:45,60.5
+Madhumati Express,Dhaka Airport,Ishwardi Bypass,Dhaka-Rajshahi,196.0,8,42,2025-01-21,18:45,102.7
+Dhumketu Express,Boral Bridge,Arani,Dhaka-Rajshahi,58.0,3,16,2025-04-28,22:40,40.5
+Banalata Express,Jamtail,Chatmohar,Dhaka-Rajshahi,48.0,2,13,2025-09-03,19:20,17.1
+Madhumati Express,Boral Bridge,Chatmohar,Dhaka-Rajshahi,16.0,0,4,2025-06-25,20:30,9.5
+Madhumati Express,Boral Bridge,Abdulpur,Dhaka-Rajshahi,46.0,2,13,2025-05-07,17:30,20.6
+Dhumketu Express,Abdulpur,Chatmohar,Rajshahi-Dhaka,30.0,1,9,2025-07-16,05:30,19.6
+Madhumati Express,Ullapara,Rajshahi,Dhaka-Rajshahi,94.0,6,26,2025-07-22,17:15,41.2
+Banalata Express,Dhaka,Abdulpur,Dhaka-Rajshahi,224.0,10,50,2025-10-30,12:30,68.6
+Dhumketu Express,Jamtail,Arani,Dhaka-Rajshahi,90.0,5,25,2025-01-14,18:15,60.5
+Padma Express,Joydebpur,Shaheed M. Mansur Ali,Dhaka-Rajshahi,100.0,2,15,2025-05-17,22:50,27.8
+Madhumati Express,Tangail,Dhaka Airport,Rajshahi-Dhaka,78.0,1,11,2025-01-14,20:45,56.4
+Silkcity Express,Jamtail,Joydebpur,Rajshahi-Dhaka,112.0,3,19,2025-01-19,23:50,61.0
+Dhumketu Express,Joydebpur,Abdulpur,Dhaka-Rajshahi,190.0,8,41,2025-09-05,14:10,75.5
+Banalata Express,Jamtail,Arani,Dhaka-Rajshahi,90.0,5,25,2025-04-12,21:00,43.2
+Banalata Express,Ullapara,Abdulpur,Dhaka-Rajshahi,62.0,3,17,2025-11-18,13:40,17.9
+Padma Express,Tangail,Chatmohar,Dhaka-Rajshahi,98.0,5,26,2025-11-02,11:10,33.1
+Madhumati Express,Shaheed M. Mansur Ali,Tangail,Rajshahi-Dhaka,38.0,1,9,2025-05-26,15:45,13.1
+Silkcity Express,Jamtail,Joydebpur,Rajshahi-Dhaka,112.0,3,19,2025-11-30,05:50,43.4
+Padma Express,Boral Bridge,Chatmohar,Dhaka-Rajshahi,16.0,0,4,2025-07-07,18:30,16.8
+Banalata Express,Abdulpur,Joydebpur,Rajshahi-Dhaka,190.0,8,41,2025-05-18,11:00,56.5
+Banalata Express,Ullapara,Jamtail,Rajshahi-Dhaka,16.0,0,5,2025-10-31,09:10,13.1
+Padma Express,Jamtail,Joydebpur,Rajshahi-Dhaka,112.0,3,19,2025-04-27,22:15,32.4
+Banalata Express,Chatmohar,Abdulpur,Dhaka-Rajshahi,30.0,1,9,2025-04-29,10:30,15.9
+Dhumketu Express,Tangail,Jamtail,Dhaka-Rajshahi,50.0,2,13,2025-01-12,20:30,71.6
+Dhumketu Express,Bangabandhu Bridge East,Boral Bridge,Dhaka-Rajshahi,60.0,3,17,2025-06-23,05:40,38.3
+Banalata Express,Shaheed M. Mansur Ali,Dhaka,Rajshahi-Dhaka,134.0,4,24,2025-07-23,17:45,43.4
+Banalata Express,Boral Bridge,Tangail,Rajshahi-Dhaka,82.0,4,22,2025-10-20,21:50,33.7
+Banalata Express,Arani,Bangabandhu Bridge East,Rajshahi-Dhaka,118.0,7,33,2025-01-29,18:10,74.0
+Silkcity Express,Tangail,Joydebpur,Rajshahi-Dhaka,62.0,0,6,2025-02-01,12:45,20.1
+Dhumketu Express,Arani,Dhaka Airport,Rajshahi-Dhaka,218.0,10,49,2025-04-18,18:50,80.2
+Madhumati Express,Sardah Road,Boral Bridge,Rajshahi-Dhaka,68.0,4,19,2025-06-09,12:45,25.1
+Dhumketu Express,Dhaka,Jamtail,Dhaka-Rajshahi,146.0,5,28,2025-02-22,13:30,47.4
+Banalata Express,Bangabandhu Bridge East,Rajshahi,Dhaka-Rajshahi,138.0,9,39,2025-12-03,20:30,82.4
+Padma Express,Joydebpur,Bangabandhu Bridge East,Dhaka-Rajshahi,84.0,1,11,2025-11-11,15:45,16.5
+Madhumati Express,Shaheed M. Mansur Ali,Sardah Road,Dhaka-Rajshahi,112.0,7,32,2025-08-02,22:50,37.3
+Padma Express,Dhaka,Bangabandhu Bridge East,Dhaka-Rajshahi,118.0,3,20,2025-03-30,23:00,29.6
+Padma Express,Boral Bridge,Ishwardi Bypass,Dhaka-Rajshahi,36.0,1,9,2025-03-09,13:10,14.4
+Padma Express,Shaheed M. Mansur Ali,Joydebpur,Rajshahi-Dhaka,100.0,2,15,2025-09-19,20:45,27.1
+Silkcity Express,Ishwardi Bypass,Sardah Road,Dhaka-Rajshahi,32.0,2,10,2025-01-02,17:10,58.1
+Madhumati Express,Dhaka,Jamtail,Dhaka-Rajshahi,146.0,5,28,2025-12-05,08:20,58.7
+Silkcity Express,Ishwardi Bypass,Abdulpur,Dhaka-Rajshahi,10.0,0,4,2025-11-30,12:30,6.6
+Silkcity Express,Shaheed M. Mansur Ali,Sardah Road,Dhaka-Rajshahi,112.0,7,32,2025-01-26,19:30,77.4
+Silkcity Express,Ullapara,Shaheed M. Mansur Ali,Rajshahi-Dhaka,28.0,1,9,2025-04-23,16:10,20.0
+Padma Express,Abdulpur,Chatmohar,Rajshahi-Dhaka,30.0,1,9,2025-05-05,17:45,17.7
+Banalata Express,Chatmohar,Boral Bridge,Rajshahi-Dhaka,16.0,0,4,2025-10-14,19:15,11.9
+Silkcity Express,Ullapara,Jamtail,Rajshahi-Dhaka,16.0,0,5,2025-12-13,12:20,55.0
+Padma Express,Rajshahi,Dhaka,Rajshahi-Dhaka,256.0,13,59,2025-12-08,21:45,105.1
+Dhumketu Express,Ishwardi Bypass,Ullapara,Rajshahi-Dhaka,52.0,2,13,2025-06-20,14:50,24.5
+Padma Express,Boral Bridge,Arani,Dhaka-Rajshahi,58.0,3,16,2025-01-27,09:15,59.7
+Silkcity Express,Bangabandhu Bridge East,Ullapara,Dhaka-Rajshahi,44.0,2,13,2025-12-28,12:00,46.5
+Silkcity Express,Ishwardi Bypass,Bangabandhu Bridge East,Rajshahi-Dhaka,96.0,5,26,2025-06-06,08:15,47.7
+Dhumketu Express,Joydebpur,Shaheed M. Mansur Ali,Dhaka-Rajshahi,100.0,2,15,2025-11-22,22:00,30.0
+Banalata Express,Boral Bridge,Bangabandhu Bridge East,Rajshahi-Dhaka,60.0,3,17,2025-08-05,13:45,33.2
+Banalata Express,Dhaka Airport,Boral Bridge,Dhaka-Rajshahi,160.0,6,33,2025-02-03,10:45,48.4
+Madhumati Express,Shaheed M. Mansur Ali,Ullapara,Dhaka-Rajshahi,28.0,1,9,2025-03-06,08:45,16.5
+Banalata Express,Tangail,Sardah Road,Dhaka-Rajshahi,150.0,9,41,2025-09-22,15:45,54.0
+Padma Express,Abdulpur,Sardah Road,Dhaka-Rajshahi,22.0,1,6,2025-07-05,18:30,20.6
+Dhumketu Express,Ishwardi Bypass,Sardah Road,Dhaka-Rajshahi,32.0,2,10,2025-02-06,16:15,27.0
+Padma Express,Jamtail,Dhaka Airport,Rajshahi-Dhaka,128.0,4,24,2025-01-21,20:45,70.6
+Madhumati Express,Dhaka,Joydebpur,Dhaka-Rajshahi,34.0,1,9,2025-10-03,16:15,17.6
+Banalata Express,Ullapara,Tangail,Rajshahi-Dhaka,66.0,3,18,2025-06-23,07:45,34.1
+Banalata Express,Bangabandhu Bridge East,Tangail,Rajshahi-Dhaka,22.0,0,5,2025-09-10,09:40,11.6
+Padma Express,Shaheed M. Mansur Ali,Boral Bridge,Dhaka-Rajshahi,44.0,2,13,2025-09-16,06:20,21.7
+Dhumketu Express,Abdulpur,Shaheed M. Mansur Ali,Rajshahi-Dhaka,90.0,5,26,2025-09-06,19:45,46.2
+Dhumketu Express,Bangabandhu Bridge East,Dhaka Airport,Rajshahi-Dhaka,100.0,2,16,2025-08-22,11:30,26.8
+Dhumketu Express,Rajshahi,Dhaka,Rajshahi-Dhaka,256.0,13,59,2025-11-15,08:40,89.7
+Padma Express,Rajshahi,Ullapara,Rajshahi-Dhaka,94.0,6,26,2025-10-07,16:15,54.8
+Padma Express,Chatmohar,Ishwardi Bypass,Dhaka-Rajshahi,20.0,0,5,2025-01-20,21:50,52.0
+Silkcity Express,Tangail,Arani,Dhaka-Rajshahi,140.0,8,38,2025-07-10,18:10,60.4
+Silkcity Express,Joydebpur,Arani,Dhaka-Rajshahi,202.0,9,44,2025-09-07,11:40,64.8
+Padma Express,Chatmohar,Shaheed M. Mansur Ali,Rajshahi-Dhaka,60.0,3,17,2025-03-11,19:20,41.2
+Padma Express,Tangail,Ishwardi Bypass,Dhaka-Rajshahi,118.0,6,31,2025-08-03,21:10,45.0
+Dhumketu Express,Chatmohar,Shaheed M. Mansur Ali,Rajshahi-Dhaka,60.0,3,17,2025-04-12,13:15,30.1
+Madhumati Express,Rajshahi,Tangail,Rajshahi-Dhaka,160.0,10,44,2025-08-30,23:20,67.0
+Madhumati Express,Shaheed M. Mansur Ali,Ishwardi Bypass,Dhaka-Rajshahi,80.0,4,22,2025-03-20,11:30,37.8
+Banalata Express,Abdulpur,Jamtail,Rajshahi-Dhaka,78.0,4,22,2025-07-23,10:50,37.0
+Madhumati Express,Dhaka,Jamtail,Dhaka-Rajshahi,146.0,5,28,2025-06-08,09:50,42.7
+Banalata Express,Jamtail,Joydebpur,Rajshahi-Dhaka,112.0,3,19,2025-07-13,15:00,25.6
+Silkcity Express,Bangabandhu Bridge East,Ullapara,Dhaka-Rajshahi,44.0,2,13,2025-06-21,15:15,17.4
+Silkcity Express,Shaheed M. Mansur Ali,Dhaka Airport,Rajshahi-Dhaka,116.0,3,20,2025-02-16,08:10,42.1
+Dhumketu Express,Boral Bridge,Rajshahi,Dhaka-Rajshahi,78.0,5,22,2025-09-25,06:20,32.9
+Madhumati Express,Jamtail,Ullapara,Dhaka-Rajshahi,16.0,0,5,2025-05-21,13:50,10.0
+Padma Express,Shaheed M. Mansur Ali,Ishwardi Bypass,Dhaka-Rajshahi,80.0,4,22,2025-04-20,23:30,41.0
+Banalata Express,Boral Bridge,Ishwardi Bypass,Dhaka-Rajshahi,36.0,1,9,2025-02-24,14:30,19.6
+Silkcity Express,Arani,Joydebpur,Rajshahi-Dhaka,202.0,9,44,2025-04-04,21:50,75.8
+Banalata Express,Ullapara,Dhaka,Rajshahi-Dhaka,162.0,6,33,2025-02-28,07:40,45.1
+Silkcity Express,Chatmohar,Jamtail,Rajshahi-Dhaka,48.0,2,13,2025-06-23,11:15,21.5
+Dhumketu Express,Arani,Boral Bridge,Rajshahi-Dhaka,58.0,3,16,2025-11-18,22:40,26.6
+Dhumketu Express,Sardah Road,Dhaka Airport,Rajshahi-Dhaka,228.0,11,52,2025-08-28,05:10,76.8
+Madhumati Express,Sardah Road,Joydebpur,Rajshahi-Dhaka,212.0,10,47,2025-04-14,19:20,71.9
+Banalata Express,Sardah Road,Chatmohar,Rajshahi-Dhaka,52.0,3,15,2025-12-06,07:00,61.9
+Dhumketu Express,Joydebpur,Shaheed M. Mansur Ali,Dhaka-Rajshahi,100.0,2,15,2025-02-27,14:00,27.0
+Banalata Express,Abdulpur,Chatmohar,Rajshahi-Dhaka,30.0,1,9,2025-11-29,06:40,10.4
+Padma Express,Bangabandhu Bridge East,Rajshahi,Dhaka-Rajshahi,138.0,9,39,2025-04-14,08:30,57.1
+Banalata Express,Tangail,Chatmohar,Dhaka-Rajshahi,98.0,5,26,2025-04-06,22:50,41.1
+Padma Express,Ishwardi Bypass,Chatmohar,Rajshahi-Dhaka,20.0,0,5,2025-09-19,16:50,18.9
+Dhumketu Express,Dhaka Airport,Ishwardi Bypass,Dhaka-Rajshahi,196.0,8,42,2025-03-12,06:40,60.2
+Silkcity Express,Joydebpur,Sardah Road,Dhaka-Rajshahi,212.0,10,47,2025-08-11,16:45,76.2
+Madhumati Express,Ullapara,Sardah Road,Dhaka-Rajshahi,84.0,5,23,2025-01-19,13:45,73.9
+Dhumketu Express,Boral Bridge,Arani,Dhaka-Rajshahi,58.0,3,16,2025-08-05,13:10,35.5
+Silkcity Express,Ishwardi Bypass,Chatmohar,Rajshahi-Dhaka,20.0,0,5,2025-07-14,07:15,11.5
+Banalata Express,Sardah Road,Bangabandhu Bridge East,Rajshahi-Dhaka,128.0,8,36,2025-10-06,13:40,49.7
+Dhumketu Express,Tangail,Sardah Road,Dhaka-Rajshahi,150.0,9,41,2025-08-01,11:20,64.7
+Silkcity Express,Ullapara,Boral Bridge,Dhaka-Rajshahi,16.0,0,4,2025-07-28,08:15,10.7
+Madhumati Express,Arani,Dhaka,Rajshahi-Dhaka,236.0,11,53,2025-08-22,12:20,71.5
+Dhumketu Express,Tangail,Shaheed M. Mansur Ali,Dhaka-Rajshahi,38.0,1,9,2025-12-26,07:40,38.1
+Padma Express,Sardah Road,Boral Bridge,Rajshahi-Dhaka,68.0,4,19,2025-03-28,22:40,28.7
+Dhumketu Express,Bangabandhu Bridge East,Chatmohar,Dhaka-Rajshahi,76.0,4,21,2025-12-02,19:10,59.8
+Banalata Express,Ishwardi Bypass,Chatmohar,Rajshahi-Dhaka,20.0,0,5,2025-11-12,14:20,9.7
+Dhumketu Express,Bangabandhu Bridge East,Ullapara,Dhaka-Rajshahi,44.0,2,13,2025-08-07,20:20,27.9
+Silkcity Express,Dhaka Airport,Shaheed M. Mansur Ali,Dhaka-Rajshahi,116.0,3,20,2025-11-30,12:40,41.3
+Banalata Express,Bangabandhu Bridge East,Dhaka,Rajshahi-Dhaka,118.0,3,20,2025-12-18,06:45,63.8
+Dhumketu Express,Bangabandhu Bridge East,Dhaka,Rajshahi-Dhaka,118.0,3,20,2025-02-01,16:45,44.4
+Silkcity Express,Chatmohar,Tangail,Rajshahi-Dhaka,98.0,5,26,2025-10-13,20:45,38.6
+Padma Express,Jamtail,Abdulpur,Dhaka-Rajshahi,78.0,4,22,2025-10-19,22:20,43.3
+Madhumati Express,Rajshahi,Shaheed M. Mansur Ali,Rajshahi-Dhaka,122.0,8,35,2025-06-19,22:00,46.3
+Dhumketu Express,Joydebpur,Tangail,Dhaka-Rajshahi,62.0,0,6,2025-12-09,23:10,53.2
+Banalata Express,Dhaka,Ishwardi Bypass,Dhaka-Rajshahi,214.0,9,46,2025-05-01,18:40,69.1
+Silkcity Express,Ishwardi Bypass,Bangabandhu Bridge East,Rajshahi-Dhaka,96.0,5,26,2025-05-18,18:30,40.5
+Dhumketu Express,Joydebpur,Rajshahi,Dhaka-Rajshahi,222.0,11,50,2025-09-03,20:15,82.0
+Madhumati Express,Arani,Bangabandhu Bridge East,Rajshahi-Dhaka,118.0,7,33,2025-10-16,13:00,45.1
+Banalata Express,Tangail,Dhaka Airport,Rajshahi-Dhaka,78.0,1,11,2025-09-09,18:50,22.8
+Padma Express,Ishwardi Bypass,Dhaka Airport,Rajshahi-Dhaka,196.0,8,42,2025-04-11,18:30,75.9
+Dhumketu Express,Abdulpur,Dhaka,Rajshahi-Dhaka,224.0,10,50,2025-05-18,05:15,79.9
+Banalata Express,Dhaka,Bangabandhu Bridge East,Dhaka-Rajshahi,118.0,3,20,2025-05-29,17:00,38.3
+Dhumketu Express,Joydebpur,Bangabandhu Bridge East,Dhaka-Rajshahi,84.0,1,11,2025-01-01,08:30,45.8
+Padma Express,Dhaka,Bangabandhu Bridge East,Dhaka-Rajshahi,118.0,3,20,2025-11-08,06:45,24.1
+Madhumati Express,Dhaka Airport,Rajshahi,Dhaka-Rajshahi,238.0,12,55,2025-02-22,06:40,77.9
+Silkcity Express,Dhaka,Dhaka Airport,Dhaka-Rajshahi,18.0,0,4,2025-07-17,06:45,11.7
+Dhumketu Express,Joydebpur,Ishwardi Bypass,Dhaka-Rajshahi,180.0,7,37,2025-12-26,14:40,93.9
+Dhumketu Express,Dhaka,Rajshahi,Dhaka-Rajshahi,256.0,13,59,2025-08-17,22:45,87.0
+Silkcity Express,Dhaka,Rajshahi,Dhaka-Rajshahi,256.0,13,59,2025-01-30,22:40,100.0
+Silkcity Express,Chatmohar,Joydebpur,Rajshahi-Dhaka,160.0,6,32,2025-03-31,15:20,53.5
+Dhumketu Express,Tangail,Boral Bridge,Dhaka-Rajshahi,82.0,4,22,2025-02-04,15:10,42.0
+Silkcity Express,Arani,Rajshahi,Dhaka-Rajshahi,20.0,1,6,2025-09-28,17:30,15.7
+Madhumati Express,Dhaka,Tangail,Dhaka-Rajshahi,96.0,2,15,2025-02-09,23:00,23.1
+Madhumati Express,Abdulpur,Rajshahi,Dhaka-Rajshahi,32.0,2,9,2025-09-03,07:45,17.4
+Dhumketu Express,Bangabandhu Bridge East,Abdulpur,Dhaka-Rajshahi,106.0,6,30,2025-05-01,20:15,61.7
+Silkcity Express,Joydebpur,Chatmohar,Dhaka-Rajshahi,160.0,6,32,2025-10-15,20:50,47.4
+Dhumketu Express,Ullapara,Bangabandhu Bridge East,Rajshahi-Dhaka,44.0,2,13,2025-06-10,09:00,26.9
+Padma Express,Dhaka,Joydebpur,Dhaka-Rajshahi,34.0,1,9,2025-06-13,23:10,13.7
+Silkcity Express,Chatmohar,Sardah Road,Dhaka-Rajshahi,52.0,3,15,2025-07-25,18:50,30.0
+Madhumati Express,Bangabandhu Bridge East,Ullapara,Dhaka-Rajshahi,44.0,2,13,2025-04-13,20:30,16.7
+Madhumati Express,Boral Bridge,Ullapara,Rajshahi-Dhaka,16.0,0,4,2025-04-09,23:20,2.1
+Banalata Express,Arani,Dhaka Airport,Rajshahi-Dhaka,218.0,10,49,2025-04-10,15:10,64.8
+Banalata Express,Dhaka Airport,Bangabandhu Bridge East,Dhaka-Rajshahi,100.0,2,16,2025-06-24,20:15,24.7
+Madhumati Express,Ishwardi Bypass,Shaheed M. Mansur Ali,Rajshahi-Dhaka,80.0,4,22,2025-04-29,07:50,34.5
+Madhumati Express,Chatmohar,Ishwardi Bypass,Dhaka-Rajshahi,20.0,0,5,2025-09-15,15:45,8.6
+Banalata Express,Rajshahi,Bangabandhu Bridge East,Rajshahi-Dhaka,138.0,9,39,2025-08-20,17:20,59.7
+Banalata Express,Joydebpur,Rajshahi,Dhaka-Rajshahi,222.0,11,50,2025-08-22,05:40,66.0
+Banalata Express,Rajshahi,Jamtail,Rajshahi-Dhaka,110.0,7,31,2025-08-15,18:40,56.8
+Padma Express,Rajshahi,Dhaka,Rajshahi-Dhaka,256.0,13,59,2025-10-04,23:20,84.0
+Banalata Express,Ullapara,Sardah Road,Dhaka-Rajshahi,84.0,5,23,2025-06-12,09:45,53.7
+Madhumati Express,Dhaka,Arani,Dhaka-Rajshahi,236.0,11,53,2025-01-10,13:30,107.8
+Padma Express,Ullapara,Abdulpur,Dhaka-Rajshahi,62.0,3,17,2025-06-09,10:20,34.2
+Banalata Express,Dhaka Airport,Rajshahi,Dhaka-Rajshahi,238.0,12,55,2025-04-24,11:00,78.5
+Banalata Express,Abdulpur,Boral Bridge,Rajshahi-Dhaka,46.0,2,13,2025-03-15,21:50,22.1
+Padma Express,Tangail,Boral Bridge,Dhaka-Rajshahi,82.0,4,22,2025-12-11,14:15,49.1
+Banalata Express,Bangabandhu Bridge East,Shaheed M. Mansur Ali,Dhaka-Rajshahi,16.0,0,4,2025-07-25,21:45,16.1
+Silkcity Express,Arani,Ishwardi Bypass,Rajshahi-Dhaka,22.0,1,7,2025-02-27,08:00,14.4
+Madhumati Express,Abdulpur,Joydebpur,Rajshahi-Dhaka,190.0,8,41,2025-11-19,19:15,54.7
+Silkcity Express,Dhaka,Arani,Dhaka-Rajshahi,236.0,11,53,2025-05-01,08:20,75.9
+Madhumati Express,Jamtail,Boral Bridge,Dhaka-Rajshahi,32.0,1,9,2025-03-05,17:45,19.0
+Silkcity Express,Boral Bridge,Arani,Dhaka-Rajshahi,58.0,3,16,2025-04-25,18:15,41.8
+Silkcity Express,Shaheed M. Mansur Ali,Dhaka Airport,Rajshahi-Dhaka,116.0,3,20,2025-01-01,21:30,56.0
+Banalata Express,Boral Bridge,Dhaka,Rajshahi-Dhaka,178.0,7,37,2025-12-01,14:20,80.6
+Padma Express,Arani,Chatmohar,Rajshahi-Dhaka,42.0,2,12,2025-07-08,08:30,24.6
+Dhumketu Express,Jamtail,Ullapara,Dhaka-Rajshahi,16.0,0,5,2025-04-09,21:10,19.6
+Dhumketu Express,Dhaka,Tangail,Dhaka-Rajshahi,96.0,2,15,2025-11-12,22:45,26.4
+Banalata Express,Jamtail,Chatmohar,Dhaka-Rajshahi,48.0,2,13,2025-01-26,15:45,54.1
+Madhumati Express,Abdulpur,Jamtail,Rajshahi-Dhaka,78.0,4,22,2025-05-15,09:50,34.5
+Padma Express,Sardah Road,Joydebpur,Rajshahi-Dhaka,212.0,10,47,2025-07-06,15:00,60.9
+Padma Express,Boral Bridge,Dhaka,Rajshahi-Dhaka,178.0,7,37,2025-09-19,06:00,57.3
+Madhumati Express,Chatmohar,Tangail,Rajshahi-Dhaka,98.0,5,26,2025-05-27,11:10,34.2
+Madhumati Express,Arani,Ishwardi Bypass,Rajshahi-Dhaka,22.0,1,7,2025-06-06,20:40,12.5
+Padma Express,Jamtail,Tangail,Rajshahi-Dhaka,50.0,2,13,2025-01-28,07:30,44.4
+Padma Express,Bangabandhu Bridge East,Boral Bridge,Dhaka-Rajshahi,60.0,3,17,2025-10-05,08:00,28.8
+Banalata Express,Shaheed M. Mansur Ali,Joydebpur,Rajshahi-Dhaka,100.0,2,15,2025-09-05,18:45,24.6
+Banalata Express,Chatmohar,Arani,Dhaka-Rajshahi,42.0,2,12,2025-08-22,05:00,17.1
+Banalata Express,Sardah Road,Joydebpur,Rajshahi-Dhaka,212.0,10,47,2025-01-08,06:45,104.8
+Silkcity Express,Bangabandhu Bridge East,Ishwardi Bypass,Dhaka-Rajshahi,96.0,5,26,2025-02-03,20:00,38.8
+Dhumketu Express,Abdulpur,Rajshahi,Dhaka-Rajshahi,32.0,2,9,2025-06-10,14:20,22.3
+Silkcity Express,Ishwardi Bypass,Ullapara,Rajshahi-Dhaka,52.0,2,13,2025-10-22,20:20,27.7
+Madhumati Express,Jamtail,Tangail,Rajshahi-Dhaka,50.0,2,13,2025-09-15,06:45,20.2
+Banalata Express,Ishwardi Bypass,Tangail,Rajshahi-Dhaka,118.0,6,31,2025-04-22,19:45,44.0
+Silkcity Express,Sardah Road,Dhaka,Rajshahi-Dhaka,246.0,12,56,2025-11-09,15:30,79.8
+Silkcity Express,Ishwardi Bypass,Abdulpur,Dhaka-Rajshahi,10.0,0,4,2025-05-05,12:20,10.2
+Madhumati Express,Shaheed M. Mansur Ali,Dhaka,Rajshahi-Dhaka,134.0,4,24,2025-08-24,23:40,43.3
+Padma Express,Abdulpur,Chatmohar,Rajshahi-Dhaka,30.0,1,9,2025-06-19,10:30,21.4
+Madhumati Express,Rajshahi,Tangail,Rajshahi-Dhaka,160.0,10,44,2025-12-02,21:45,79.0
+Madhumati Express,Ishwardi Bypass,Ullapara,Rajshahi-Dhaka,52.0,2,13,2025-08-11,21:45,26.5
+Banalata Express,Sardah Road,Jamtail,Rajshahi-Dhaka,100.0,6,28,2025-02-09,22:10,41.4
+Padma Express,Rajshahi,Dhaka,Rajshahi-Dhaka,256.0,13,59,2025-01-10,13:00,119.1
+Banalata Express,Chatmohar,Boral Bridge,Rajshahi-Dhaka,16.0,0,4,2025-02-26,09:15,34.6
+Padma Express,Jamtail,Arani,Dhaka-Rajshahi,90.0,5,25,2025-02-19,11:40,39.5
+Padma Express,Dhaka Airport,Joydebpur,Dhaka-Rajshahi,16.0,0,5,2025-11-07,13:45,4.3
+Banalata Express,Bangabandhu Bridge East,Ullapara,Dhaka-Rajshahi,44.0,2,13,2025-01-15,20:50,50.4
+Padma Express,Ullapara,Ishwardi Bypass,Dhaka-Rajshahi,52.0,2,13,2025-07-03,06:50,19.5
+Silkcity Express,Abdulpur,Rajshahi,Dhaka-Rajshahi,32.0,2,9,2025-01-06,14:30,48.2
+Madhumati Express,Tangail,Bangabandhu Bridge East,Dhaka-Rajshahi,22.0,0,5,2025-06-12,10:15,14.8
+Padma Express,Tangail,Ishwardi Bypass,Dhaka-Rajshahi,118.0,6,31,2025-02-26,06:00,40.8
+Dhumketu Express,Ishwardi Bypass,Boral Bridge,Rajshahi-Dhaka,36.0,1,9,2025-12-01,22:45,41.2
+Silkcity Express,Bangabandhu Bridge East,Jamtail,Dhaka-Rajshahi,28.0,1,8,2025-01-23,11:10,25.6
+Madhumati Express,Ullapara,Sardah Road,Dhaka-Rajshahi,84.0,5,23,2025-11-19,10:50,40.9
+Silkcity Express,Dhaka Airport,Dhaka,Rajshahi-Dhaka,18.0,0,4,2025-12-27,09:20,19.4
+Madhumati Express,Joydebpur,Boral Bridge,Dhaka-Rajshahi,144.0,5,28,2025-03-24,11:40,34.7
+Banalata Express,Arani,Sardah Road,Dhaka-Rajshahi,10.0,0,3,2025-07-29,18:20,9.3
+Silkcity Express,Tangail,Rajshahi,Dhaka-Rajshahi,160.0,10,44,2025-08-15,09:15,65.3
+Padma Express,Chatmohar,Shaheed M. Mansur Ali,Rajshahi-Dhaka,60.0,3,17,2025-10-11,21:10,32.4
+Dhumketu Express,Joydebpur,Dhaka Airport,Rajshahi-Dhaka,16.0,0,5,2025-12-19,14:30,36.4
+Padma Express,Dhaka Airport,Abdulpur,Dhaka-Rajshahi,206.0,9,46,2025-04-06,20:30,72.0
+Padma Express,Dhaka Airport,Arani,Dhaka-Rajshahi,218.0,10,49,2025-03-06,13:00,64.0
+Silkcity Express,Bangabandhu Bridge East,Shaheed M. Mansur Ali,Dhaka-Rajshahi,16.0,0,4,2025-06-07,21:45,11.1
+Silkcity Express,Ullapara,Tangail,Rajshahi-Dhaka,66.0,3,18,2025-04-26,21:00,29.4
+Padma Express,Tangail,Dhaka,Rajshahi-Dhaka,96.0,2,15,2025-11-30,22:20,20.1
+Madhumati Express,Jamtail,Tangail,Rajshahi-Dhaka,50.0,2,13,2025-03-19,11:10,25.2
+Madhumati Express,Shaheed M. Mansur Ali,Arani,Dhaka-Rajshahi,102.0,6,29,2025-09-27,10:00,60.5
+Silkcity Express,Shaheed M. Mansur Ali,Bangabandhu Bridge East,Rajshahi-Dhaka,16.0,0,4,2025-07-28,10:15,15.8
+Banalata Express,Rajshahi,Joydebpur,Rajshahi-Dhaka,222.0,11,50,2025-09-23,14:00,74.5
+Banalata Express,Shaheed M. Mansur Ali,Rajshahi,Dhaka-Rajshahi,122.0,8,35,2025-08-13,11:20,42.4
+Dhumketu Express,Dhaka Airport,Abdulpur,Dhaka-Rajshahi,206.0,9,46,2025-03-28,19:50,72.5
+Padma Express,Dhaka,Jamtail,Dhaka-Rajshahi,146.0,5,28,2025-06-06,19:50,46.2
+Madhumati Express,Boral Bridge,Chatmohar,Dhaka-Rajshahi,16.0,0,4,2025-01-30,07:40,33.3
+Silkcity Express,Sardah Road,Ishwardi Bypass,Rajshahi-Dhaka,32.0,2,10,2025-10-04,23:50,17.2
+Madhumati Express,Abdulpur,Shaheed M. Mansur Ali,Rajshahi-Dhaka,90.0,5,26,2025-05-30,20:45,39.0
+Madhumati Express,Ullapara,Rajshahi,Dhaka-Rajshahi,94.0,6,26,2025-11-07,07:20,48.5
+Madhumati Express,Chatmohar,Sardah Road,Dhaka-Rajshahi,52.0,3,15,2025-07-25,18:00,34.2
+Dhumketu Express,Jamtail,Boral Bridge,Dhaka-Rajshahi,32.0,1,9,2025-07-31,22:10,31.9
+Padma Express,Ishwardi Bypass,Rajshahi,Dhaka-Rajshahi,42.0,3,13,2025-10-17,13:40,20.6
+Silkcity Express,Ullapara,Abdulpur,Dhaka-Rajshahi,62.0,3,17,2025-02-02,07:40,30.7
+Dhumketu Express,Boral Bridge,Bangabandhu Bridge East,Rajshahi-Dhaka,60.0,3,17,2025-11-10,06:40,30.8
+Padma Express,Jamtail,Boral Bridge,Dhaka-Rajshahi,32.0,1,9,2025-05-06,14:15,12.3
+Silkcity Express,Joydebpur,Rajshahi,Dhaka-Rajshahi,222.0,11,50,2025-06-24,11:20,70.0
+Banalata Express,Shaheed M. Mansur Ali,Abdulpur,Dhaka-Rajshahi,90.0,5,26,2025-07-07,09:15,42.1
+Dhumketu Express,Sardah Road,Shaheed M. Mansur Ali,Rajshahi-Dhaka,112.0,7,32,2025-05-27,17:40,70.8
+Madhumati Express,Jamtail,Ishwardi Bypass,Dhaka-Rajshahi,68.0,3,18,2025-01-29,20:45,55.8
+Silkcity Express,Jamtail,Sardah Road,Dhaka-Rajshahi,100.0,6,28,2025-05-11,14:40,43.6
+Madhumati Express,Arani,Shaheed M. Mansur Ali,Rajshahi-Dhaka,102.0,6,29,2025-09-12,05:10,38.3
+Madhumati Express,Joydebpur,Dhaka Airport,Rajshahi-Dhaka,16.0,0,5,2025-02-13,17:30,19.2
+Dhumketu Express,Bangabandhu Bridge East,Dhaka,Rajshahi-Dhaka,118.0,3,20,2025-01-06,10:10,61.3
+Banalata Express,Joydebpur,Jamtail,Dhaka-Rajshahi,112.0,3,19,2025-10-15,16:30,34.8
+Madhumati Express,Abdulpur,Joydebpur,Rajshahi-Dhaka,190.0,8,41,2025-07-25,09:00,66.5
+Madhumati Express,Dhaka Airport,Shaheed M. Mansur Ali,Dhaka-Rajshahi,116.0,3,20,2025-02-23,18:45,35.0
+Madhumati Express,Dhaka Airport,Boral Bridge,Dhaka-Rajshahi,160.0,6,33,2025-01-12,15:40,64.3
+Madhumati Express,Sardah Road,Chatmohar,Rajshahi-Dhaka,52.0,3,15,2025-08-13,14:20,17.8
+Dhumketu Express,Bangabandhu Bridge East,Tangail,Rajshahi-Dhaka,22.0,0,5,2025-06-10,18:40,14.6
+Padma Express,Tangail,Shaheed M. Mansur Ali,Dhaka-Rajshahi,38.0,1,9,2025-11-11,17:30,20.3
+Dhumketu Express,Shaheed M. Mansur Ali,Ishwardi Bypass,Dhaka-Rajshahi,80.0,4,22,2025-09-15,14:10,38.9
+Padma Express,Rajshahi,Tangail,Rajshahi-Dhaka,160.0,10,44,2025-11-05,12:20,62.5
+Dhumketu Express,Joydebpur,Jamtail,Dhaka-Rajshahi,112.0,3,19,2025-09-15,13:00,34.3
+Madhumati Express,Dhaka,Chatmohar,Dhaka-Rajshahi,194.0,8,41,2025-03-22,23:30,59.2
+Silkcity Express,Joydebpur,Chatmohar,Dhaka-Rajshahi,160.0,6,32,2025-06-20,07:15,51.8
+Madhumati Express,Dhaka Airport,Boral Bridge,Dhaka-Rajshahi,160.0,6,33,2025-08-23,12:10,52.1
+Banalata Express,Jamtail,Abdulpur,Dhaka-Rajshahi,78.0,4,22,2025-09-19,14:50,24.6
+Silkcity Express,Tangail,Sardah Road,Dhaka-Rajshahi,150.0,9,41,2025-07-31,23:00,62.8
+Madhumati Express,Ullapara,Joydebpur,Rajshahi-Dhaka,128.0,4,24,2025-08-31,14:30,42.2
+Madhumati Express,Abdulpur,Boral Bridge,Rajshahi-Dhaka,46.0,2,13,2025-01-14,12:45,30.9
+Banalata Express,Rajshahi,Ishwardi Bypass,Rajshahi-Dhaka,42.0,3,13,2025-07-13,06:15,28.8
+Padma Express,Arani,Ullapara,Rajshahi-Dhaka,74.0,4,20,2025-09-10,20:10,38.0
+Padma Express,Tangail,Shaheed M. Mansur Ali,Dhaka-Rajshahi,38.0,1,9,2025-05-25,08:15,19.8
+Silkcity Express,Abdulpur,Chatmohar,Rajshahi-Dhaka,30.0,1,9,2025-06-28,09:45,20.9
+Madhumati Express,Tangail,Dhaka,Rajshahi-Dhaka,96.0,2,15,2025-07-24,09:30,28.6
+Banalata Express,Arani,Chatmohar,Rajshahi-Dhaka,42.0,2,12,2025-10-16,16:10,24.5
+Padma Express,Tangail,Dhaka,Rajshahi-Dhaka,96.0,2,15,2025-05-06,10:40,28.4
+Silkcity Express,Sardah Road,Dhaka Airport,Rajshahi-Dhaka,228.0,11,52,2025-10-27,08:15,76.7
+Dhumketu Express,Bangabandhu Bridge East,Tangail,Rajshahi-Dhaka,22.0,0,5,2025-02-03,21:50,23.0
+Silkcity Express,Sardah Road,Chatmohar,Rajshahi-Dhaka,52.0,3,15,2025-10-02,18:00,29.0
+Banalata Express,Dhaka Airport,Rajshahi,Dhaka-Rajshahi,238.0,12,55,2025-02-08,06:20,74.3
+Banalata Express,Rajshahi,Chatmohar,Rajshahi-Dhaka,62.0,4,18,2025-12-07,11:15,57.1
+Banalata Express,Dhaka,Joydebpur,Dhaka-Rajshahi,34.0,1,9,2025-12-15,15:10,45.2
+Dhumketu Express,Sardah Road,Joydebpur,Rajshahi-Dhaka,212.0,10,47,2025-08-27,07:40,90.0
+Padma Express,Jamtail,Boral Bridge,Dhaka-Rajshahi,32.0,1,9,2025-08-01,08:10,14.3
+Padma Express,Joydebpur,Tangail,Dhaka-Rajshahi,62.0,0,6,2025-01-24,23:20,42.8
+Madhumati Express,Bangabandhu Bridge East,Abdulpur,Dhaka-Rajshahi,106.0,6,30,2025-03-28,09:00,50.2
+Dhumketu Express,Dhaka Airport,Bangabandhu Bridge East,Dhaka-Rajshahi,100.0,2,16,2025-08-24,18:15,46.0
+Silkcity Express,Bangabandhu Bridge East,Boral Bridge,Dhaka-Rajshahi,60.0,3,17,2025-03-09,06:20,20.8
+Silkcity Express,Bangabandhu Bridge East,Boral Bridge,Dhaka-Rajshahi,60.0,3,17,2025-12-30,08:10,55.5
+Madhumati Express,Chatmohar,Tangail,Rajshahi-Dhaka,98.0,5,26,2025-06-15,23:00,35.2
+Madhumati Express,Jamtail,Joydebpur,Rajshahi-Dhaka,112.0,3,19,2025-06-04,22:40,28.5
+Dhumketu Express,Chatmohar,Rajshahi,Dhaka-Rajshahi,62.0,4,18,2025-06-25,17:50,45.2
+Dhumketu Express,Boral Bridge,Tangail,Rajshahi-Dhaka,82.0,4,22,2025-10-24,07:00,46.5
+Silkcity Express,Shaheed M. Mansur Ali,Ullapara,Dhaka-Rajshahi,28.0,1,9,2025-10-27,22:20,19.4
+Dhumketu Express,Abdulpur,Arani,Dhaka-Rajshahi,12.0,0,3,2025-07-10,09:40,28.0
+Silkcity Express,Ishwardi Bypass,Dhaka Airport,Rajshahi-Dhaka,196.0,8,42,2025-12-13,08:40,91.2
+Silkcity Express,Joydebpur,Abdulpur,Dhaka-Rajshahi,190.0,8,41,2025-04-24,23:00,55.2
+Silkcity Express,Ishwardi Bypass,Rajshahi,Dhaka-Rajshahi,42.0,3,13,2025-02-28,13:30,18.0
+Dhumketu Express,Tangail,Abdulpur,Dhaka-Rajshahi,128.0,7,35,2025-10-26,22:50,54.2
+Banalata Express,Boral Bridge,Jamtail,Rajshahi-Dhaka,32.0,1,9,2025-03-05,06:00,12.2
+Padma Express,Dhaka,Boral Bridge,Dhaka-Rajshahi,178.0,7,37,2025-12-07,13:10,83.3
+Silkcity Express,Jamtail,Boral Bridge,Dhaka-Rajshahi,32.0,1,9,2025-12-03,10:30,37.3
+Padma Express,Dhaka Airport,Abdulpur,Dhaka-Rajshahi,206.0,9,46,2025-07-29,20:20,69.7
+Banalata Express,Boral Bridge,Tangail,Rajshahi-Dhaka,82.0,4,22,2025-08-15,11:40,37.3
+Padma Express,Chatmohar,Jamtail,Rajshahi-Dhaka,48.0,2,13,2025-06-21,10:15,23.3
+Madhumati Express,Dhaka,Ishwardi Bypass,Dhaka-Rajshahi,214.0,9,46,2025-12-01,14:30,97.1
+Dhumketu Express,Ullapara,Shaheed M. Mansur Ali,Rajshahi-Dhaka,28.0,1,9,2025-04-27,10:45,22.3
+Padma Express,Ullapara,Rajshahi,Dhaka-Rajshahi,94.0,6,26,2025-12-14,15:45,74.0
+Dhumketu Express,Joydebpur,Dhaka,Rajshahi-Dhaka,34.0,1,9,2025-10-22,14:30,29.5
+Dhumketu Express,Chatmohar,Ishwardi Bypass,Dhaka-Rajshahi,20.0,0,5,2025-06-06,07:30,18.3
+Banalata Express,Ullapara,Dhaka Airport,Rajshahi-Dhaka,144.0,5,29,2025-10-04,18:10,46.0
+Dhumketu Express,Dhaka,Abdulpur,Dhaka-Rajshahi,224.0,10,50,2025-05-20,14:20,74.3
+Banalata Express,Abdulpur,Chatmohar,Rajshahi-Dhaka,30.0,1,9,2025-01-29,12:50,46.3
+Silkcity Express,Boral Bridge,Ishwardi Bypass,Dhaka-Rajshahi,36.0,1,9,2025-01-03,12:50,32.6
+Dhumketu Express,Chatmohar,Ullapara,Rajshahi-Dhaka,32.0,1,8,2025-07-12,21:15,21.9
+Silkcity Express,Chatmohar,Dhaka,Rajshahi-Dhaka,194.0,8,41,2025-05-28,12:30,56.0
+Silkcity Express,Chatmohar,Bangabandhu Bridge East,Rajshahi-Dhaka,76.0,4,21,2025-04-03,10:40,38.2
+Dhumketu Express,Ullapara,Rajshahi,Dhaka-Rajshahi,94.0,6,26,2025-08-27,17:50,52.0
+Madhumati Express,Shaheed M. Mansur Ali,Chatmohar,Dhaka-Rajshahi,60.0,3,17,2025-06-28,22:50,21.6
+Madhumati Express,Joydebpur,Dhaka Airport,Rajshahi-Dhaka,16.0,0,5,2025-06-30,09:00,31.7
+Dhumketu Express,Sardah Road,Abdulpur,Rajshahi-Dhaka,22.0,1,6,2025-12-29,14:50,38.7
+Banalata Express,Tangail,Chatmohar,Dhaka-Rajshahi,98.0,5,26,2025-10-22,21:00,51.1
+Madhumati Express,Tangail,Ishwardi Bypass,Dhaka-Rajshahi,118.0,6,31,2025-09-06,06:30,37.8
+Padma Express,Shaheed M. Mansur Ali,Tangail,Rajshahi-Dhaka,38.0,1,9,2025-06-14,09:00,17.8
+Banalata Express,Shaheed M. Mansur Ali,Chatmohar,Dhaka-Rajshahi,60.0,3,17,2025-03-11,23:15,23.7
+Dhumketu Express,Shaheed M. Mansur Ali,Ishwardi Bypass,Dhaka-Rajshahi,80.0,4,22,2025-02-25,20:10,50.8
+Madhumati Express,Joydebpur,Rajshahi,Dhaka-Rajshahi,222.0,11,50,2025-05-30,09:40,76.3
+Madhumati Express,Shaheed M. Mansur Ali,Abdulpur,Dhaka-Rajshahi,90.0,5,26,2025-01-25,15:10,73.1
+Dhumketu Express,Chatmohar,Rajshahi,Dhaka-Rajshahi,62.0,4,18,2025-12-25,20:10,73.3
+Padma Express,Arani,Jamtail,Rajshahi-Dhaka,90.0,5,25,2025-01-08,23:10,57.4
+Banalata Express,Joydebpur,Jamtail,Dhaka-Rajshahi,112.0,3,19,2025-01-06,21:40,51.2
+Banalata Express,Arani,Bangabandhu Bridge East,Rajshahi-Dhaka,118.0,7,33,2025-12-17,18:50,83.8
+Dhumketu Express,Bangabandhu Bridge East,Ullapara,Dhaka-Rajshahi,44.0,2,13,2025-07-01,20:30,36.0
+Dhumketu Express,Arani,Chatmohar,Rajshahi-Dhaka,42.0,2,12,2025-03-19,21:00,22.7
+Madhumati Express,Bangabandhu Bridge East,Boral Bridge,Dhaka-Rajshahi,60.0,3,17,2025-12-20,05:50,39.8
+Silkcity Express,Sardah Road,Joydebpur,Rajshahi-Dhaka,212.0,10,47,2025-11-29,23:10,75.3
+Silkcity Express,Joydebpur,Dhaka,Rajshahi-Dhaka,34.0,1,9,2025-10-06,16:30,11.9
+Madhumati Express,Joydebpur,Boral Bridge,Dhaka-Rajshahi,144.0,5,28,2025-07-14,10:40,45.6
+Banalata Express,Bangabandhu Bridge East,Sardah Road,Dhaka-Rajshahi,128.0,8,36,2025-09-23,05:10,53.3
+Banalata Express,Rajshahi,Ishwardi Bypass,Rajshahi-Dhaka,42.0,3,13,2025-08-18,05:30,21.1
+Dhumketu Express,Bangabandhu Bridge East,Abdulpur,Dhaka-Rajshahi,106.0,6,30,2025-06-12,16:20,61.0
+Madhumati Express,Ishwardi Bypass,Shaheed M. Mansur Ali,Rajshahi-Dhaka,80.0,4,22,2025-10-28,22:30,28.6
+Madhumati Express,Joydebpur,Sardah Road,Dhaka-Rajshahi,212.0,10,47,2025-04-28,06:00,68.2
+Dhumketu Express,Sardah Road,Dhaka Airport,Rajshahi-Dhaka,228.0,11,52,2025-12-09,11:00,116.8
+Silkcity Express,Rajshahi,Dhaka,Rajshahi-Dhaka,256.0,13,59,2025-10-18,14:30,78.1
+Madhumati Express,Ishwardi Bypass,Ullapara,Rajshahi-Dhaka,52.0,2,13,2025-12-13,23:45,53.3
+Padma Express,Rajshahi,Joydebpur,Rajshahi-Dhaka,222.0,11,50,2025-09-11,17:30,77.4
+Banalata Express,Arani,Rajshahi,Dhaka-Rajshahi,20.0,1,6,2025-04-25,18:20,17.1
+Dhumketu Express,Ullapara,Sardah Road,Dhaka-Rajshahi,84.0,5,23,2025-11-22,23:50,38.7
+Dhumketu Express,Boral Bridge,Ishwardi Bypass,Dhaka-Rajshahi,36.0,1,9,2025-02-23,18:20,26.9
+Padma Express,Dhaka Airport,Ullapara,Dhaka-Rajshahi,144.0,5,29,2025-12-10,16:10,62.3
+Banalata Express,Tangail,Dhaka,Rajshahi-Dhaka,96.0,2,15,2025-07-10,19:15,29.1
+Banalata Express,Abdulpur,Ullapara,Rajshahi-Dhaka,62.0,3,17,2025-07-03,10:30,28.8
+Banalata Express,Tangail,Ullapara,Dhaka-Rajshahi,66.0,3,18,2025-10-05,10:30,26.0
+Padma Express,Chatmohar,Jamtail,Rajshahi-Dhaka,48.0,2,13,2025-06-11,19:15,24.6
+Banalata Express,Ishwardi Bypass,Abdulpur,Dhaka-Rajshahi,10.0,0,4,2025-01-08,16:15,35.9
+Padma Express,Shaheed M. Mansur Ali,Rajshahi,Dhaka-Rajshahi,122.0,8,35,2025-10-04,08:20,45.4
+Silkcity Express,Tangail,Joydebpur,Rajshahi-Dhaka,62.0,0,6,2025-04-04,22:45,13.4
+Silkcity Express,Dhaka,Ishwardi Bypass,Dhaka-Rajshahi,214.0,9,46,2025-04-15,10:40,85.6
+Banalata Express,Boral Bridge,Bangabandhu Bridge East,Rajshahi-Dhaka,60.0,3,17,2025-05-19,15:10,18.9
+Silkcity Express,Rajshahi,Dhaka,Rajshahi-Dhaka,256.0,13,59,2025-10-21,22:45,93.1
+Madhumati Express,Dhaka,Boral Bridge,Dhaka-Rajshahi,178.0,7,37,2025-10-30,12:10,51.4
+Padma Express,Bangabandhu Bridge East,Dhaka,Rajshahi-Dhaka,118.0,3,20,2025-02-25,21:40,35.1
+Madhumati Express,Shaheed M. Mansur Ali,Chatmohar,Dhaka-Rajshahi,60.0,3,17,2025-06-28,10:30,24.1
+Padma Express,Sardah Road,Chatmohar,Rajshahi-Dhaka,52.0,3,15,2025-11-25,17:15,26.9
+Padma Express,Boral Bridge,Chatmohar,Dhaka-Rajshahi,16.0,0,4,2025-01-17,18:45,34.6
+Silkcity Express,Chatmohar,Sardah Road,Dhaka-Rajshahi,52.0,3,15,2025-11-12,07:30,27.1
+Banalata Express,Tangail,Arani,Dhaka-Rajshahi,140.0,8,38,2025-11-27,22:15,58.2
+Madhumati Express,Jamtail,Dhaka Airport,Rajshahi-Dhaka,128.0,4,24,2025-05-15,15:50,30.6
+Silkcity Express,Jamtail,Rajshahi,Dhaka-Rajshahi,110.0,7,31,2025-08-21,21:45,53.5
+Dhumketu Express,Tangail,Bangabandhu Bridge East,Dhaka-Rajshahi,22.0,0,5,2025-03-07,07:45,19.2
+Silkcity Express,Rajshahi,Arani,Rajshahi-Dhaka,20.0,1,6,2025-12-30,19:00,30.7
+Banalata Express,Jamtail,Tangail,Rajshahi-Dhaka,50.0,2,13,2025-02-03,19:20,26.8
+Banalata Express,Jamtail,Abdulpur,Dhaka-Rajshahi,78.0,4,22,2025-02-17,13:20,36.7
+Silkcity Express,Dhaka Airport,Ishwardi Bypass,Dhaka-Rajshahi,196.0,8,42,2025-10-02,16:45,67.8
+Padma Express,Dhaka Airport,Boral Bridge,Dhaka-Rajshahi,160.0,6,33,2025-04-20,17:20,51.7
+Madhumati Express,Abdulpur,Tangail,Rajshahi-Dhaka,128.0,7,35,2025-07-18,12:50,52.7
+Dhumketu Express,Boral Bridge,Dhaka,Rajshahi-Dhaka,178.0,7,37,2025-09-22,23:40,58.4
+Dhumketu Express,Chatmohar,Ishwardi Bypass,Dhaka-Rajshahi,20.0,0,5,2025-08-12,17:45,14.1
+Padma Express,Chatmohar,Dhaka,Rajshahi-Dhaka,194.0,8,41,2025-11-12,18:10,67.7
+Banalata Express,Dhaka,Jamtail,Dhaka-Rajshahi,146.0,5,28,2025-09-07,14:10,36.1
+Silkcity Express,Tangail,Joydebpur,Rajshahi-Dhaka,62.0,0,6,2025-09-22,13:15,10.7
+Silkcity Express,Dhaka,Ullapara,Dhaka-Rajshahi,162.0,6,33,2025-05-06,09:10,50.8
+Dhumketu Express,Dhaka,Shaheed M. Mansur Ali,Dhaka-Rajshahi,134.0,4,24,2025-09-14,17:50,43.0
+Madhumati Express,Dhaka Airport,Abdulpur,Dhaka-Rajshahi,206.0,9,46,2025-07-25,17:50,64.7
+Dhumketu Express,Arani,Boral Bridge,Rajshahi-Dhaka,58.0,3,16,2025-04-21,06:50,34.1
+Padma Express,Arani,Abdulpur,Rajshahi-Dhaka,12.0,0,3,2025-04-23,20:50,10.6
+Banalata Express,Chatmohar,Ishwardi Bypass,Dhaka-Rajshahi,20.0,0,5,2025-10-16,22:45,14.4
+Padma Express,Ishwardi Bypass,Dhaka Airport,Rajshahi-Dhaka,196.0,8,42,2025-06-05,22:00,60.4
+Dhumketu Express,Ishwardi Bypass,Sardah Road,Dhaka-Rajshahi,32.0,2,10,2025-03-15,12:10,22.3
+Silkcity Express,Sardah Road,Joydebpur,Rajshahi-Dhaka,212.0,10,47,2025-01-05,12:20,106.7
+Dhumketu Express,Shaheed M. Mansur Ali,Ishwardi Bypass,Dhaka-Rajshahi,80.0,4,22,2025-04-28,22:45,40.9
+Banalata Express,Sardah Road,Joydebpur,Rajshahi-Dhaka,212.0,10,47,2025-06-07,10:00,73.0
+Dhumketu Express,Ullapara,Bangabandhu Bridge East,Rajshahi-Dhaka,44.0,2,13,2025-02-19,14:30,26.9
+Silkcity Express,Tangail,Chatmohar,Dhaka-Rajshahi,98.0,5,26,2025-10-02,17:50,36.4
+Madhumati Express,Joydebpur,Jamtail,Dhaka-Rajshahi,112.0,3,19,2025-04-07,11:15,23.3
+Padma Express,Tangail,Ishwardi Bypass,Dhaka-Rajshahi,118.0,6,31,2025-12-17,06:45,70.4
+Silkcity Express,Tangail,Ullapara,Dhaka-Rajshahi,66.0,3,18,2025-01-01,05:20,37.9
+Dhumketu Express,Joydebpur,Arani,Dhaka-Rajshahi,202.0,9,44,2025-10-02,10:45,77.2
+Padma Express,Jamtail,Dhaka Airport,Rajshahi-Dhaka,128.0,4,24,2025-02-15,17:20,44.8
+Banalata Express,Dhaka Airport,Rajshahi,Dhaka-Rajshahi,238.0,12,55,2025-06-14,07:15,91.4
+Dhumketu Express,Dhaka Airport,Joydebpur,Dhaka-Rajshahi,16.0,0,5,2025-07-31,06:20,12.2
+Silkcity Express,Ishwardi Bypass,Arani,Dhaka-Rajshahi,22.0,1,7,2025-09-08,07:20,12.9
+Silkcity Express,Dhaka,Chatmohar,Dhaka-Rajshahi,194.0,8,41,2025-02-21,05:00,56.5
+Dhumketu Express,Arani,Ishwardi Bypass,Rajshahi-Dhaka,22.0,1,7,2025-12-09,05:15,52.4
+Dhumketu Express,Bangabandhu Bridge East,Dhaka,Rajshahi-Dhaka,118.0,3,20,2025-06-15,13:45,40.0
+Dhumketu Express,Tangail,Jamtail,Dhaka-Rajshahi,50.0,2,13,2025-10-18,21:20,29.1
+Silkcity Express,Ullapara,Joydebpur,Rajshahi-Dhaka,128.0,4,24,2025-07-11,21:45,48.6
+Dhumketu Express,Sardah Road,Bangabandhu Bridge East,Rajshahi-Dhaka,128.0,8,36,2025-04-05,07:45,59.0
+Silkcity Express,Joydebpur,Jamtail,Dhaka-Rajshahi,112.0,3,19,2025-05-07,13:45,29.6
+Padma Express,Arani,Jamtail,Rajshahi-Dhaka,90.0,5,25,2025-01-24,08:45,62.7
+Silkcity Express,Jamtail,Shaheed M. Mansur Ali,Rajshahi-Dhaka,12.0,0,4,2025-07-18,19:15,19.0
+Dhumketu Express,Bangabandhu Bridge East,Ishwardi Bypass,Dhaka-Rajshahi,96.0,5,26,2025-04-02,09:00,47.3
+Dhumketu Express,Sardah Road,Shaheed M. Mansur Ali,Rajshahi-Dhaka,112.0,7,32,2025-05-06,17:10,71.7
+Dhumketu Express,Joydebpur,Chatmohar,Dhaka-Rajshahi,160.0,6,32,2025-05-07,07:15,60.1
+Dhumketu Express,Abdulpur,Jamtail,Rajshahi-Dhaka,78.0,4,22,2025-04-15,15:00,32.0
+Padma Express,Boral Bridge,Shaheed M. Mansur Ali,Rajshahi-Dhaka,44.0,2,13,2025-12-02,07:50,41.5
+Banalata Express,Sardah Road,Abdulpur,Rajshahi-Dhaka,22.0,1,6,2025-07-18,14:20,11.5
+Madhumati Express,Sardah Road,Bangabandhu Bridge East,Rajshahi-Dhaka,128.0,8,36,2025-11-11,14:20,48.7
+Madhumati Express,Chatmohar,Bangabandhu Bridge East,Rajshahi-Dhaka,76.0,4,21,2025-08-29,06:30,28.0
+Banalata Express,Tangail,Chatmohar,Dhaka-Rajshahi,98.0,5,26,2025-08-25,05:00,31.7
+Padma Express,Rajshahi,Jamtail,Rajshahi-Dhaka,110.0,7,31,2025-01-30,19:15,75.4
+Madhumati Express,Arani,Tangail,Rajshahi-Dhaka,140.0,8,38,2025-05-26,23:50,46.7
+Madhumati Express,Ishwardi Bypass,Dhaka Airport,Rajshahi-Dhaka,196.0,8,42,2025-06-29,20:00,64.2
+Padma Express,Tangail,Bangabandhu Bridge East,Dhaka-Rajshahi,22.0,0,5,2025-12-31,08:20,46.4
+Padma Express,Tangail,Joydebpur,Rajshahi-Dhaka,62.0,0,6,2025-01-17,11:20,45.9
+Dhumketu Express,Jamtail,Boral Bridge,Dhaka-Rajshahi,32.0,1,9,2025-05-29,16:10,36.8
+Padma Express,Shaheed M. Mansur Ali,Rajshahi,Dhaka-Rajshahi,122.0,8,35,2025-06-06,05:00,46.5
+Madhumati Express,Ullapara,Sardah Road,Dhaka-Rajshahi,84.0,5,23,2025-05-11,18:20,40.6
+Silkcity Express,Jamtail,Sardah Road,Dhaka-Rajshahi,100.0,6,28,2025-05-27,20:10,44.9
+Dhumketu Express,Arani,Joydebpur,Rajshahi-Dhaka,202.0,9,44,2025-02-06,10:00,83.8
+Dhumketu Express,Chatmohar,Arani,Dhaka-Rajshahi,42.0,2,12,2025-01-27,12:00,35.8
+Padma Express,Chatmohar,Shaheed M. Mansur Ali,Rajshahi-Dhaka,60.0,3,17,2025-09-10,13:15,25.9
+Silkcity Express,Chatmohar,Dhaka Airport,Rajshahi-Dhaka,176.0,7,37,2025-02-19,19:45,51.9
+Banalata Express,Bangabandhu Bridge East,Abdulpur,Dhaka-Rajshahi,106.0,6,30,2025-11-12,06:10,42.3
+Madhumati Express,Boral Bridge,Dhaka,Rajshahi-Dhaka,178.0,7,37,2025-04-12,20:30,56.4
+Madhumati Express,Ishwardi Bypass,Arani,Dhaka-Rajshahi,22.0,1,7,2025-11-29,07:30,18.3
+Silkcity Express,Chatmohar,Arani,Dhaka-Rajshahi,42.0,2,12,2025-06-08,15:10,25.6
+Dhumketu Express,Ullapara,Bangabandhu Bridge East,Rajshahi-Dhaka,44.0,2,13,2025-10-17,09:30,37.5
+Dhumketu Express,Boral Bridge,Joydebpur,Rajshahi-Dhaka,144.0,5,28,2025-08-06,19:30,45.8
+Banalata Express,Arani,Chatmohar,Rajshahi-Dhaka,42.0,2,12,2025-08-22,23:15,22.3
+Silkcity Express,Ullapara,Bangabandhu Bridge East,Rajshahi-Dhaka,44.0,2,13,2025-09-10,08:20,23.1
+Dhumketu Express,Arani,Ishwardi Bypass,Rajshahi-Dhaka,22.0,1,7,2025-09-17,14:40,15.9
+Silkcity Express,Dhaka Airport,Ishwardi Bypass,Dhaka-Rajshahi,196.0,8,42,2025-07-28,11:50,57.2
+Padma Express,Abdulpur,Tangail,Rajshahi-Dhaka,128.0,7,35,2025-03-21,13:00,45.1
+Silkcity Express,Arani,Dhaka,Rajshahi-Dhaka,236.0,11,53,2025-10-01,07:40,85.1
+Madhumati Express,Chatmohar,Shaheed M. Mansur Ali,Rajshahi-Dhaka,60.0,3,17,2025-09-23,10:30,25.6
+Madhumati Express,Abdulpur,Tangail,Rajshahi-Dhaka,128.0,7,35,2025-06-27,11:40,47.0
+Madhumati Express,Boral Bridge,Chatmohar,Dhaka-Rajshahi,16.0,0,4,2025-04-09,09:20,5.2
+Dhumketu Express,Arani,Ishwardi Bypass,Rajshahi-Dhaka,22.0,1,7,2025-08-19,15:10,23.3
+Silkcity Express,Boral Bridge,Chatmohar,Dhaka-Rajshahi,16.0,0,4,2025-12-07,15:30,43.3
+Madhumati Express,Chatmohar,Ishwardi Bypass,Dhaka-Rajshahi,20.0,0,5,2025-03-25,10:40,10.3
+Dhumketu Express,Rajshahi,Tangail,Rajshahi-Dhaka,160.0,10,44,2025-06-07,21:30,73.4
+Silkcity Express,Tangail,Joydebpur,Rajshahi-Dhaka,62.0,0,6,2025-02-28,06:20,8.0
+Silkcity Express,Rajshahi,Dhaka,Rajshahi-Dhaka,256.0,13,59,2025-01-08,11:30,114.2
+Banalata Express,Joydebpur,Bangabandhu Bridge East,Dhaka-Rajshahi,84.0,1,11,2025-11-15,22:30,20.3
+Padma Express,Joydebpur,Abdulpur,Dhaka-Rajshahi,190.0,8,41,2025-04-21,22:00,56.7
+Madhumati Express,Joydebpur,Abdulpur,Dhaka-Rajshahi,190.0,8,41,2025-04-23,08:15,58.1
+Silkcity Express,Tangail,Arani,Dhaka-Rajshahi,140.0,8,38,2025-06-15,05:15,51.9
+Madhumati Express,Boral Bridge,Chatmohar,Dhaka-Rajshahi,16.0,0,4,2025-03-23,22:10,7.9
+Padma Express,Shaheed M. Mansur Ali,Boral Bridge,Dhaka-Rajshahi,44.0,2,13,2025-07-09,17:15,24.1
+Dhumketu Express,Chatmohar,Jamtail,Rajshahi-Dhaka,48.0,2,13,2025-10-10,18:40,38.6
+Silkcity Express,Tangail,Chatmohar,Dhaka-Rajshahi,98.0,5,26,2025-01-29,08:50,58.1
+Dhumketu Express,Ullapara,Ishwardi Bypass,Dhaka-Rajshahi,52.0,2,13,2025-08-08,23:20,20.1
+Padma Express,Arani,Ullapara,Rajshahi-Dhaka,74.0,4,20,2025-04-28,17:15,37.2
+Dhumketu Express,Ishwardi Bypass,Boral Bridge,Rajshahi-Dhaka,36.0,1,9,2025-01-10,07:00,50.1
+Silkcity Express,Tangail,Boral Bridge,Dhaka-Rajshahi,82.0,4,22,2025-05-15,22:45,37.9
+Banalata Express,Tangail,Dhaka Airport,Rajshahi-Dhaka,78.0,1,11,2025-02-25,08:15,17.9
+Banalata Express,Boral Bridge,Sardah Road,Dhaka-Rajshahi,68.0,4,19,2025-10-23,20:50,41.7
+Banalata Express,Jamtail,Arani,Dhaka-Rajshahi,90.0,5,25,2025-07-23,19:00,36.9
+Banalata Express,Ullapara,Ishwardi Bypass,Dhaka-Rajshahi,52.0,2,13,2025-12-24,16:30,35.9
+Banalata Express,Joydebpur,Jamtail,Dhaka-Rajshahi,112.0,3,19,2025-12-03,10:30,62.1
+Silkcity Express,Shaheed M. Mansur Ali,Ullapara,Dhaka-Rajshahi,28.0,1,9,2025-05-31,11:10,7.6
+Padma Express,Tangail,Boral Bridge,Dhaka-Rajshahi,82.0,4,22,2025-06-28,14:10,30.8
+Madhumati Express,Joydebpur,Jamtail,Dhaka-Rajshahi,112.0,3,19,2025-06-08,12:15,34.0
+Banalata Express,Ullapara,Abdulpur,Dhaka-Rajshahi,62.0,3,17,2025-06-01,19:50,30.3
+Banalata Express,Arani,Ishwardi Bypass,Rajshahi-Dhaka,22.0,1,7,2025-06-14,11:00,8.5
+Madhumati Express,Arani,Chatmohar,Rajshahi-Dhaka,42.0,2,12,2025-10-30,23:45,22.7
+Dhumketu Express,Dhaka,Sardah Road,Dhaka-Rajshahi,246.0,12,56,2025-09-29,20:10,87.3
+Padma Express,Boral Bridge,Ullapara,Rajshahi-Dhaka,16.0,0,4,2025-11-02,11:10,6.3
+Silkcity Express,Dhaka Airport,Sardah Road,Dhaka-Rajshahi,228.0,11,52,2025-01-10,22:10,84.8
+Dhumketu Express,Chatmohar,Rajshahi,Dhaka-Rajshahi,62.0,4,18,2025-04-22,07:20,37.8
+Padma Express,Chatmohar,Dhaka,Rajshahi-Dhaka,194.0,8,41,2025-02-15,09:45,71.0
+Madhumati Express,Sardah Road,Joydebpur,Rajshahi-Dhaka,212.0,10,47,2025-03-22,11:20,68.2
+Padma Express,Tangail,Dhaka,Rajshahi-Dhaka,96.0,2,15,2025-11-09,09:15,39.7
+Madhumati Express,Ullapara,Bangabandhu Bridge East,Rajshahi-Dhaka,44.0,2,13,2025-12-06,09:15,57.1
+Padma Express,Abdulpur,Arani,Dhaka-Rajshahi,12.0,0,3,2025-01-19,17:10,30.3
+Banalata Express,Dhaka,Bangabandhu Bridge East,Dhaka-Rajshahi,118.0,3,20,2025-04-29,15:30,31.0
+Madhumati Express,Sardah Road,Ullapara,Rajshahi-Dhaka,84.0,5,23,2025-07-02,07:45,32.1
+Padma Express,Shaheed M. Mansur Ali,Ullapara,Dhaka-Rajshahi,28.0,1,9,2025-09-30,09:00,14.9
+Madhumati Express,Boral Bridge,Ishwardi Bypass,Dhaka-Rajshahi,36.0,1,9,2025-12-11,05:40,26.8
+Banalata Express,Dhaka,Ullapara,Dhaka-Rajshahi,162.0,6,33,2025-07-12,13:40,46.9
+Silkcity Express,Shaheed M. Mansur Ali,Chatmohar,Dhaka-Rajshahi,60.0,3,17,2025-02-15,21:15,28.9
+Banalata Express,Bangabandhu Bridge East,Boral Bridge,Dhaka-Rajshahi,60.0,3,17,2025-08-11,08:40,26.0
+Banalata Express,Arani,Dhaka Airport,Rajshahi-Dhaka,218.0,10,49,2025-09-03,13:15,77.5
+Silkcity Express,Sardah Road,Tangail,Rajshahi-Dhaka,150.0,9,41,2025-03-04,20:10,67.2
+Dhumketu Express,Rajshahi,Dhaka,Rajshahi-Dhaka,256.0,13,59,2025-05-02,22:10,84.5
+Banalata Express,Tangail,Arani,Dhaka-Rajshahi,140.0,8,38,2025-12-18,19:50,81.9
+Dhumketu Express,Shaheed M. Mansur Ali,Dhaka,Rajshahi-Dhaka,134.0,4,24,2025-01-26,07:20,56.0
+Banalata Express,Jamtail,Ullapara,Dhaka-Rajshahi,16.0,0,5,2025-06-11,22:10,2.8
+Banalata Express,Tangail,Rajshahi,Dhaka-Rajshahi,160.0,10,44,2025-01-07,22:10,90.9
+Padma Express,Joydebpur,Ishwardi Bypass,Dhaka-Rajshahi,180.0,7,37,2025-02-09,18:20,54.7
+Madhumati Express,Dhaka Airport,Bangabandhu Bridge East,Dhaka-Rajshahi,100.0,2,16,2025-11-26,09:50,30.3
+Padma Express,Shaheed M. Mansur Ali,Tangail,Rajshahi-Dhaka,38.0,1,9,2025-02-07,18:45,20.8
+Silkcity Express,Tangail,Dhaka,Rajshahi-Dhaka,96.0,2,15,2025-06-12,19:30,28.0
+Madhumati Express,Abdulpur,Jamtail,Rajshahi-Dhaka,78.0,4,22,2025-03-12,23:40,30.6
+Madhumati Express,Rajshahi,Arani,Rajshahi-Dhaka,20.0,1,6,2025-04-04,05:40,14.2
+Silkcity Express,Ullapara,Dhaka Airport,Rajshahi-Dhaka,144.0,5,29,2025-12-16,17:50,101.1
+Madhumati Express,Ishwardi Bypass,Sardah Road,Dhaka-Rajshahi,32.0,2,10,2025-12-06,18:40,68.4
+Banalata Express,Rajshahi,Sardah Road,Rajshahi-Dhaka,10.0,0,3,2025-05-19,23:10,3.6
+Dhumketu Express,Arani,Ullapara,Rajshahi-Dhaka,74.0,4,20,2025-07-03,16:40,49.4
+Silkcity Express,Shaheed M. Mansur Ali,Ishwardi Bypass,Dhaka-Rajshahi,80.0,4,22,2025-10-06,23:30,30.4
+Madhumati Express,Dhaka Airport,Abdulpur,Dhaka-Rajshahi,206.0,9,46,2025-01-27,16:45,78.1
+Dhumketu Express,Dhaka,Rajshahi,Dhaka-Rajshahi,256.0,13,59,2025-04-18,23:10,88.5
+Madhumati Express,Rajshahi,Tangail,Rajshahi-Dhaka,160.0,10,44,2025-04-15,17:40,69.9
+Silkcity Express,Sardah Road,Dhaka Airport,Rajshahi-Dhaka,228.0,11,52,2025-05-29,19:15,76.0
+Madhumati Express,Shaheed M. Mansur Ali,Arani,Dhaka-Rajshahi,102.0,6,29,2025-05-07,07:30,43.9
+Banalata Express,Jamtail,Ishwardi Bypass,Dhaka-Rajshahi,68.0,3,18,2025-05-06,16:45,27.7
+Padma Express,Jamtail,Joydebpur,Rajshahi-Dhaka,112.0,3,19,2025-04-13,19:15,34.2
+Dhumketu Express,Tangail,Bangabandhu Bridge East,Dhaka-Rajshahi,22.0,0,5,2025-05-04,18:00,19.6
+Madhumati Express,Shaheed M. Mansur Ali,Bangabandhu Bridge East,Rajshahi-Dhaka,16.0,0,4,2025-09-12,18:45,21.2
+Dhumketu Express,Sardah Road,Jamtail,Rajshahi-Dhaka,100.0,6,28,2025-10-02,15:40,45.4
+Silkcity Express,Arani,Chatmohar,Rajshahi-Dhaka,42.0,2,12,2025-04-30,12:40,16.9
+Silkcity Express,Dhaka,Dhaka Airport,Dhaka-Rajshahi,18.0,0,4,2025-02-21,20:50,22.7
+Silkcity Express,Shaheed M. Mansur Ali,Rajshahi,Dhaka-Rajshahi,122.0,8,35,2025-01-16,20:00,92.5
+Silkcity Express,Rajshahi,Boral Bridge,Rajshahi-Dhaka,78.0,5,22,2025-08-26,14:40,39.6
+Banalata Express,Tangail,Boral Bridge,Dhaka-Rajshahi,82.0,4,22,2025-03-15,09:45,34.2
+Dhumketu Express,Rajshahi,Tangail,Rajshahi-Dhaka,160.0,10,44,2025-10-12,17:00,71.5
+Silkcity Express,Sardah Road,Tangail,Rajshahi-Dhaka,150.0,9,41,2025-06-09,12:45,57.8
+Madhumati Express,Jamtail,Boral Bridge,Dhaka-Rajshahi,32.0,1,9,2025-04-24,10:15,21.6
+Padma Express,Tangail,Chatmohar,Dhaka-Rajshahi,98.0,5,26,2025-08-17,12:40,41.9
+Banalata Express,Shaheed M. Mansur Ali,Ullapara,Dhaka-Rajshahi,28.0,1,9,2025-03-01,19:10,23.6
+Banalata Express,Rajshahi,Ishwardi Bypass,Rajshahi-Dhaka,42.0,3,13,2025-08-05,08:40,24.5
+Dhumketu Express,Rajshahi,Dhaka Airport,Rajshahi-Dhaka,238.0,12,55,2025-02-23,05:15,85.6
+Dhumketu Express,Dhaka,Ishwardi Bypass,Dhaka-Rajshahi,214.0,9,46,2025-12-03,22:10,107.4
+Dhumketu Express,Chatmohar,Joydebpur,Rajshahi-Dhaka,160.0,6,32,2025-05-11,05:20,53.4
+Silkcity Express,Tangail,Ishwardi Bypass,Dhaka-Rajshahi,118.0,6,31,2025-07-04,20:20,45.4
+Silkcity Express,Arani,Shaheed M. Mansur Ali,Rajshahi-Dhaka,102.0,6,29,2025-10-26,05:40,45.8
+Silkcity Express,Jamtail,Abdulpur,Dhaka-Rajshahi,78.0,4,22,2025-09-26,15:40,31.6
+Padma Express,Ullapara,Abdulpur,Dhaka-Rajshahi,62.0,3,17,2025-03-05,23:50,31.2
+Banalata Express,Jamtail,Chatmohar,Dhaka-Rajshahi,48.0,2,13,2025-02-18,06:40,20.0
+Dhumketu Express,Abdulpur,Ishwardi Bypass,Rajshahi-Dhaka,10.0,0,4,2025-01-21,11:45,30.5
+Silkcity Express,Chatmohar,Boral Bridge,Rajshahi-Dhaka,16.0,0,4,2025-08-09,22:45,9.9
+Silkcity Express,Tangail,Arani,Dhaka-Rajshahi,140.0,8,38,2025-06-14,14:30,60.2
+Silkcity Express,Rajshahi,Bangabandhu Bridge East,Rajshahi-Dhaka,138.0,9,39,2025-01-12,21:15,83.0
+Madhumati Express,Boral Bridge,Abdulpur,Dhaka-Rajshahi,46.0,2,13,2025-04-25,22:40,15.8
+Padma Express,Shaheed M. Mansur Ali,Arani,Dhaka-Rajshahi,102.0,6,29,2025-12-01,23:15,53.5
+Silkcity Express,Boral Bridge,Ullapara,Rajshahi-Dhaka,16.0,0,4,2025-02-11,13:40,23.4
+Banalata Express,Ullapara,Joydebpur,Rajshahi-Dhaka,128.0,4,24,2025-11-15,19:10,36.0
+Padma Express,Dhaka Airport,Ullapara,Dhaka-Rajshahi,144.0,5,29,2025-04-30,11:00,48.7
+Padma Express,Jamtail,Joydebpur,Rajshahi-Dhaka,112.0,3,19,2025-08-14,15:40,26.7
+Padma Express,Ishwardi Bypass,Jamtail,Rajshahi-Dhaka,68.0,3,18,2025-04-13,21:50,31.8
+Dhumketu Express,Bangabandhu Bridge East,Ullapara,Dhaka-Rajshahi,44.0,2,13,2025-10-25,14:45,32.0
+Silkcity Express,Bangabandhu Bridge East,Jamtail,Dhaka-Rajshahi,28.0,1,8,2025-08-10,14:15,6.6
+Dhumketu Express,Ullapara,Dhaka,Rajshahi-Dhaka,162.0,6,33,2025-06-08,16:00,59.7
+Padma Express,Chatmohar,Rajshahi,Dhaka-Rajshahi,62.0,4,18,2025-09-02,07:20,28.6
+Silkcity Express,Chatmohar,Bangabandhu Bridge East,Rajshahi-Dhaka,76.0,4,21,2025-03-25,17:15,31.8
+Madhumati Express,Ishwardi Bypass,Bangabandhu Bridge East,Rajshahi-Dhaka,96.0,5,26,2025-02-24,09:50,35.3
+Silkcity Express,Joydebpur,Sardah Road,Dhaka-Rajshahi,212.0,10,47,2025-10-03,09:30,72.1
+Dhumketu Express,Sardah Road,Ullapara,Rajshahi-Dhaka,84.0,5,23,2025-02-24,20:00,41.0
+Madhumati Express,Dhaka,Bangabandhu Bridge East,Dhaka-Rajshahi,118.0,3,20,2025-02-09,23:30,33.0
+Dhumketu Express,Jamtail,Ishwardi Bypass,Dhaka-Rajshahi,68.0,3,18,2025-05-21,16:15,52.1
+Padma Express,Sardah Road,Tangail,Rajshahi-Dhaka,150.0,9,41,2025-01-26,10:30,93.0
+Padma Express,Tangail,Boral Bridge,Dhaka-Rajshahi,82.0,4,22,2025-01-04,22:30,69.1
+Banalata Express,Ullapara,Boral Bridge,Dhaka-Rajshahi,16.0,0,4,2025-12-25,15:20,53.3
+Banalata Express,Boral Bridge,Jamtail,Rajshahi-Dhaka,32.0,1,9,2025-01-22,14:30,55.2
+Padma Express,Abdulpur,Chatmohar,Rajshahi-Dhaka,30.0,1,9,2025-12-04,17:20,40.9
+Dhumketu Express,Sardah Road,Chatmohar,Rajshahi-Dhaka,52.0,3,15,2025-01-26,17:20,55.7
+Madhumati Express,Dhaka,Sardah Road,Dhaka-Rajshahi,246.0,12,56,2025-05-05,18:30,82.3
+Dhumketu Express,Tangail,Jamtail,Dhaka-Rajshahi,50.0,2,13,2025-03-07,23:20,19.9
+Padma Express,Ullapara,Chatmohar,Dhaka-Rajshahi,32.0,1,8,2025-02-09,18:20,17.5
+Banalata Express,Dhaka Airport,Abdulpur,Dhaka-Rajshahi,206.0,9,46,2025-10-14,05:20,90.9
+Dhumketu Express,Arani,Boral Bridge,Rajshahi-Dhaka,58.0,3,16,2025-12-28,13:15,56.2
+Banalata Express,Shaheed M. Mansur Ali,Joydebpur,Rajshahi-Dhaka,100.0,2,15,2025-04-16,23:10,34.2
+Banalata Express,Dhaka Airport,Abdulpur,Dhaka-Rajshahi,206.0,9,46,2025-09-28,12:30,64.1
+Banalata Express,Dhaka,Tangail,Dhaka-Rajshahi,96.0,2,15,2025-09-12,23:15,33.7
+Dhumketu Express,Abdulpur,Rajshahi,Dhaka-Rajshahi,32.0,2,9,2025-08-01,21:40,44.3
+Silkcity Express,Boral Bridge,Sardah Road,Dhaka-Rajshahi,68.0,4,19,2025-03-02,23:30,38.1
+Madhumati Express,Ullapara,Arani,Dhaka-Rajshahi,74.0,4,20,2025-11-12,08:40,31.3
+Padma Express,Ishwardi Bypass,Dhaka Airport,Rajshahi-Dhaka,196.0,8,42,2025-03-13,23:45,60.7
+Banalata Express,Dhaka Airport,Tangail,Dhaka-Rajshahi,78.0,1,11,2025-07-18,21:10,28.0
+Dhumketu Express,Boral Bridge,Sardah Road,Dhaka-Rajshahi,68.0,4,19,2025-11-08,16:00,39.6
+Madhumati Express,Dhaka,Rajshahi,Dhaka-Rajshahi,256.0,13,59,2025-08-31,15:00,79.1
+Padma Express,Ishwardi Bypass,Dhaka,Rajshahi-Dhaka,214.0,9,46,2025-08-13,15:45,67.6
+Madhumati Express,Rajshahi,Chatmohar,Rajshahi-Dhaka,62.0,4,18,2025-05-27,08:30,29.2
+Madhumati Express,Dhaka,Bangabandhu Bridge East,Dhaka-Rajshahi,118.0,3,20,2025-01-26,17:50,74.8
+Madhumati Express,Bangabandhu Bridge East,Jamtail,Dhaka-Rajshahi,28.0,1,8,2025-04-24,10:10,16.3
+Silkcity Express,Ishwardi Bypass,Sardah Road,Dhaka-Rajshahi,32.0,2,10,2025-02-26,14:50,17.6
+Banalata Express,Joydebpur,Arani,Dhaka-Rajshahi,202.0,9,44,2025-03-28,18:00,68.1
+Dhumketu Express,Shaheed M. Mansur Ali,Ishwardi Bypass,Dhaka-Rajshahi,80.0,4,22,2025-01-25,05:10,77.8
+Silkcity Express,Abdulpur,Dhaka,Rajshahi-Dhaka,224.0,10,50,2025-04-17,19:15,78.7
+Dhumketu Express,Tangail,Joydebpur,Rajshahi-Dhaka,62.0,0,6,2025-06-30,13:10,17.6
+Silkcity Express,Arani,Shaheed M. Mansur Ali,Rajshahi-Dhaka,102.0,6,29,2025-05-06,22:45,43.2
+Padma Express,Abdulpur,Chatmohar,Rajshahi-Dhaka,30.0,1,9,2025-05-09,20:40,28.9
+Madhumati Express,Tangail,Rajshahi,Dhaka-Rajshahi,160.0,10,44,2025-04-28,09:15,65.7
+Banalata Express,Shaheed M. Mansur Ali,Ishwardi Bypass,Dhaka-Rajshahi,80.0,4,22,2025-02-01,12:50,29.0
+Padma Express,Tangail,Dhaka Airport,Rajshahi-Dhaka,78.0,1,11,2025-10-24,21:50,24.9
+Madhumati Express,Arani,Ishwardi Bypass,Rajshahi-Dhaka,22.0,1,7,2025-09-10,11:10,10.5
+Banalata Express,Boral Bridge,Chatmohar,Dhaka-Rajshahi,16.0,0,4,2025-08-10,22:30,13.6
+Dhumketu Express,Abdulpur,Chatmohar,Rajshahi-Dhaka,30.0,1,9,2025-10-05,18:30,23.7
+Madhumati Express,Chatmohar,Abdulpur,Dhaka-Rajshahi,30.0,1,9,2025-05-15,06:15,16.2
+Dhumketu Express,Chatmohar,Ishwardi Bypass,Dhaka-Rajshahi,20.0,0,5,2025-09-19,14:30,17.0
+Padma Express,Shaheed M. Mansur Ali,Joydebpur,Rajshahi-Dhaka,100.0,2,15,2025-04-25,12:30,33.2
+Dhumketu Express,Joydebpur,Dhaka Airport,Rajshahi-Dhaka,16.0,0,5,2025-05-14,14:10,31.9
+Silkcity Express,Ullapara,Rajshahi,Dhaka-Rajshahi,94.0,6,26,2025-05-23,17:50,46.1
+Silkcity Express,Rajshahi,Boral Bridge,Rajshahi-Dhaka,78.0,5,22,2025-02-05,22:45,38.6
+Banalata Express,Bangabandhu Bridge East,Joydebpur,Rajshahi-Dhaka,84.0,1,11,2025-12-09,11:30,44.3
+Silkcity Express,Chatmohar,Rajshahi,Dhaka-Rajshahi,62.0,4,18,2025-03-22,18:00,36.2
+Madhumati Express,Dhaka Airport,Arani,Dhaka-Rajshahi,218.0,10,49,2025-12-17,09:20,111.2
+Banalata Express,Jamtail,Boral Bridge,Dhaka-Rajshahi,32.0,1,9,2025-04-03,13:30,10.9
+Dhumketu Express,Ishwardi Bypass,Rajshahi,Dhaka-Rajshahi,42.0,3,13,2025-07-31,11:15,29.0
+Madhumati Express,Tangail,Joydebpur,Rajshahi-Dhaka,62.0,0,6,2025-08-21,15:15,12.0
+Banalata Express,Dhaka Airport,Joydebpur,Dhaka-Rajshahi,16.0,0,5,2025-07-19,16:20,22.3
+Banalata Express,Bangabandhu Bridge East,Joydebpur,Rajshahi-Dhaka,84.0,1,11,2025-03-23,14:45,18.6
+Silkcity Express,Shaheed M. Mansur Ali,Dhaka,Rajshahi-Dhaka,134.0,4,24,2025-06-24,08:40,40.6
+Madhumati Express,Boral Bridge,Abdulpur,Dhaka-Rajshahi,46.0,2,13,2025-07-08,15:45,17.0
+Silkcity Express,Dhaka Airport,Joydebpur,Dhaka-Rajshahi,16.0,0,5,2025-06-13,15:50,12.6
+Banalata Express,Chatmohar,Joydebpur,Rajshahi-Dhaka,160.0,6,32,2025-10-19,20:20,51.8
+Banalata Express,Rajshahi,Boral Bridge,Rajshahi-Dhaka,78.0,5,22,2025-10-07,07:40,35.5
+Madhumati Express,Ullapara,Bangabandhu Bridge East,Rajshahi-Dhaka,44.0,2,13,2025-04-07,15:30,18.0
+Dhumketu Express,Tangail,Arani,Dhaka-Rajshahi,140.0,8,38,2025-07-14,13:40,64.0
+Banalata Express,Boral Bridge,Bangabandhu Bridge East,Rajshahi-Dhaka,60.0,3,17,2025-03-03,14:45,26.1
+Silkcity Express,Dhaka,Dhaka Airport,Dhaka-Rajshahi,18.0,0,4,2025-08-22,09:45,10.0
+Silkcity Express,Boral Bridge,Tangail,Rajshahi-Dhaka,82.0,4,22,2025-03-29,15:20,40.8
+Silkcity Express,Chatmohar,Rajshahi,Dhaka-Rajshahi,62.0,4,18,2025-10-19,07:20,28.3
+Madhumati Express,Joydebpur,Dhaka,Rajshahi-Dhaka,34.0,1,9,2025-09-01,15:15,15.8
+Silkcity Express,Ullapara,Jamtail,Rajshahi-Dhaka,16.0,0,5,2025-10-31,05:30,8.7
+Padma Express,Rajshahi,Dhaka Airport,Rajshahi-Dhaka,238.0,12,55,2025-09-01,10:15,78.5
+Madhumati Express,Joydebpur,Jamtail,Dhaka-Rajshahi,112.0,3,19,2025-12-20,18:10,49.5
+Silkcity Express,Abdulpur,Boral Bridge,Rajshahi-Dhaka,46.0,2,13,2025-05-21,12:00,20.5
+Banalata Express,Ishwardi Bypass,Sardah Road,Dhaka-Rajshahi,32.0,2,10,2025-09-05,19:15,18.2
+Silkcity Express,Ullapara,Arani,Dhaka-Rajshahi,74.0,4,20,2025-07-16,09:45,34.8
+Dhumketu Express,Boral Bridge,Shaheed M. Mansur Ali,Rajshahi-Dhaka,44.0,2,13,2025-05-28,12:30,25.8
+Madhumati Express,Jamtail,Ishwardi Bypass,Dhaka-Rajshahi,68.0,3,18,2025-12-18,13:50,51.7
+Madhumati Express,Abdulpur,Dhaka,Rajshahi-Dhaka,224.0,10,50,2025-05-11,20:30,71.0
+Padma Express,Ullapara,Joydebpur,Rajshahi-Dhaka,128.0,4,24,2025-01-23,07:20,75.7
+Banalata Express,Arani,Shaheed M. Mansur Ali,Rajshahi-Dhaka,102.0,6,29,2025-12-21,18:50,65.2
+Banalata Express,Joydebpur,Sardah Road,Dhaka-Rajshahi,212.0,10,47,2025-10-28,14:40,68.3
+Padma Express,Ishwardi Bypass,Arani,Dhaka-Rajshahi,22.0,1,7,2025-08-23,21:10,27.7
+Madhumati Express,Ishwardi Bypass,Dhaka Airport,Rajshahi-Dhaka,196.0,8,42,2025-12-04,08:10,90.9
+Madhumati Express,Sardah Road,Shaheed M. Mansur Ali,Rajshahi-Dhaka,112.0,7,32,2025-06-18,22:10,46.5
+Silkcity Express,Shaheed M. Mansur Ali,Jamtail,Dhaka-Rajshahi,12.0,0,4,2025-01-03,19:45,36.4
+Silkcity Express,Tangail,Jamtail,Dhaka-Rajshahi,50.0,2,13,2025-09-19,13:10,33.4
+Padma Express,Dhaka,Tangail,Dhaka-Rajshahi,96.0,2,15,2025-01-14,22:10,54.7
+Dhumketu Express,Sardah Road,Boral Bridge,Rajshahi-Dhaka,68.0,4,19,2025-04-13,07:50,44.5
+Padma Express,Bangabandhu Bridge East,Ullapara,Dhaka-Rajshahi,44.0,2,13,2025-03-24,05:15,19.4
+Banalata Express,Jamtail,Dhaka,Rajshahi-Dhaka,146.0,5,28,2025-01-11,08:00,70.7
+Madhumati Express,Dhaka Airport,Arani,Dhaka-Rajshahi,218.0,10,49,2025-11-09,06:10,66.8
+Dhumketu Express,Rajshahi,Dhaka Airport,Rajshahi-Dhaka,238.0,12,55,2025-09-08,20:30,81.6
+Padma Express,Dhaka,Ishwardi Bypass,Dhaka-Rajshahi,214.0,9,46,2025-01-25,05:00,97.4
+Dhumketu Express,Jamtail,Shaheed M. Mansur Ali,Rajshahi-Dhaka,12.0,0,4,2025-01-21,15:00,39.6
+Dhumketu Express,Arani,Ullapara,Rajshahi-Dhaka,74.0,4,20,2025-11-01,18:20,65.1
+Banalata Express,Dhaka,Dhaka Airport,Dhaka-Rajshahi,18.0,0,4,2025-12-08,16:30,38.9
+Banalata Express,Jamtail,Ullapara,Dhaka-Rajshahi,16.0,0,5,2025-10-06,13:20,9.5
+Padma Express,Tangail,Dhaka,Rajshahi-Dhaka,96.0,2,15,2025-07-02,11:10,19.4
+Dhumketu Express,Tangail,Bangabandhu Bridge East,Dhaka-Rajshahi,22.0,0,5,2025-03-31,23:00,8.3
+Banalata Express,Bangabandhu Bridge East,Rajshahi,Dhaka-Rajshahi,138.0,9,39,2025-04-24,18:15,57.4
+Silkcity Express,Tangail,Rajshahi,Dhaka-Rajshahi,160.0,10,44,2025-03-11,21:10,62.9
+Dhumketu Express,Abdulpur,Joydebpur,Rajshahi-Dhaka,190.0,8,41,2025-06-19,17:15,68.5
+Dhumketu Express,Ishwardi Bypass,Bangabandhu Bridge East,Rajshahi-Dhaka,96.0,5,26,2025-12-02,20:40,83.9
+Madhumati Express,Arani,Tangail,Rajshahi-Dhaka,140.0,8,38,2025-03-18,06:30,49.6
+Padma Express,Sardah Road,Bangabandhu Bridge East,Rajshahi-Dhaka,128.0,8,36,2025-09-09,05:30,54.2
+Silkcity Express,Arani,Rajshahi,Dhaka-Rajshahi,20.0,1,6,2025-08-22,16:40,15.2
+Padma Express,Rajshahi,Chatmohar,Rajshahi-Dhaka,62.0,4,18,2025-06-05,15:20,30.7
+Silkcity Express,Sardah Road,Ullapara,Rajshahi-Dhaka,84.0,5,23,2025-08-04,11:50,31.5
+Silkcity Express,Ullapara,Sardah Road,Dhaka-Rajshahi,84.0,5,23,2025-10-24,16:40,39.3
+Banalata Express,Dhaka Airport,Ishwardi Bypass,Dhaka-Rajshahi,196.0,8,42,2025-09-16,16:45,61.2
+Dhumketu Express,Arani,Joydebpur,Rajshahi-Dhaka,202.0,9,44,2025-06-27,19:00,69.2
+Dhumketu Express,Rajshahi,Joydebpur,Rajshahi-Dhaka,222.0,11,50,2025-12-19,23:00,103.5
+Padma Express,Bangabandhu Bridge East,Joydebpur,Rajshahi-Dhaka,84.0,1,11,2025-09-05,12:20,14.0
+Banalata Express,Ullapara,Abdulpur,Dhaka-Rajshahi,62.0,3,17,2025-06-28,19:15,35.4
+Silkcity Express,Tangail,Joydebpur,Rajshahi-Dhaka,62.0,0,6,2025-07-14,11:40,8.0
+Padma Express,Sardah Road,Jamtail,Rajshahi-Dhaka,100.0,6,28,2025-04-11,15:00,32.5
+Banalata Express,Ullapara,Abdulpur,Dhaka-Rajshahi,62.0,3,17,2025-04-24,09:20,27.8
+Madhumati Express,Jamtail,Rajshahi,Dhaka-Rajshahi,110.0,7,31,2025-10-27,09:20,48.7
+Silkcity Express,Ishwardi Bypass,Abdulpur,Dhaka-Rajshahi,10.0,0,4,2025-11-02,14:30,4.2
+Padma Express,Dhaka,Joydebpur,Dhaka-Rajshahi,34.0,1,9,2025-02-22,08:30,22.6
+Banalata Express,Chatmohar,Bangabandhu Bridge East,Rajshahi-Dhaka,76.0,4,21,2025-05-19,08:45,32.5
+Silkcity Express,Bangabandhu Bridge East,Rajshahi,Dhaka-Rajshahi,138.0,9,39,2025-07-31,22:50,56.0
+Dhumketu Express,Tangail,Chatmohar,Dhaka-Rajshahi,98.0,5,26,2025-11-19,13:10,37.7
+Dhumketu Express,Jamtail,Shaheed M. Mansur Ali,Rajshahi-Dhaka,12.0,0,4,2025-03-09,06:10,8.9
+Madhumati Express,Jamtail,Abdulpur,Dhaka-Rajshahi,78.0,4,22,2025-03-22,16:30,32.3
+Silkcity Express,Chatmohar,Ishwardi Bypass,Dhaka-Rajshahi,20.0,0,5,2025-08-28,17:10,9.8
+Dhumketu Express,Chatmohar,Bangabandhu Bridge East,Rajshahi-Dhaka,76.0,4,21,2025-05-23,13:00,38.1
+Dhumketu Express,Ullapara,Tangail,Rajshahi-Dhaka,66.0,3,18,2025-04-09,11:15,36.7
+Madhumati Express,Abdulpur,Sardah Road,Dhaka-Rajshahi,22.0,1,6,2025-12-28,17:10,50.3
+Dhumketu Express,Tangail,Jamtail,Dhaka-Rajshahi,50.0,2,13,2025-10-26,08:50,37.6
+Padma Express,Bangabandhu Bridge East,Ishwardi Bypass,Dhaka-Rajshahi,96.0,5,26,2025-02-02,06:40,46.9
+Banalata Express,Arani,Chatmohar,Rajshahi-Dhaka,42.0,2,12,2025-04-29,21:00,18.9
+Madhumati Express,Ullapara,Dhaka,Rajshahi-Dhaka,162.0,6,33,2025-07-13,11:40,44.4
+Dhumketu Express,Bangabandhu Bridge East,Arani,Dhaka-Rajshahi,118.0,7,33,2025-08-11,16:15,68.1
+Banalata Express,Jamtail,Tangail,Rajshahi-Dhaka,50.0,2,13,2025-04-02,13:20,19.3
+Padma Express,Jamtail,Arani,Dhaka-Rajshahi,90.0,5,25,2025-11-13,12:15,33.8
+Padma Express,Boral Bridge,Ishwardi Bypass,Dhaka-Rajshahi,36.0,1,9,2025-11-15,23:50,16.3
+Padma Express,Tangail,Sardah Road,Dhaka-Rajshahi,150.0,9,41,2025-12-19,23:20,87.1
+Dhumketu Express,Sardah Road,Boral Bridge,Rajshahi-Dhaka,68.0,4,19,2025-10-06,12:20,33.6
+Banalata Express,Arani,Ullapara,Rajshahi-Dhaka,74.0,4,20,2025-07-26,11:10,31.4
+Dhumketu Express,Sardah Road,Rajshahi,Dhaka-Rajshahi,10.0,0,3,2025-05-12,16:20,14.3
+Banalata Express,Chatmohar,Jamtail,Rajshahi-Dhaka,48.0,2,13,2025-04-12,05:15,27.2
+Madhumati Express,Tangail,Boral Bridge,Dhaka-Rajshahi,82.0,4,22,2025-04-19,17:50,36.2
+Padma Express,Chatmohar,Joydebpur,Rajshahi-Dhaka,160.0,6,32,2025-05-14,17:20,48.1
+Dhumketu Express,Bangabandhu Bridge East,Ullapara,Dhaka-Rajshahi,44.0,2,13,2025-02-16,22:50,25.2
+Padma Express,Rajshahi,Boral Bridge,Rajshahi-Dhaka,78.0,5,22,2025-03-14,07:20,54.2
+Dhumketu Express,Joydebpur,Jamtail,Dhaka-Rajshahi,112.0,3,19,2025-07-23,15:45,36.1
+Banalata Express,Dhaka,Dhaka Airport,Dhaka-Rajshahi,18.0,0,4,2025-02-25,08:00,22.3
+Dhumketu Express,Chatmohar,Jamtail,Rajshahi-Dhaka,48.0,2,13,2025-03-19,13:00,37.3
+Padma Express,Sardah Road,Ullapara,Rajshahi-Dhaka,84.0,5,23,2025-12-06,07:00,69.5
+Padma Express,Dhaka Airport,Shaheed M. Mansur Ali,Dhaka-Rajshahi,116.0,3,20,2025-07-12,18:40,45.7
+Madhumati Express,Bangabandhu Bridge East,Dhaka,Rajshahi-Dhaka,118.0,3,20,2025-03-26,12:10,26.3
+Padma Express,Jamtail,Boral Bridge,Dhaka-Rajshahi,32.0,1,9,2025-02-09,16:50,41.0
+Banalata Express,Sardah Road,Ullapara,Rajshahi-Dhaka,84.0,5,23,2025-11-15,21:10,38.7
+Padma Express,Boral Bridge,Arani,Dhaka-Rajshahi,58.0,3,16,2025-10-24,21:10,22.8
+Padma Express,Jamtail,Dhaka,Rajshahi-Dhaka,146.0,5,28,2025-05-13,19:00,47.1
+Silkcity Express,Bangabandhu Bridge East,Jamtail,Dhaka-Rajshahi,28.0,1,8,2025-09-01,23:40,8.3
+Madhumati Express,Ullapara,Dhaka Airport,Rajshahi-Dhaka,144.0,5,29,2025-12-03,09:10,66.1
+Dhumketu Express,Arani,Shaheed M. Mansur Ali,Rajshahi-Dhaka,102.0,6,29,2025-04-02,21:40,50.0
+Dhumketu Express,Shaheed M. Mansur Ali,Dhaka,Rajshahi-Dhaka,134.0,4,24,2025-10-07,23:40,39.8
+Padma Express,Jamtail,Tangail,Rajshahi-Dhaka,50.0,2,13,2025-04-01,13:15,29.4
+Madhumati Express,Arani,Abdulpur,Rajshahi-Dhaka,12.0,0,3,2025-01-02,23:40,38.0
+Madhumati Express,Rajshahi,Tangail,Rajshahi-Dhaka,160.0,10,44,2025-04-06,17:40,68.3
+Silkcity Express,Dhaka Airport,Abdulpur,Dhaka-Rajshahi,206.0,9,46,2025-08-28,13:15,57.5
+Padma Express,Sardah Road,Chatmohar,Rajshahi-Dhaka,52.0,3,15,2025-04-30,10:30,25.2
+Banalata Express,Dhaka,Sardah Road,Dhaka-Rajshahi,246.0,12,56,2025-04-02,05:40,79.4
+Padma Express,Dhaka,Joydebpur,Dhaka-Rajshahi,34.0,1,9,2025-03-07,08:45,15.8
+Dhumketu Express,Ishwardi Bypass,Sardah Road,Dhaka-Rajshahi,32.0,2,10,2025-10-04,09:15,30.4
+Silkcity Express,Bangabandhu Bridge East,Dhaka,Rajshahi-Dhaka,118.0,3,20,2025-03-22,06:15,26.6
+Silkcity Express,Bangabandhu Bridge East,Dhaka Airport,Rajshahi-Dhaka,100.0,2,16,2025-06-04,23:15,25.1
+Dhumketu Express,Joydebpur,Ullapara,Dhaka-Rajshahi,128.0,4,24,2025-02-14,22:30,39.2
+Silkcity Express,Joydebpur,Arani,Dhaka-Rajshahi,202.0,9,44,2025-02-26,22:40,60.6
+Padma Express,Dhaka,Sardah Road,Dhaka-Rajshahi,246.0,12,56,2025-07-24,05:40,81.0
+Silkcity Express,Tangail,Dhaka Airport,Rajshahi-Dhaka,78.0,1,11,2025-12-04,06:45,55.2
+Banalata Express,Boral Bridge,Sardah Road,Dhaka-Rajshahi,68.0,4,19,2025-03-25,07:20,31.7
+Padma Express,Boral Bridge,Sardah Road,Dhaka-Rajshahi,68.0,4,19,2025-12-06,18:40,58.7
+Padma Express,Ishwardi Bypass,Bangabandhu Bridge East,Rajshahi-Dhaka,96.0,5,26,2025-07-14,22:40,33.7
+Silkcity Express,Joydebpur,Boral Bridge,Dhaka-Rajshahi,144.0,5,28,2025-12-09,19:20,80.4
+Madhumati Express,Abdulpur,Boral Bridge,Rajshahi-Dhaka,46.0,2,13,2025-03-06,11:20,18.7
+Banalata Express,Sardah Road,Arani,Rajshahi-Dhaka,10.0,0,3,2025-04-30,14:40,12.5
+Silkcity Express,Bangabandhu Bridge East,Arani,Dhaka-Rajshahi,118.0,7,33,2025-12-31,19:15,63.9
+Banalata Express,Boral Bridge,Shaheed M. Mansur Ali,Rajshahi-Dhaka,44.0,2,13,2025-11-05,07:50,23.6
+Silkcity Express,Dhaka Airport,Rajshahi,Dhaka-Rajshahi,238.0,12,55,2025-11-13,07:10,80.8
+Padma Express,Jamtail,Ishwardi Bypass,Dhaka-Rajshahi,68.0,3,18,2025-06-04,14:10,31.9
+Banalata Express,Jamtail,Bangabandhu Bridge East,Rajshahi-Dhaka,28.0,1,8,2025-11-07,22:10,9.2
+Silkcity Express,Rajshahi,Tangail,Rajshahi-Dhaka,160.0,10,44,2025-01-06,13:30,89.8
+Banalata Express,Shaheed M. Mansur Ali,Ishwardi Bypass,Dhaka-Rajshahi,80.0,4,22,2025-09-05,16:00,43.3
+Silkcity Express,Jamtail,Abdulpur,Dhaka-Rajshahi,78.0,4,22,2025-06-28,07:50,46.3
+Dhumketu Express,Chatmohar,Dhaka,Rajshahi-Dhaka,194.0,8,41,2025-10-26,16:10,69.2
+Banalata Express,Dhaka,Dhaka Airport,Dhaka-Rajshahi,18.0,0,4,2025-04-20,05:50,5.5
+Madhumati Express,Boral Bridge,Rajshahi,Dhaka-Rajshahi,78.0,5,22,2025-09-02,14:30,30.5
+Banalata Express,Boral Bridge,Abdulpur,Dhaka-Rajshahi,46.0,2,13,2025-07-17,19:15,23.1
+Padma Express,Bangabandhu Bridge East,Joydebpur,Rajshahi-Dhaka,84.0,1,11,2025-11-07,22:15,16.6
+Madhumati Express,Dhaka Airport,Jamtail,Dhaka-Rajshahi,128.0,4,24,2025-11-20,21:00,39.9
+Silkcity Express,Jamtail,Rajshahi,Dhaka-Rajshahi,110.0,7,31,2025-09-07,05:10,44.9
+Dhumketu Express,Dhaka Airport,Dhaka,Rajshahi-Dhaka,18.0,0,4,2025-08-03,17:10,19.3
+Madhumati Express,Tangail,Ullapara,Dhaka-Rajshahi,66.0,3,18,2025-05-09,05:50,33.9
+Padma Express,Boral Bridge,Jamtail,Rajshahi-Dhaka,32.0,1,9,2025-10-10,06:10,26.0
+Madhumati Express,Dhaka,Bangabandhu Bridge East,Dhaka-Rajshahi,118.0,3,20,2025-05-06,14:00,27.8
+Madhumati Express,Tangail,Bangabandhu Bridge East,Dhaka-Rajshahi,22.0,0,5,2025-06-25,23:00,13.1
+Banalata Express,Joydebpur,Jamtail,Dhaka-Rajshahi,112.0,3,19,2025-07-14,16:30,33.6
+Dhumketu Express,Sardah Road,Abdulpur,Rajshahi-Dhaka,22.0,1,6,2025-01-30,16:00,50.4
+Dhumketu Express,Chatmohar,Ullapara,Rajshahi-Dhaka,32.0,1,8,2025-06-14,20:20,25.7
+Banalata Express,Bangabandhu Bridge East,Dhaka Airport,Rajshahi-Dhaka,100.0,2,16,2025-01-11,12:15,49.9
+Banalata Express,Chatmohar,Arani,Dhaka-Rajshahi,42.0,2,12,2025-07-18,19:45,27.1
+Dhumketu Express,Joydebpur,Sardah Road,Dhaka-Rajshahi,212.0,10,47,2025-12-01,16:10,101.3
+Dhumketu Express,Bangabandhu Bridge East,Dhaka,Rajshahi-Dhaka,118.0,3,20,2025-01-04,23:00,63.2
+Dhumketu Express,Jamtail,Dhaka Airport,Rajshahi-Dhaka,128.0,4,24,2025-03-10,05:20,51.0
+Silkcity Express,Jamtail,Rajshahi,Dhaka-Rajshahi,110.0,7,31,2025-01-30,11:45,79.4
+Madhumati Express,Dhaka,Tangail,Dhaka-Rajshahi,96.0,2,15,2025-08-05,22:50,20.4
+Dhumketu Express,Arani,Dhaka,Rajshahi-Dhaka,236.0,11,53,2025-06-23,14:45,80.0
+Banalata Express,Sardah Road,Boral Bridge,Rajshahi-Dhaka,68.0,4,19,2025-11-29,23:00,28.7
+Padma Express,Boral Bridge,Dhaka,Rajshahi-Dhaka,178.0,7,37,2025-05-10,14:40,53.5
+Padma Express,Bangabandhu Bridge East,Boral Bridge,Dhaka-Rajshahi,60.0,3,17,2025-07-30,17:00,25.6
+Padma Express,Abdulpur,Chatmohar,Rajshahi-Dhaka,30.0,1,9,2025-11-05,11:15,15.6
+Dhumketu Express,Boral Bridge,Joydebpur,Rajshahi-Dhaka,144.0,5,28,2025-03-14,15:30,43.6
+Dhumketu Express,Joydebpur,Sardah Road,Dhaka-Rajshahi,212.0,10,47,2025-05-29,11:40,73.0
+Banalata Express,Arani,Bangabandhu Bridge East,Rajshahi-Dhaka,118.0,7,33,2025-10-06,14:00,51.0
+Madhumati Express,Ishwardi Bypass,Joydebpur,Rajshahi-Dhaka,180.0,7,37,2025-04-15,06:15,51.1
+Silkcity Express,Joydebpur,Abdulpur,Dhaka-Rajshahi,190.0,8,41,2025-08-02,08:00,67.9
+Banalata Express,Jamtail,Dhaka,Rajshahi-Dhaka,146.0,5,28,2025-07-29,12:30,40.1
+Dhumketu Express,Boral Bridge,Dhaka Airport,Rajshahi-Dhaka,160.0,6,33,2025-10-01,14:30,53.5
+Dhumketu Express,Tangail,Jamtail,Dhaka-Rajshahi,50.0,2,13,2025-03-01,09:00,29.1
+Madhumati Express,Arani,Ishwardi Bypass,Rajshahi-Dhaka,22.0,1,7,2025-07-06,23:00,8.8
+Dhumketu Express,Abdulpur,Dhaka Airport,Rajshahi-Dhaka,206.0,9,46,2025-03-22,06:20,72.8
+Silkcity Express,Arani,Sardah Road,Dhaka-Rajshahi,10.0,0,3,2025-07-30,18:20,4.7
+Padma Express,Tangail,Abdulpur,Dhaka-Rajshahi,128.0,7,35,2025-04-30,16:10,50.0
+Madhumati Express,Shaheed M. Mansur Ali,Arani,Dhaka-Rajshahi,102.0,6,29,2025-02-01,11:20,37.9
+Padma Express,Dhaka,Chatmohar,Dhaka-Rajshahi,194.0,8,41,2025-08-25,17:30,66.6
+Silkcity Express,Dhaka Airport,Jamtail,Dhaka-Rajshahi,128.0,4,24,2025-02-21,09:20,36.5
+Padma Express,Ishwardi Bypass,Rajshahi,Dhaka-Rajshahi,42.0,3,13,2025-02-09,23:00,22.5
+Banalata Express,Abdulpur,Ishwardi Bypass,Rajshahi-Dhaka,10.0,0,4,2025-09-24,23:50,0.5
+Padma Express,Chatmohar,Jamtail,Rajshahi-Dhaka,48.0,2,13,2025-08-16,14:15,12.7
+Silkcity Express,Dhaka Airport,Joydebpur,Dhaka-Rajshahi,16.0,0,5,2025-10-31,22:30,4.2
+Banalata Express,Shaheed M. Mansur Ali,Rajshahi,Dhaka-Rajshahi,122.0,8,35,2025-07-12,18:40,56.8
+Dhumketu Express,Abdulpur,Bangabandhu Bridge East,Rajshahi-Dhaka,106.0,6,30,2025-10-31,20:45,48.4
+Madhumati Express,Tangail,Chatmohar,Dhaka-Rajshahi,98.0,5,26,2025-09-01,13:40,38.4
+Madhumati Express,Bangabandhu Bridge East,Dhaka,Rajshahi-Dhaka,118.0,3,20,2025-02-02,10:40,36.1
+Padma Express,Jamtail,Boral Bridge,Dhaka-Rajshahi,32.0,1,9,2025-07-05,15:15,11.1
+Padma Express,Dhaka Airport,Arani,Dhaka-Rajshahi,218.0,10,49,2025-01-18,23:40,95.7
+Silkcity Express,Rajshahi,Chatmohar,Rajshahi-Dhaka,62.0,4,18,2025-09-15,05:50,32.1
+Madhumati Express,Tangail,Rajshahi,Dhaka-Rajshahi,160.0,10,44,2025-12-09,14:30,82.8
+Padma Express,Abdulpur,Ishwardi Bypass,Rajshahi-Dhaka,10.0,0,4,2025-09-18,23:40,3.4
+Dhumketu Express,Shaheed M. Mansur Ali,Sardah Road,Dhaka-Rajshahi,112.0,7,32,2025-11-19,17:20,56.4
+Dhumketu Express,Boral Bridge,Sardah Road,Dhaka-Rajshahi,68.0,4,19,2025-05-14,09:50,42.5
+Dhumketu Express,Jamtail,Boral Bridge,Dhaka-Rajshahi,32.0,1,9,2025-09-01,06:50,19.5
+Padma Express,Ullapara,Boral Bridge,Dhaka-Rajshahi,16.0,0,4,2025-07-27,18:45,15.5
+Madhumati Express,Sardah Road,Bangabandhu Bridge East,Rajshahi-Dhaka,128.0,8,36,2025-10-28,05:40,46.3
+Madhumati Express,Dhaka,Ishwardi Bypass,Dhaka-Rajshahi,214.0,9,46,2025-12-20,05:50,94.0
+Madhumati Express,Boral Bridge,Joydebpur,Rajshahi-Dhaka,144.0,5,28,2025-10-20,06:00,38.1
+Banalata Express,Dhaka Airport,Tangail,Dhaka-Rajshahi,78.0,1,11,2025-11-28,09:30,35.5
+Madhumati Express,Ullapara,Ishwardi Bypass,Dhaka-Rajshahi,52.0,2,13,2025-11-21,21:30,29.8
+Dhumketu Express,Boral Bridge,Ullapara,Rajshahi-Dhaka,16.0,0,4,2025-07-12,05:50,14.0
+Banalata Express,Tangail,Dhaka,Rajshahi-Dhaka,96.0,2,15,2025-07-29,15:30,26.3
+Banalata Express,Ishwardi Bypass,Tangail,Rajshahi-Dhaka,118.0,6,31,2025-12-20,14:20,50.1
+Padma Express,Sardah Road,Ullapara,Rajshahi-Dhaka,84.0,5,23,2025-10-22,11:50,30.2
+Padma Express,Boral Bridge,Tangail,Rajshahi-Dhaka,82.0,4,22,2025-04-02,17:30,36.7
+Dhumketu Express,Bangabandhu Bridge East,Tangail,Rajshahi-Dhaka,22.0,0,5,2025-06-16,07:30,15.3
+Banalata Express,Rajshahi,Abdulpur,Rajshahi-Dhaka,32.0,2,9,2025-11-20,09:50,25.8
+Padma Express,Jamtail,Dhaka Airport,Rajshahi-Dhaka,128.0,4,24,2025-02-06,23:50,37.5
+Madhumati Express,Ullapara,Shaheed M. Mansur Ali,Rajshahi-Dhaka,28.0,1,9,2025-04-17,23:50,8.1
+Madhumati Express,Dhaka,Jamtail,Dhaka-Rajshahi,146.0,5,28,2025-01-28,12:15,64.9
+Madhumati Express,Jamtail,Joydebpur,Rajshahi-Dhaka,112.0,3,19,2025-01-05,06:15,50.7
+Madhumati Express,Ishwardi Bypass,Ullapara,Rajshahi-Dhaka,52.0,2,13,2025-05-08,13:00,25.9
+Dhumketu Express,Bangabandhu Bridge East,Boral Bridge,Dhaka-Rajshahi,60.0,3,17,2025-07-13,09:45,30.2
+Padma Express,Shaheed M. Mansur Ali,Sardah Road,Dhaka-Rajshahi,112.0,7,32,2025-04-14,23:45,60.5
+Madhumati Express,Arani,Tangail,Rajshahi-Dhaka,140.0,8,38,2025-08-19,18:45,60.6
+Banalata Express,Rajshahi,Joydebpur,Rajshahi-Dhaka,222.0,11,50,2025-05-22,14:40,70.0
+Padma Express,Ishwardi Bypass,Arani,Dhaka-Rajshahi,22.0,1,7,2025-04-07,16:20,10.5
+Dhumketu Express,Arani,Dhaka,Rajshahi-Dhaka,236.0,11,53,2025-10-22,09:45,83.3
+Padma Express,Shaheed M. Mansur Ali,Dhaka,Rajshahi-Dhaka,134.0,4,24,2025-08-23,23:30,34.0
+Madhumati Express,Sardah Road,Boral Bridge,Rajshahi-Dhaka,68.0,4,19,2025-09-14,17:00,45.6
+Padma Express,Shaheed M. Mansur Ali,Boral Bridge,Dhaka-Rajshahi,44.0,2,13,2025-09-09,21:10,30.1
+Dhumketu Express,Dhaka,Bangabandhu Bridge East,Dhaka-Rajshahi,118.0,3,20,2025-07-30,21:10,50.0
+Silkcity Express,Jamtail,Bangabandhu Bridge East,Rajshahi-Dhaka,28.0,1,8,2025-06-14,13:40,11.0
+Banalata Express,Bangabandhu Bridge East,Jamtail,Dhaka-Rajshahi,28.0,1,8,2025-07-26,07:20,18.2
+Silkcity Express,Jamtail,Boral Bridge,Dhaka-Rajshahi,32.0,1,9,2025-09-18,09:45,13.1
+Padma Express,Joydebpur,Ishwardi Bypass,Dhaka-Rajshahi,180.0,7,37,2025-05-08,19:15,60.4
+Dhumketu Express,Abdulpur,Dhaka Airport,Rajshahi-Dhaka,206.0,9,46,2025-12-31,20:30,111.6
+Madhumati Express,Jamtail,Sardah Road,Dhaka-Rajshahi,100.0,6,28,2025-02-15,08:50,45.9
+Padma Express,Abdulpur,Shaheed M. Mansur Ali,Rajshahi-Dhaka,90.0,5,26,2025-12-07,06:20,58.1
+Padma Express,Dhaka,Joydebpur,Dhaka-Rajshahi,34.0,1,9,2025-04-06,15:10,22.3
+Dhumketu Express,Dhaka,Dhaka Airport,Dhaka-Rajshahi,18.0,0,4,2025-02-12,21:50,40.4
+Padma Express,Arani,Tangail,Rajshahi-Dhaka,140.0,8,38,2025-05-21,18:15,55.9
+Silkcity Express,Sardah Road,Tangail,Rajshahi-Dhaka,150.0,9,41,2025-04-29,10:10,72.3
+Padma Express,Tangail,Ishwardi Bypass,Dhaka-Rajshahi,118.0,6,31,2025-01-25,14:20,57.3
+Dhumketu Express,Tangail,Ishwardi Bypass,Dhaka-Rajshahi,118.0,6,31,2025-09-10,06:15,48.5
+Padma Express,Sardah Road,Rajshahi,Dhaka-Rajshahi,10.0,0,3,2025-12-31,12:30,22.4
+Padma Express,Boral Bridge,Ullapara,Rajshahi-Dhaka,16.0,0,4,2025-10-15,22:40,18.6
+Madhumati Express,Dhaka,Sardah Road,Dhaka-Rajshahi,246.0,12,56,2025-11-24,18:50,76.7
+Silkcity Express,Joydebpur,Jamtail,Dhaka-Rajshahi,112.0,3,19,2025-07-11,20:10,36.1
+Dhumketu Express,Tangail,Dhaka,Rajshahi-Dhaka,96.0,2,15,2025-11-08,08:45,37.3
+Madhumati Express,Ishwardi Bypass,Joydebpur,Rajshahi-Dhaka,180.0,7,37,2025-05-17,19:30,61.3
+Padma Express,Arani,Boral Bridge,Rajshahi-Dhaka,58.0,3,16,2025-05-17,21:50,34.6
+Padma Express,Arani,Chatmohar,Rajshahi-Dhaka,42.0,2,12,2025-06-19,18:50,24.8
+Madhumati Express,Abdulpur,Rajshahi,Dhaka-Rajshahi,32.0,2,9,2025-08-13,15:30,10.8
+Padma Express,Chatmohar,Boral Bridge,Rajshahi-Dhaka,16.0,0,4,2025-01-18,11:20,46.2
+Dhumketu Express,Arani,Ullapara,Rajshahi-Dhaka,74.0,4,20,2025-12-06,15:10,52.0
+Banalata Express,Chatmohar,Bangabandhu Bridge East,Rajshahi-Dhaka,76.0,4,21,2025-11-30,17:15,42.3
+Silkcity Express,Sardah Road,Dhaka,Rajshahi-Dhaka,246.0,12,56,2025-11-05,18:10,82.4
+Dhumketu Express,Chatmohar,Ullapara,Rajshahi-Dhaka,32.0,1,8,2025-09-28,08:40,21.3
+Dhumketu Express,Dhaka Airport,Joydebpur,Dhaka-Rajshahi,16.0,0,5,2025-03-06,22:15,13.3
+Dhumketu Express,Shaheed M. Mansur Ali,Joydebpur,Rajshahi-Dhaka,100.0,2,15,2025-04-08,07:45,34.2
+Dhumketu Express,Sardah Road,Chatmohar,Rajshahi-Dhaka,52.0,3,15,2025-01-12,06:30,50.5
+Madhumati Express,Dhaka Airport,Sardah Road,Dhaka-Rajshahi,228.0,11,52,2025-06-24,11:30,72.8
+Madhumati Express,Rajshahi,Abdulpur,Rajshahi-Dhaka,32.0,2,9,2025-03-04,12:10,17.7
+Silkcity Express,Chatmohar,Ishwardi Bypass,Dhaka-Rajshahi,20.0,0,5,2025-04-24,16:10,26.6
+Banalata Express,Ishwardi Bypass,Jamtail,Rajshahi-Dhaka,68.0,3,18,2025-03-16,05:40,29.7
+Banalata Express,Abdulpur,Ishwardi Bypass,Rajshahi-Dhaka,10.0,0,4,2025-05-08,08:50,8.0
+Dhumketu Express,Boral Bridge,Shaheed M. Mansur Ali,Rajshahi-Dhaka,44.0,2,13,2025-01-30,21:20,50.8
+Silkcity Express,Joydebpur,Chatmohar,Dhaka-Rajshahi,160.0,6,32,2025-06-28,05:10,54.3
+Padma Express,Tangail,Chatmohar,Dhaka-Rajshahi,98.0,5,26,2025-03-29,06:15,37.8
+Silkcity Express,Tangail,Ullapara,Dhaka-Rajshahi,66.0,3,18,2025-02-17,06:00,28.0
+Dhumketu Express,Dhaka Airport,Boral Bridge,Dhaka-Rajshahi,160.0,6,33,2025-11-22,12:45,50.8
+Dhumketu Express,Bangabandhu Bridge East,Chatmohar,Dhaka-Rajshahi,76.0,4,21,2025-06-24,18:45,43.8
+Padma Express,Rajshahi,Joydebpur,Rajshahi-Dhaka,222.0,11,50,2025-12-15,08:45,124.0
+Dhumketu Express,Dhaka,Arani,Dhaka-Rajshahi,236.0,11,53,2025-07-15,06:45,80.2
+Banalata Express,Dhaka Airport,Rajshahi,Dhaka-Rajshahi,238.0,12,55,2025-06-05,13:20,77.1
+Silkcity Express,Rajshahi,Boral Bridge,Rajshahi-Dhaka,78.0,5,22,2025-01-23,15:00,57.7
+Padma Express,Ullapara,Dhaka,Rajshahi-Dhaka,162.0,6,33,2025-11-29,09:10,47.3
+Banalata Express,Arani,Rajshahi,Dhaka-Rajshahi,20.0,1,6,2025-11-24,13:20,11.3
+Silkcity Express,Joydebpur,Tangail,Dhaka-Rajshahi,62.0,0,6,2025-09-30,14:10,4.9
+Padma Express,Ishwardi Bypass,Boral Bridge,Rajshahi-Dhaka,36.0,1,9,2025-08-04,14:10,39.7
+Dhumketu Express,Dhaka Airport,Joydebpur,Dhaka-Rajshahi,16.0,0,5,2025-08-16,17:15,17.2
+Madhumati Express,Jamtail,Chatmohar,Dhaka-Rajshahi,48.0,2,13,2025-02-05,07:00,24.2
+Dhumketu Express,Jamtail,Joydebpur,Rajshahi-Dhaka,112.0,3,19,2025-06-28,08:40,39.5
+Madhumati Express,Sardah Road,Rajshahi,Dhaka-Rajshahi,10.0,0,3,2025-10-31,15:40,7.8
+Madhumati Express,Jamtail,Dhaka,Rajshahi-Dhaka,146.0,5,28,2025-12-30,06:20,75.4
+Silkcity Express,Ishwardi Bypass,Arani,Dhaka-Rajshahi,22.0,1,7,2025-09-18,18:10,14.3
+Dhumketu Express,Shaheed M. Mansur Ali,Boral Bridge,Dhaka-Rajshahi,44.0,2,13,2025-08-06,13:15,24.2
+Padma Express,Jamtail,Tangail,Rajshahi-Dhaka,50.0,2,13,2025-08-09,18:50,26.6
+Dhumketu Express,Arani,Abdulpur,Rajshahi-Dhaka,12.0,0,3,2025-05-10,17:30,15.1
+Padma Express,Boral Bridge,Sardah Road,Dhaka-Rajshahi,68.0,4,19,2025-12-14,11:00,45.0
+Silkcity Express,Shaheed M. Mansur Ali,Boral Bridge,Dhaka-Rajshahi,44.0,2,13,2025-12-27,20:15,44.8
+Silkcity Express,Ullapara,Dhaka,Rajshahi-Dhaka,162.0,6,33,2025-04-11,11:20,53.6
+Silkcity Express,Arani,Dhaka,Rajshahi-Dhaka,236.0,11,53,2025-03-03,19:20,85.0
+Silkcity Express,Dhaka,Abdulpur,Dhaka-Rajshahi,224.0,10,50,2025-02-28,07:00,82.0
+Banalata Express,Arani,Ishwardi Bypass,Rajshahi-Dhaka,22.0,1,7,2025-12-05,11:40,24.5
+Padma Express,Ullapara,Ishwardi Bypass,Dhaka-Rajshahi,52.0,2,13,2025-03-10,11:20,20.0
+Silkcity Express,Sardah Road,Ishwardi Bypass,Rajshahi-Dhaka,32.0,2,10,2025-10-01,16:00,22.7
+Padma Express,Bangabandhu Bridge East,Dhaka,Rajshahi-Dhaka,118.0,3,20,2025-09-12,14:40,35.1
+Padma Express,Sardah Road,Chatmohar,Rajshahi-Dhaka,52.0,3,15,2025-08-16,05:50,17.4
+Banalata Express,Joydebpur,Sardah Road,Dhaka-Rajshahi,212.0,10,47,2025-03-11,07:10,81.5
+Dhumketu Express,Sardah Road,Shaheed M. Mansur Ali,Rajshahi-Dhaka,112.0,7,32,2025-09-13,07:45,59.2
+Banalata Express,Tangail,Shaheed M. Mansur Ali,Dhaka-Rajshahi,38.0,1,9,2025-12-17,16:30,61.6
+Padma Express,Chatmohar,Sardah Road,Dhaka-Rajshahi,52.0,3,15,2025-03-19,17:15,31.3
+Madhumati Express,Ullapara,Jamtail,Rajshahi-Dhaka,16.0,0,5,2025-01-20,10:00,45.4
+Dhumketu Express,Chatmohar,Bangabandhu Bridge East,Rajshahi-Dhaka,76.0,4,21,2025-08-20,17:50,34.7
+Madhumati Express,Arani,Boral Bridge,Rajshahi-Dhaka,58.0,3,16,2025-11-23,21:50,31.8
+Banalata Express,Dhaka Airport,Jamtail,Dhaka-Rajshahi,128.0,4,24,2025-12-25,21:50,77.3
+Banalata Express,Chatmohar,Dhaka Airport,Rajshahi-Dhaka,176.0,7,37,2025-12-13,16:00,62.5
+Padma Express,Chatmohar,Arani,Dhaka-Rajshahi,42.0,2,12,2025-09-18,05:45,9.8
+Silkcity Express,Ullapara,Joydebpur,Rajshahi-Dhaka,128.0,4,24,2025-10-16,12:30,32.4
+Dhumketu Express,Sardah Road,Abdulpur,Rajshahi-Dhaka,22.0,1,6,2025-04-28,13:00,11.8
+Silkcity Express,Arani,Dhaka,Rajshahi-Dhaka,236.0,11,53,2025-08-13,22:50,71.4
+Padma Express,Shaheed M. Mansur Ali,Jamtail,Dhaka-Rajshahi,12.0,0,4,2025-01-14,23:00,34.4
+Madhumati Express,Dhaka,Rajshahi,Dhaka-Rajshahi,256.0,13,59,2025-10-12,07:00,87.8
+Padma Express,Ishwardi Bypass,Dhaka,Rajshahi-Dhaka,214.0,9,46,2025-02-06,17:20,69.9
+Padma Express,Bangabandhu Bridge East,Rajshahi,Dhaka-Rajshahi,138.0,9,39,2025-09-07,08:40,55.0
+Silkcity Express,Jamtail,Ishwardi Bypass,Dhaka-Rajshahi,68.0,3,18,2025-09-05,07:50,26.1
+Padma Express,Ullapara,Sardah Road,Dhaka-Rajshahi,84.0,5,23,2025-01-18,12:45,63.7
+Dhumketu Express,Shaheed M. Mansur Ali,Boral Bridge,Dhaka-Rajshahi,44.0,2,13,2025-09-16,05:40,35.2
+Padma Express,Shaheed M. Mansur Ali,Jamtail,Dhaka-Rajshahi,12.0,0,4,2025-01-12,18:50,41.7
+Banalata Express,Ullapara,Tangail,Rajshahi-Dhaka,66.0,3,18,2025-05-06,12:50,27.5
+Silkcity Express,Shaheed M. Mansur Ali,Ullapara,Dhaka-Rajshahi,28.0,1,9,2025-01-15,14:10,56.1
+Banalata Express,Dhaka Airport,Jamtail,Dhaka-Rajshahi,128.0,4,24,2025-10-12,13:10,30.9
+Madhumati Express,Jamtail,Joydebpur,Rajshahi-Dhaka,112.0,3,19,2025-06-14,20:45,33.2
+Dhumketu Express,Ullapara,Rajshahi,Dhaka-Rajshahi,94.0,6,26,2025-04-03,08:45,54.7
+Madhumati Express,Ullapara,Dhaka,Rajshahi-Dhaka,162.0,6,33,2025-04-07,15:50,43.2
+Silkcity Express,Sardah Road,Chatmohar,Rajshahi-Dhaka,52.0,3,15,2025-07-25,13:30,18.0
+Madhumati Express,Ullapara,Ishwardi Bypass,Dhaka-Rajshahi,52.0,2,13,2025-09-03,17:15,23.3
+Padma Express,Rajshahi,Shaheed M. Mansur Ali,Rajshahi-Dhaka,122.0,8,35,2025-05-24,09:15,50.3
+Padma Express,Dhaka Airport,Joydebpur,Dhaka-Rajshahi,16.0,0,5,2025-07-30,23:10,11.7
+Madhumati Express,Dhaka,Boral Bridge,Dhaka-Rajshahi,178.0,7,37,2025-10-09,14:10,44.4
+Banalata Express,Chatmohar,Bangabandhu Bridge East,Rajshahi-Dhaka,76.0,4,21,2025-06-08,12:45,33.3
+Silkcity Express,Abdulpur,Tangail,Rajshahi-Dhaka,128.0,7,35,2025-01-10,15:10,70.3
+Madhumati Express,Arani,Ullapara,Rajshahi-Dhaka,74.0,4,20,2025-01-21,15:20,59.5
+Silkcity Express,Tangail,Sardah Road,Dhaka-Rajshahi,150.0,9,41,2025-05-14,07:45,64.1
+Dhumketu Express,Tangail,Boral Bridge,Dhaka-Rajshahi,82.0,4,22,2025-10-28,15:20,35.5
+Silkcity Express,Dhaka,Dhaka Airport,Dhaka-Rajshahi,18.0,0,4,2025-07-18,14:45,5.9
+Padma Express,Tangail,Abdulpur,Dhaka-Rajshahi,128.0,7,35,2025-08-01,05:30,57.1
+Padma Express,Abdulpur,Jamtail,Rajshahi-Dhaka,78.0,4,22,2025-10-18,10:10,34.4
+Madhumati Express,Dhaka,Sardah Road,Dhaka-Rajshahi,246.0,12,56,2025-02-13,15:00,79.6
+Madhumati Express,Bangabandhu Bridge East,Abdulpur,Dhaka-Rajshahi,106.0,6,30,2025-10-01,09:40,47.7
+Silkcity Express,Ishwardi Bypass,Abdulpur,Dhaka-Rajshahi,10.0,0,4,2025-05-18,09:50,21.4
+Silkcity Express,Abdulpur,Dhaka Airport,Rajshahi-Dhaka,206.0,9,46,2025-09-05,23:15,59.6
+Dhumketu Express,Shaheed M. Mansur Ali,Sardah Road,Dhaka-Rajshahi,112.0,7,32,2025-03-15,15:40,50.6
+Padma Express,Sardah Road,Ullapara,Rajshahi-Dhaka,84.0,5,23,2025-04-04,12:45,37.0
+Madhumati Express,Chatmohar,Boral Bridge,Rajshahi-Dhaka,16.0,0,4,2025-03-29,11:40,4.6
+Madhumati Express,Shaheed M. Mansur Ali,Arani,Dhaka-Rajshahi,102.0,6,29,2025-02-27,18:00,49.0
+Silkcity Express,Dhaka Airport,Bangabandhu Bridge East,Dhaka-Rajshahi,100.0,2,16,2025-03-13,17:45,32.8
+Banalata Express,Tangail,Abdulpur,Dhaka-Rajshahi,128.0,7,35,2025-07-10,19:40,57.9
+Silkcity Express,Abdulpur,Dhaka Airport,Rajshahi-Dhaka,206.0,9,46,2025-08-03,18:40,66.6
+Padma Express,Bangabandhu Bridge East,Dhaka,Rajshahi-Dhaka,118.0,3,20,2025-05-06,17:15,36.5
+Madhumati Express,Boral Bridge,Rajshahi,Dhaka-Rajshahi,78.0,5,22,2025-04-26,13:15,40.4
+Madhumati Express,Jamtail,Abdulpur,Dhaka-Rajshahi,78.0,4,22,2025-05-27,20:30,53.8
+Banalata Express,Dhaka Airport,Shaheed M. Mansur Ali,Dhaka-Rajshahi,116.0,3,20,2025-09-11,11:30,28.0
+Silkcity Express,Ishwardi Bypass,Shaheed M. Mansur Ali,Rajshahi-Dhaka,80.0,4,22,2025-04-24,11:50,34.0
+Madhumati Express,Jamtail,Boral Bridge,Dhaka-Rajshahi,32.0,1,9,2025-02-09,05:15,13.3
+Padma Express,Tangail,Dhaka,Rajshahi-Dhaka,96.0,2,15,2025-04-04,15:40,26.4
+Madhumati Express,Dhaka,Tangail,Dhaka-Rajshahi,96.0,2,15,2025-10-17,10:10,26.8
+Banalata Express,Ishwardi Bypass,Abdulpur,Dhaka-Rajshahi,10.0,0,4,2025-11-15,05:40,31.0
+Banalata Express,Jamtail,Ishwardi Bypass,Dhaka-Rajshahi,68.0,3,18,2025-01-07,22:10,54.2
+Madhumati Express,Rajshahi,Dhaka,Rajshahi-Dhaka,256.0,13,59,2025-11-05,06:20,80.6
+Padma Express,Abdulpur,Dhaka,Rajshahi-Dhaka,224.0,10,50,2025-12-21,15:50,78.3
+Dhumketu Express,Dhaka Airport,Chatmohar,Dhaka-Rajshahi,176.0,7,37,2025-08-28,11:45,54.9
+Silkcity Express,Chatmohar,Jamtail,Rajshahi-Dhaka,48.0,2,13,2025-07-15,13:50,18.6
+Madhumati Express,Shaheed M. Mansur Ali,Abdulpur,Dhaka-Rajshahi,90.0,5,26,2025-06-19,16:10,53.6
+Banalata Express,Shaheed M. Mansur Ali,Rajshahi,Dhaka-Rajshahi,122.0,8,35,2025-08-16,20:50,52.3
+Silkcity Express,Joydebpur,Shaheed M. Mansur Ali,Dhaka-Rajshahi,100.0,2,15,2025-12-14,20:00,73.1
+Padma Express,Jamtail,Chatmohar,Dhaka-Rajshahi,48.0,2,13,2025-11-15,22:50,24.9
+Padma Express,Dhaka,Arani,Dhaka-Rajshahi,236.0,11,53,2025-04-24,13:30,71.0
+Dhumketu Express,Boral Bridge,Sardah Road,Dhaka-Rajshahi,68.0,4,19,2025-11-05,06:10,32.6
+Silkcity Express,Dhaka,Tangail,Dhaka-Rajshahi,96.0,2,15,2025-10-17,10:00,28.6
+Padma Express,Chatmohar,Tangail,Rajshahi-Dhaka,98.0,5,26,2025-04-22,07:10,38.1
+Banalata Express,Rajshahi,Boral Bridge,Rajshahi-Dhaka,78.0,5,22,2025-09-24,11:00,32.0
+Dhumketu Express,Dhaka Airport,Tangail,Dhaka-Rajshahi,78.0,1,11,2025-12-07,05:20,60.6
+Dhumketu Express,Boral Bridge,Bangabandhu Bridge East,Rajshahi-Dhaka,60.0,3,17,2025-01-13,06:30,57.5
+Madhumati Express,Dhaka Airport,Shaheed M. Mansur Ali,Dhaka-Rajshahi,116.0,3,20,2025-12-10,18:10,65.5
+Padma Express,Joydebpur,Rajshahi,Dhaka-Rajshahi,222.0,11,50,2025-09-05,14:30,65.2
+Madhumati Express,Chatmohar,Shaheed M. Mansur Ali,Rajshahi-Dhaka,60.0,3,17,2025-02-24,14:30,20.8
+Dhumketu Express,Arani,Rajshahi,Dhaka-Rajshahi,20.0,1,6,2025-07-06,23:20,14.7
+Madhumati Express,Sardah Road,Joydebpur,Rajshahi-Dhaka,212.0,10,47,2025-12-05,12:50,97.5
+Dhumketu Express,Sardah Road,Arani,Rajshahi-Dhaka,10.0,0,3,2025-06-24,21:10,21.2
+Padma Express,Bangabandhu Bridge East,Arani,Dhaka-Rajshahi,118.0,7,33,2025-01-21,07:15,69.8
+Dhumketu Express,Sardah Road,Rajshahi,Dhaka-Rajshahi,10.0,0,3,2025-01-15,22:50,39.9
+Silkcity Express,Boral Bridge,Shaheed M. Mansur Ali,Rajshahi-Dhaka,44.0,2,13,2025-10-25,12:45,27.8
+Padma Express,Ishwardi Bypass,Dhaka Airport,Rajshahi-Dhaka,196.0,8,42,2025-02-06,11:10,59.2
+Banalata Express,Ishwardi Bypass,Joydebpur,Rajshahi-Dhaka,180.0,7,37,2025-05-01,15:40,51.5
+Silkcity Express,Dhaka Airport,Sardah Road,Dhaka-Rajshahi,228.0,11,52,2025-06-10,09:45,79.9
+Padma Express,Bangabandhu Bridge East,Rajshahi,Dhaka-Rajshahi,138.0,9,39,2025-08-04,05:30,55.6
+Madhumati Express,Jamtail,Bangabandhu Bridge East,Rajshahi-Dhaka,28.0,1,8,2025-09-14,21:45,19.9
+Padma Express,Joydebpur,Arani,Dhaka-Rajshahi,202.0,9,44,2025-03-04,05:20,70.9
+Padma Express,Abdulpur,Sardah Road,Dhaka-Rajshahi,22.0,1,6,2025-09-06,18:10,12.4
+Madhumati Express,Shaheed M. Mansur Ali,Arani,Dhaka-Rajshahi,102.0,6,29,2025-10-02,23:50,36.0
+Banalata Express,Boral Bridge,Dhaka,Rajshahi-Dhaka,178.0,7,37,2025-05-25,10:50,56.4
+Dhumketu Express,Tangail,Joydebpur,Rajshahi-Dhaka,62.0,0,6,2025-07-18,16:45,20.7
+Banalata Express,Jamtail,Dhaka Airport,Rajshahi-Dhaka,128.0,4,24,2025-11-08,07:15,40.8
+Madhumati Express,Tangail,Sardah Road,Dhaka-Rajshahi,150.0,9,41,2025-06-13,20:50,65.8
+Madhumati Express,Tangail,Ullapara,Dhaka-Rajshahi,66.0,3,18,2025-08-20,23:30,23.3
+Silkcity Express,Chatmohar,Boral Bridge,Rajshahi-Dhaka,16.0,0,4,2025-02-15,15:45,8.8
+Padma Express,Tangail,Jamtail,Dhaka-Rajshahi,50.0,2,13,2025-02-22,11:40,27.5
+Banalata Express,Dhaka,Jamtail,Dhaka-Rajshahi,146.0,5,28,2025-11-10,13:00,39.6
+Silkcity Express,Abdulpur,Sardah Road,Dhaka-Rajshahi,22.0,1,6,2025-09-26,08:20,41.8
+Dhumketu Express,Jamtail,Dhaka,Rajshahi-Dhaka,146.0,5,28,2025-04-05,23:45,46.3
+Padma Express,Chatmohar,Bangabandhu Bridge East,Rajshahi-Dhaka,76.0,4,21,2025-11-28,22:10,30.9
+Dhumketu Express,Tangail,Boral Bridge,Dhaka-Rajshahi,82.0,4,22,2025-05-02,09:20,44.4
+Madhumati Express,Boral Bridge,Sardah Road,Dhaka-Rajshahi,68.0,4,19,2025-11-20,08:50,34.6
+Madhumati Express,Rajshahi,Ishwardi Bypass,Rajshahi-Dhaka,42.0,3,13,2025-08-11,23:20,23.2
+Banalata Express,Abdulpur,Joydebpur,Rajshahi-Dhaka,190.0,8,41,2025-10-22,09:00,68.6
+Padma Express,Abdulpur,Jamtail,Rajshahi-Dhaka,78.0,4,22,2025-04-29,08:15,35.8
+Dhumketu Express,Boral Bridge,Chatmohar,Dhaka-Rajshahi,16.0,0,4,2025-12-03,09:50,30.0
+Silkcity Express,Tangail,Ullapara,Dhaka-Rajshahi,66.0,3,18,2025-07-29,14:50,23.3
+Silkcity Express,Chatmohar,Arani,Dhaka-Rajshahi,42.0,2,12,2025-10-04,09:15,24.1
+Silkcity Express,Tangail,Joydebpur,Rajshahi-Dhaka,62.0,0,6,2025-03-23,22:20,13.3
+Padma Express,Rajshahi,Sardah Road,Rajshahi-Dhaka,10.0,0,3,2025-02-28,12:45,18.7
+Madhumati Express,Boral Bridge,Joydebpur,Rajshahi-Dhaka,144.0,5,28,2025-01-28,23:50,66.6
+Silkcity Express,Arani,Shaheed M. Mansur Ali,Rajshahi-Dhaka,102.0,6,29,2025-12-17,19:50,63.4
+Padma Express,Sardah Road,Shaheed M. Mansur Ali,Rajshahi-Dhaka,112.0,7,32,2025-05-31,14:30,49.7
+Madhumati Express,Dhaka,Abdulpur,Dhaka-Rajshahi,224.0,10,50,2025-08-18,22:45,74.5
+Madhumati Express,Jamtail,Rajshahi,Dhaka-Rajshahi,110.0,7,31,2025-03-15,11:00,53.6
+Dhumketu Express,Sardah Road,Boral Bridge,Rajshahi-Dhaka,68.0,4,19,2025-12-29,12:40,59.4
+Silkcity Express,Jamtail,Chatmohar,Dhaka-Rajshahi,48.0,2,13,2025-12-22,19:40,41.5
+Dhumketu Express,Abdulpur,Joydebpur,Rajshahi-Dhaka,190.0,8,41,2025-02-15,12:45,65.7
+Madhumati Express,Rajshahi,Bangabandhu Bridge East,Rajshahi-Dhaka,138.0,9,39,2025-12-03,08:15,89.0
+Banalata Express,Sardah Road,Jamtail,Rajshahi-Dhaka,100.0,6,28,2025-02-24,09:30,40.7
+Silkcity Express,Sardah Road,Arani,Rajshahi-Dhaka,10.0,0,3,2025-02-10,23:50,9.2
+Dhumketu Express,Sardah Road,Shaheed M. Mansur Ali,Rajshahi-Dhaka,112.0,7,32,2025-01-12,23:10,91.0
+Madhumati Express,Jamtail,Joydebpur,Rajshahi-Dhaka,112.0,3,19,2025-01-27,14:20,48.2
+Madhumati Express,Ishwardi Bypass,Chatmohar,Rajshahi-Dhaka,20.0,0,5,2025-01-26,18:45,34.3
+Silkcity Express,Dhaka,Boral Bridge,Dhaka-Rajshahi,178.0,7,37,2025-05-14,05:00,58.6
+Madhumati Express,Chatmohar,Boral Bridge,Rajshahi-Dhaka,16.0,0,4,2025-08-11,22:50,13.0
+Banalata Express,Ullapara,Arani,Dhaka-Rajshahi,74.0,4,20,2025-02-27,11:50,39.8
+Dhumketu Express,Arani,Shaheed M. Mansur Ali,Rajshahi-Dhaka,102.0,6,29,2025-11-09,19:45,52.7
+Madhumati Express,Boral Bridge,Dhaka,Rajshahi-Dhaka,178.0,7,37,2025-05-24,07:30,57.1
+Banalata Express,Shaheed M. Mansur Ali,Rajshahi,Dhaka-Rajshahi,122.0,8,35,2025-01-25,11:40,97.0
+Silkcity Express,Dhaka,Ishwardi Bypass,Dhaka-Rajshahi,214.0,9,46,2025-09-09,20:20,71.8
+Madhumati Express,Dhaka Airport,Dhaka,Rajshahi-Dhaka,18.0,0,4,2025-12-29,18:10,34.5
+Silkcity Express,Dhaka Airport,Abdulpur,Dhaka-Rajshahi,206.0,9,46,2025-09-10,12:40,69.9
+Madhumati Express,Bangabandhu Bridge East,Arani,Dhaka-Rajshahi,118.0,7,33,2025-04-29,05:10,43.4
+Silkcity Express,Sardah Road,Shaheed M. Mansur Ali,Rajshahi-Dhaka,112.0,7,32,2025-11-14,19:15,49.8
+Banalata Express,Sardah Road,Ullapara,Rajshahi-Dhaka,84.0,5,23,2025-10-11,22:20,36.0
+Madhumati Express,Dhaka,Boral Bridge,Dhaka-Rajshahi,178.0,7,37,2025-10-20,19:20,57.7
+Madhumati Express,Dhaka Airport,Ishwardi Bypass,Dhaka-Rajshahi,196.0,8,42,2025-03-04,09:15,81.3
+Dhumketu Express,Jamtail,Dhaka Airport,Rajshahi-Dhaka,128.0,4,24,2025-09-25,14:10,44.4
+Madhumati Express,Bangabandhu Bridge East,Boral Bridge,Dhaka-Rajshahi,60.0,3,17,2025-03-18,14:15,25.8
+Dhumketu Express,Dhaka,Rajshahi,Dhaka-Rajshahi,256.0,13,59,2025-11-26,12:50,94.3
+Padma Express,Ullapara,Chatmohar,Dhaka-Rajshahi,32.0,1,8,2025-02-11,17:45,23.2
+Banalata Express,Abdulpur,Joydebpur,Rajshahi-Dhaka,190.0,8,41,2025-11-25,14:20,63.6
+Madhumati Express,Arani,Sardah Road,Dhaka-Rajshahi,10.0,0,3,2025-04-22,19:30,7.3
+Silkcity Express,Boral Bridge,Shaheed M. Mansur Ali,Rajshahi-Dhaka,44.0,2,13,2025-03-17,21:20,24.0
+Silkcity Express,Ishwardi Bypass,Joydebpur,Rajshahi-Dhaka,180.0,7,37,2025-06-04,12:20,57.8
+Padma Express,Tangail,Dhaka Airport,Rajshahi-Dhaka,78.0,1,11,2025-04-25,16:10,20.7
+Silkcity Express,Rajshahi,Boral Bridge,Rajshahi-Dhaka,78.0,5,22,2025-08-02,15:00,35.6
+Dhumketu Express,Ishwardi Bypass,Dhaka Airport,Rajshahi-Dhaka,196.0,8,42,2025-01-23,05:30,93.1
+Madhumati Express,Abdulpur,Jamtail,Rajshahi-Dhaka,78.0,4,22,2025-08-13,08:40,34.5
+Padma Express,Arani,Sardah Road,Dhaka-Rajshahi,10.0,0,3,2025-03-10,10:40,10.8
+Madhumati Express,Chatmohar,Joydebpur,Rajshahi-Dhaka,160.0,6,32,2025-05-11,17:40,44.7
+Silkcity Express,Chatmohar,Rajshahi,Dhaka-Rajshahi,62.0,4,18,2025-11-09,08:15,30.3
+Banalata Express,Abdulpur,Ullapara,Rajshahi-Dhaka,62.0,3,17,2025-08-27,23:10,21.6
+Silkcity Express,Ullapara,Tangail,Rajshahi-Dhaka,66.0,3,18,2025-12-18,15:30,32.7
+Padma Express,Chatmohar,Arani,Dhaka-Rajshahi,42.0,2,12,2025-08-26,19:15,23.0
+Padma Express,Joydebpur,Rajshahi,Dhaka-Rajshahi,222.0,11,50,2025-10-06,17:15,76.0
+Madhumati Express,Abdulpur,Arani,Dhaka-Rajshahi,12.0,0,3,2025-02-16,13:30,5.4
+Dhumketu Express,Sardah Road,Rajshahi,Dhaka-Rajshahi,10.0,0,3,2025-02-03,23:10,15.0
+Padma Express,Dhaka Airport,Bangabandhu Bridge East,Dhaka-Rajshahi,100.0,2,16,2025-04-19,21:30,29.0
+Dhumketu Express,Jamtail,Chatmohar,Dhaka-Rajshahi,48.0,2,13,2025-08-29,11:45,25.1
+Banalata Express,Shaheed M. Mansur Ali,Dhaka,Rajshahi-Dhaka,134.0,4,24,2025-09-09,14:45,42.7
+Silkcity Express,Abdulpur,Jamtail,Rajshahi-Dhaka,78.0,4,22,2025-01-10,07:15,71.6
+Banalata Express,Tangail,Arani,Dhaka-Rajshahi,140.0,8,38,2025-02-08,05:45,57.4
+Banalata Express,Shaheed M. Mansur Ali,Abdulpur,Dhaka-Rajshahi,90.0,5,26,2025-11-02,14:50,35.9
+Banalata Express,Shaheed M. Mansur Ali,Chatmohar,Dhaka-Rajshahi,60.0,3,17,2025-07-17,22:50,47.4
+Padma Express,Ullapara,Boral Bridge,Dhaka-Rajshahi,16.0,0,4,2025-02-28,07:50,13.1
+Madhumati Express,Dhaka,Arani,Dhaka-Rajshahi,236.0,11,53,2025-10-17,08:50,91.4
+Padma Express,Bangabandhu Bridge East,Boral Bridge,Dhaka-Rajshahi,60.0,3,17,2025-03-29,09:50,38.0
+Silkcity Express,Ullapara,Abdulpur,Dhaka-Rajshahi,62.0,3,17,2025-04-18,23:30,28.2
+Silkcity Express,Tangail,Joydebpur,Rajshahi-Dhaka,62.0,0,6,2025-07-20,05:00,18.0
+Dhumketu Express,Ullapara,Sardah Road,Dhaka-Rajshahi,84.0,5,23,2025-05-12,07:00,44.0
+Madhumati Express,Sardah Road,Abdulpur,Rajshahi-Dhaka,22.0,1,6,2025-04-07,16:40,11.0
+Madhumati Express,Sardah Road,Dhaka,Rajshahi-Dhaka,246.0,12,56,2025-08-20,09:45,86.0
+Banalata Express,Tangail,Joydebpur,Rajshahi-Dhaka,62.0,0,6,2025-03-08,15:00,13.1
+Madhumati Express,Bangabandhu Bridge East,Ullapara,Dhaka-Rajshahi,44.0,2,13,2025-11-10,19:50,32.2
+Padma Express,Chatmohar,Bangabandhu Bridge East,Rajshahi-Dhaka,76.0,4,21,2025-08-26,09:45,35.3
+Madhumati Express,Joydebpur,Shaheed M. Mansur Ali,Dhaka-Rajshahi,100.0,2,15,2025-11-15,19:20,56.1
+Silkcity Express,Jamtail,Tangail,Rajshahi-Dhaka,50.0,2,13,2025-11-13,08:10,36.9
+Dhumketu Express,Sardah Road,Arani,Rajshahi-Dhaka,10.0,0,3,2025-10-30,18:10,14.4
+Dhumketu Express,Sardah Road,Arani,Rajshahi-Dhaka,10.0,0,3,2025-05-27,13:50,13.1
+Dhumketu Express,Tangail,Bangabandhu Bridge East,Dhaka-Rajshahi,22.0,0,5,2025-01-04,07:20,45.0
+Padma Express,Ullapara,Arani,Dhaka-Rajshahi,74.0,4,20,2025-05-13,14:10,26.5
+Madhumati Express,Boral Bridge,Dhaka,Rajshahi-Dhaka,178.0,7,37,2025-08-01,05:20,54.5
+Madhumati Express,Bangabandhu Bridge East,Abdulpur,Dhaka-Rajshahi,106.0,6,30,2025-08-29,20:40,48.0
