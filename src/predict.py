@@ -166,5 +166,6 @@ def predict_delay(
         "distance_km": route["distance_km"],
         "stations_crossed": route["stations_crossed"],
         "signals_count": route["signals_count"],
+        "km_in_recovery_zone": route["km_in_recovery_zone"],
         "predicted_delay_min": predicted_delay_min,
     }

@@ -23,14 +23,29 @@ FEATURE_COLUMNS: tuple[str, ...] = (
     "distance_km",
     "stations_crossed",
     "signals_count",
+    "km_in_recovery_zone",
+    "stations_in_recovery_zone",
+    "crosses_recovery_zone",
+    "km_before_recovery",
+    "km_in_fog_region",
     "month",
     "day_of_week",
     "hour",
     "is_weekend",
+    "is_high_demand_day",
+    "fog_season_weight",
+    "is_night",
+    "is_peak_hour",
 )
 
 DIRECTION_FORWARD = "Dhaka-Rajshahi"
 DIRECTION_REVERSE = "Rajshahi-Dhaka"
+
+RECOVERY_ZONE_MIN_ORDER = 8
+RECOVERY_ZONE_MAX_ORDER = 11
+FOG_WEST_JAMUNA_MIN_ORDER = 5
+HIGH_DEMAND_DAYS = (3, 4, 5)
+FOG_MONTH_WEIGHTS: dict[int, float] = {11: 0.5, 12: 1.0, 1: 1.0}
 
 MIN_VALID_DELAY_MINUTES = 0.0
 MAX_VALID_DELAY_MINUTES = 600.0
@@ -74,7 +89,9 @@ def route_features(
     """Compute route metrics between `from_station` and `to_station` using `stations_df`.
 
     Returns:
-        Dictionary with keys: `direction`, `distance_km`, `stations_crossed`, `signals_count`.
+        Dictionary with keys: `direction`, `distance_km`, `stations_crossed`,
+        `signals_count`, `km_in_recovery_zone`, `stations_in_recovery_zone`,
+        `crosses_recovery_zone`, `km_before_recovery`, and `km_in_fog_region`.
     """
     if stations_df is None or stations_df.empty:
         raise ValueError("stations_df must be a non-empty DataFrame.")
@@ -112,14 +129,59 @@ def route_features(
 
     low_order = min(from_order, to_order)
     high_order = max(from_order, to_order)
+    low_km = min(from_km, to_km)
+    high_km = max(from_km, to_km)
+
     segment_mask = (stations_df["order"] >= low_order) & (stations_df["order"] < high_order)
     signals_count = int(stations_df.loc[segment_mask, "signals_to_next"].sum())
+
+    rec_min_rows = stations_df.loc[stations_df["order"] == RECOVERY_ZONE_MIN_ORDER, "km_from_dhaka"]
+    rec_max_rows = stations_df.loc[stations_df["order"] == RECOVERY_ZONE_MAX_ORDER, "km_from_dhaka"]
+    fog_min_rows = stations_df.loc[stations_df["order"] == FOG_WEST_JAMUNA_MIN_ORDER, "km_from_dhaka"]
+
+    if not rec_min_rows.empty and not rec_max_rows.empty:
+        rec_min_km = float(rec_min_rows.iloc[0])
+        rec_max_km = float(rec_max_rows.iloc[0])
+        km_in_recovery_zone = round(
+            max(0.0, min(high_km, rec_max_km) - max(low_km, rec_min_km)),
+            2,
+        )
+        rec_seg_mask = (
+            segment_mask
+            & (stations_df["order"] >= RECOVERY_ZONE_MIN_ORDER)
+            & (stations_df["order"] < RECOVERY_ZONE_MAX_ORDER)
+        )
+        stations_in_recovery_zone = int(rec_seg_mask.sum())
+        crosses_recovery_zone = int(km_in_recovery_zone > 0)
+        if km_in_recovery_zone > 0:
+            if from_order < to_order:
+                km_before_recovery = round(max(0.0, rec_min_km - from_km), 2)
+            else:
+                km_before_recovery = round(max(0.0, from_km - rec_max_km), 2)
+        else:
+            km_before_recovery = 0.0
+    else:
+        km_in_recovery_zone = 0.0
+        stations_in_recovery_zone = 0
+        crosses_recovery_zone = 0
+        km_before_recovery = 0.0
+
+    if not fog_min_rows.empty:
+        fog_min_km = float(fog_min_rows.iloc[0])
+        km_in_fog_region = round(max(0.0, high_km - max(low_km, fog_min_km)), 2)
+    else:
+        km_in_fog_region = 0.0
 
     return {
         "direction": direction,
         "distance_km": distance_km,
         "stations_crossed": stations_crossed,
         "signals_count": signals_count,
+        "km_in_recovery_zone": km_in_recovery_zone,
+        "stations_in_recovery_zone": stations_in_recovery_zone,
+        "crosses_recovery_zone": crosses_recovery_zone,
+        "km_before_recovery": km_before_recovery,
+        "km_in_fog_region": km_in_fog_region,
     }
 
 
@@ -166,12 +228,21 @@ def _attach_route_features(
 ) -> pd.DataFrame:
     """Compute or validate route features from `from_station` and `to_station`."""
     out = df.copy()
-    route_cols = ("direction", "distance_km", "stations_crossed", "signals_count")
+    base_route_cols = ("direction", "distance_km", "stations_crossed", "signals_count")
+    extended_route_cols = (
+        "km_in_recovery_zone",
+        "stations_in_recovery_zone",
+        "crosses_recovery_zone",
+        "km_before_recovery",
+        "km_in_fog_region",
+    )
+    all_route_cols = base_route_cols + extended_route_cols
 
     has_endpoints = {"from_station", "to_station"}.issubset(out.columns)
-    has_all_route_cols = all(col in out.columns for col in route_cols)
+    has_all_base_cols = all(col in out.columns for col in base_route_cols)
+    has_all_extended_cols = all(col in out.columns for col in extended_route_cols)
 
-    if not has_endpoints and not has_all_route_cols:
+    if not has_endpoints and not (has_all_base_cols and has_all_extended_cols):
         raise ValueError(
             "Input must contain 'from_station' and 'to_station' (or precomputed route columns)."
         )
@@ -180,7 +251,7 @@ def _attach_route_features(
         out["from_station"] = _clean_text_series(out["from_station"])
         out["to_station"] = _clean_text_series(out["to_station"])
 
-        if not has_all_route_cols:
+        if not (has_all_base_cols and has_all_extended_cols):
             computed_rows: list[dict[str, object]] = []
             for idx, row in out.iterrows():
                 try:
@@ -197,13 +268,20 @@ def _attach_route_features(
                         "distance_km": np.nan,
                         "stations_crossed": np.nan,
                         "signals_count": np.nan,
+                        "km_in_recovery_zone": np.nan,
+                        "stations_in_recovery_zone": np.nan,
+                        "crosses_recovery_zone": np.nan,
+                        "km_before_recovery": np.nan,
+                        "km_in_fog_region": np.nan,
                     }
                 computed_rows.append(rf)
 
             rf_df = pd.DataFrame(computed_rows, index=out.index)
-            for col in route_cols:
+            cols_to_fill = all_route_cols if not has_all_base_cols else extended_route_cols
+            for col in cols_to_fill:
                 out[col] = rf_df[col]
-        else:
+
+        if has_all_base_cols:
             # Ensure endpoints aren't identical when precomputed route columns are supplied.
             same_mask = out["from_station"].notna() & (
                 out["from_station"].str.lower() == out["to_station"].str.lower()
@@ -214,9 +292,17 @@ def _attach_route_features(
                 out.loc[same_mask, "distance_km"] = np.nan
 
     out["direction"] = _clean_text_series(out["direction"])
-    out["distance_km"] = pd.to_numeric(out["distance_km"], errors="coerce")
-    out["stations_crossed"] = pd.to_numeric(out["stations_crossed"], errors="coerce")
-    out["signals_count"] = pd.to_numeric(out["signals_count"], errors="coerce")
+    for num_col in (
+        "distance_km",
+        "stations_crossed",
+        "signals_count",
+        "km_in_recovery_zone",
+        "stations_in_recovery_zone",
+        "crosses_recovery_zone",
+        "km_before_recovery",
+        "km_in_fog_region",
+    ):
+        out[num_col] = pd.to_numeric(out[num_col], errors="coerce")
     return out
 
 
@@ -267,6 +353,11 @@ def _clean_and_validate(
         & (cleaned["distance_km"] > 0)
         & (cleaned["stations_crossed"] >= 0)
         & (cleaned["signals_count"] >= 0)
+        & (cleaned["km_in_recovery_zone"] >= 0)
+        & (cleaned["stations_in_recovery_zone"] >= 0)
+        & (cleaned["crosses_recovery_zone"].isin([0, 1]))
+        & (cleaned["km_before_recovery"] >= 0)
+        & (cleaned["km_in_fog_region"] >= 0)
         & cleaned["day_of_week"].between(0, 6)
         & cleaned["month"].between(1, 12)
         & cleaned["hour"].between(0, 23)
@@ -300,18 +391,35 @@ def _clean_and_validate(
 
 
 def _engineer_features(df: pd.DataFrame) -> pd.DataFrame:
-    """Finalize feature dtypes and calendar flags."""
+    """Finalize feature dtypes, route recovery/fog features, and calendar/time flags."""
     featured = df.copy()
 
     featured["distance_km"] = featured["distance_km"].astype("float64")
     featured["stations_crossed"] = featured["stations_crossed"].astype("int64")
     featured["signals_count"] = featured["signals_count"].astype("int64")
+    featured["km_in_recovery_zone"] = featured["km_in_recovery_zone"].astype("float64")
+    featured["stations_in_recovery_zone"] = featured["stations_in_recovery_zone"].astype("int64")
+    featured["crosses_recovery_zone"] = featured["crosses_recovery_zone"].astype("int64")
+    featured["km_before_recovery"] = featured["km_before_recovery"].astype("float64")
+    featured["km_in_fog_region"] = featured["km_in_fog_region"].astype("float64")
     featured["month"] = featured["month"].astype("int64")
     featured["day_of_week"] = featured["day_of_week"].astype("int64")
     featured["hour"] = featured["hour"].astype("int64")
 
     # In Bangladesh, the standard weekend is Friday (4) and Saturday (5).
     featured["is_weekend"] = featured["day_of_week"].isin([4, 5]).astype("int64")
+    # High passenger pressure days: Thursday (3), Friday (4), Saturday (5).
+    featured["is_high_demand_day"] = featured["day_of_week"].isin(HIGH_DEMAND_DAYS).astype("int64")
+    # Winter fog season weight: Nov=0.5, Dec/Jan=1.0, others=0.0.
+    featured["fog_season_weight"] = (
+        featured["month"].map(FOG_MONTH_WEIGHTS).fillna(0.0).astype("float64")
+    )
+    # Fog is strongest during night/early morning (21:00-08:59).
+    featured["is_night"] = ((featured["hour"] >= 21) | (featured["hour"] < 9)).astype("int64")
+    # Morning (7-10) and evening (16-21) rush hours.
+    featured["is_peak_hour"] = (
+        featured["hour"].between(7, 10) | featured["hour"].between(16, 21)
+    ).astype("int64")
     return featured
 
 

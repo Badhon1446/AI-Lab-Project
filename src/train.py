@@ -122,9 +122,9 @@ def build_models(random_state: int = 42) -> dict[str, object]:
                 (
                     "model",
                     RandomForestRegressor(
-                        n_estimators=200,
+                        n_estimators=250,
                         max_depth=12,
-                        min_samples_leaf=2,
+                        min_samples_leaf=8,
                         random_state=random_state,
                         n_jobs=-1,
                     ),
@@ -132,9 +132,11 @@ def build_models(random_state: int = 42) -> dict[str, object]:
             ]
         ),
         "XGBoost": XGBRegressor(
-            n_estimators=250,
+            n_estimators=220,
             learning_rate=0.05,
-            max_depth=6,
+            max_depth=4,
+            min_child_weight=10,
+            reg_lambda=5.0,
             subsample=0.85,
             colsample_bytree=0.85,
             enable_categorical=True,
@@ -277,6 +279,10 @@ def train_and_evaluate(
     joblib.dump(best_model, model_path)
     joblib.dump(categories, categories_path)
     save_feature_importance_plot(best_model_name, best_model, plot_path)
+
+    imp_df = extract_feature_importances(best_model_name, best_model).head(10)
+    print(f"\n=== Top 10 Features ({best_model_name}) ===")
+    print(imp_df[["feature", "score"]].to_string(index=False, float_format=lambda v: f"{v:.4f}"))
 
     print(f"\nBest model selected: {best_model_name} (RMSE={best_row['RMSE']:.4f}, R2={best_row['R2']:.4f})")
     print(f"Saved best model to: {model_path}")
