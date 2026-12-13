@@ -101,10 +101,10 @@ FOG_TRANSITION_HOUR_WEIGHT: float = 0.40  # Assumption: moderate fog during 09:0
 FOG_MIDDAY_HOUR_WEIGHT: float = 0.15  # Assumption: weak fog during midday 11:00-17:59
 DHAKA_TANGAIL_MAX_LOW_ORDER: int = 3  # Segments (1->2, 2->3, 3->4): Dhaka to Tangail
 TANGAIL_JAMUNA_BRIDGE_LOW_ORDER: int = 4  # Segment (4->5): Tangail to Bangabandhu Bridge East
-FOG_GEO_WEIGHT_DHAKA_TANGAIL: float = 0.18  # Assumption: light fog impact on Dhaka-Tangail section
-FOG_GEO_WEIGHT_BRIDGE_APPROACH: float = 0.55  # Assumption: moderate fog approaching Jamuna bridge
+FOG_GEO_WEIGHT_DHAKA_TANGAIL: float = 0.12  # Assumption: light fog impact on Dhaka-Tangail section
+FOG_GEO_WEIGHT_BRIDGE_APPROACH: float = 0.50  # Assumption: moderate fog approaching Jamuna bridge
 FOG_GEO_WEIGHT_WEST_JAMUNA: float = 1.00  # Assumption: strongest fog west of Jamuna (BB East -> Rajshahi)
-FOG_DELAY_PER_KM: float = 0.17  # Assumption: peak extra delay per km due to dense winter fog
+FOG_DELAY_PER_KM: float = 0.28  # Assumption: peak extra delay per km due to dense winter fog
 FOG_RECOVERY_PENALTY: float = 0.35  # Assumption: peak fog reduces zone recovery by 35% (multiplier = 0.65)
 
 # Assumption: Day-of-week passenger load multipliers (Rule 4: Thu/Fri/Sat slightly lower, Sun-Wed slightly higher)
